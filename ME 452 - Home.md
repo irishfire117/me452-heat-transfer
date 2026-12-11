@@ -108,16 +108,8 @@ Part 10 · Bergman 8ed Ch 12 (+13 preview) (PDF 725–770, 809–835) · deck no
 | `20 Appendix A - Master Equation Sheet` | Appendix A hub + 6 equation-sheet notes |
 | (root) | this note, Appendix B, Appendix C |
 
-## Rebuild this vault
+## How this vault was built
 
-The source of truth stays in `/`. Never edit these notes as the original: edit the Part file, then
-
-```bash
-cd the vault directory
-bash make_appendix_a.sh && bash assemble.sh
-python3 to_obsidian.py
-```
-
-The script copies the lecture text verbatim, then prints an audit proving every source line landed in a note.
+These notes were assembled from course material and the Bergman textbook. Each unit is its own note; each module has a hub note with recap, equation table, and traps.
 
 **Source document:** `the master lecture document` — 56515 words, 99 notes in this vault.

@@ -2,6 +2,8 @@
 
 Public study notes for **ME 452: Principles of Heat Transfer**, built from the Bergman, Lavine, Incropera, DeWitt textbook (*Fundamentals of Heat and Mass Transfer*, 8th ed.) and course lecture material.
 
+**This vault is designed to be downloaded and viewed in [Obsidian](https://obsidian.md).** The notes use Obsidian's wikilink syntax (`[[...]]`) for navigation between units, module hubs, and the equation sheet. Download the repository, open it as an Obsidian vault, and you'll have full cross-linking between all 99 notes.
+
 ## Structure
 
 - `00 Course Map/` — how to use this vault, the course spine, module/deck/textbook map, decision questions

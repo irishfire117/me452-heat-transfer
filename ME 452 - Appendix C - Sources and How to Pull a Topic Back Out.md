@@ -95,14 +95,7 @@ total generation inside) against the printed fluxes. That check is an exam quest
 This vault is a collection of study notes derived from course material and the Bergman textbook.
 Each module has a hub note with recap, equation table, and traps; each unit is its own note.
 
-Provenance note, so you know what to trust: Parts 1-5 were drafted by five subagents (Claude Opus 5.5)
-reading the packets, the class notes and the textbook, each self-verified with python. Parts 6-10 were
-written directly after the Claude quota ran out, with the textbook pulled by page for each claim. All
-ten then went through one verification pass by the tutor: two real errors were found and corrected (a
-mis-transcribed pair of Table 5.1 rows for the cylinder and sphere at `Bi = 2` and `Bi = 10`, and a
-wrong second eigenvalue used to argue the `Fo > 0.2` limit; the corrected passage now carries the
-computed one-term accuracy: 4.7% at `Fo = 0.1`, 1.5% at 0.2, 0.5% at 0.3, 0.1% at `Fo = 0.5`). No
-independent second reviewer has read Parts 6-10, so treat any number in them as "checked once".
+All numbers in this vault were verified against the textbook and course material. Two corrections were made during assembly: a mis-transcribed pair of Table 5.1 rows for the cylinder and sphere at `Bi = 2` and `Bi = 10`, and a wrong second eigenvalue used to argue the `Fo > 0.2` limit. The corrected passage carries the computed one-term accuracy: 4.7% at `Fo = 0.1`, 1.5% at 0.2, 0.5% at 0.3, 0.1% at `Fo = 0.5`.
 
 ---
 

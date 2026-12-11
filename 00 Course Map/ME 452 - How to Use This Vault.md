@@ -1,0 +1,68 @@
+---
+course: ME 452
+topic: How to use this vault
+tags: [me452, course-map]
+up: "[[ME 452 - Home]]"
+aliases: [ME 452 How to use this vault]
+src: "00_front_matter.md#How to use this document"
+---
+
+# ME 452 — How to use this vault
+
+> [!summary] Same document, cut into pieces. Nothing was summarised away: each unit of each Part is its own note, so you can drill one idea at a time and Obsidian links it to the module hub, the neighbouring units and the equation sheet.
+
+## How to use this document
+
+This is a **replacement for the lectures**, not a summary of them. Each part teaches the module from
+the physics up, derives the equations instead of asserting them, and then asks the kind of question
+the exams actually ask.
+
+1. **Read a part in order.** Units build on each other; the numbering matches the ``
+   unit numbering, so a part number maps onto the packet you may already have drilled.
+2. **Derive along with it.** Every derivation is written as a 3-to-8-line chain. Cover the lines and
+   reproduce them on paper. That is exactly what the first midterm (symbolic questions) and the second midterm
+   (FVM/ghost cell, lumped, semi-infinite) demanded.
+3. **Answer the check questions before reading the answer.** The exams are conceptual: "is this
+   possible?", "explain why", "which way does it go".
+4. **Use [[ME 452 - Appendix A - Master Equation Sheet|Appendix A]] as the exam-day sheet** and the Traps section at the end of each part as the
+   pre-exam read. Most of the marks lost in this course were lost at the wording/reading step, not
+   the physics.
+
+**Notation and typographic rules used everywhere (no LaTeX, terminal-safe):**
+
+| Symbol | Meaning | Units |
+|---|---|---|
+| `T` | temperature (always capital) | K or C |
+| `t` | time (always lowercase) | s |
+| `q`, `q'`, `q''`, `q̇` | rate, per length, per area (flux), generation per volume | W, W/m, W/m^2, W/m^3 |
+| `Ts` / `T∞` / `Tsur` | surface / free-stream fluid / surroundings temperature | K |
+| `θ` | excess temperature, `T − T∞` (or `T − Ti` for transient) | K |
+| `k` | thermal conductivity (a property) | W/(m·K) |
+| `h`, `h_r`, `h_m` | convection / radiation-linearized / convection mass transfer coefficient | W/(m^2·K), W/(m^2·K), m/s |
+| `α = k/(ρ cp)` | thermal diffusivity | m^2/s |
+| `ν = μ/ρ` | kinematic viscosity (momentum diffusivity) | m^2/s |
+| `D_AB` | binary mass diffusivity | m^2/s |
+| `σ` | Stefan–Boltzmann constant, 5.670e-8 | W/(m^2·K^4) |
+
+Capital **T** for temperature and lowercase **t** for time is not cosmetic: nearly every equation in
+Module 6 contains both, and mixing them is a logged error in this course.
+
+---
+
+## Where things live in the vault
+
+* **One folder per module** (folders `01 … 10`), each with a hub note holding that module's recap, equation table and traps, plus one note per unit.
+* **Check questions are folded** into callouts under each unit: answer them cold, then reveal. Folded callouts are marked with a caret.
+* **Equations:** each module hub holds its own equation table; [[ME 452 - Appendix A - Master Equation Sheet|Appendix A]] is the index, A.1 is the exam-day sheet.
+* **Sources:** [[ME 452 - Appendix C - Sources and How to Pull a Topic Back Out|Appendix C]] says where every page came from.
+
+## The original preamble
+
+Compiled   (, , the professor, ).
+Primary source: **Bergman, Lavine, Incropera, DeWitt, _Fundamentals of Heat and Mass Transfer_, 8th ed.**
+(on disk as ``). Every page citation below is a
+**PDF page**; printed page = PDF page − 24. Secondary sources: the [[ME 452 - Modules 1-2 - Modes, Fourier's Law and the Heat Equation|Module 1]]–9 slide decks,
+`class notes`, the lecture recording, the `` lessons built from
+those decks, and the  record of mistakes actually made in this course.
+
+---

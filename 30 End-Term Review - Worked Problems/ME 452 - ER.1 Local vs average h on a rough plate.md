@@ -1,0 +1,130 @@
+---
+course: ME 452
+topic: End-term review
+problem: ER.1
+title: "Local vs average `h` on a rough plate"
+tags: [me452, end-term-review, worked-problem, convection, boundary-layer, local-vs-average]
+aliases: [ER.1, Prob 1, Review Prob 1]
+source: "EndTermReviewQuestions.pdf slide 1"
+textbook: "Incropera 7th ed Example 6.1 (7th ed. p. 385–386); cf. Problems 6.32, 6.35"
+module: Module 7
+up: "[[ME 452 - End-Term Review - Worked Problems]]"
+next: "[[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average]]"
+---
+
+# ME 452 — ER.1 · Local vs average `h` on a rough plate
+
+> [!summary] Answer
+> `h_bar_x / h_x = 1/0.9 = 1.11`, **everywhere** — it does not depend on `x`. Both coefficients fall with `x`; the average is always 11 % above the local value.
+
+## The problem, as printed on the slide
+
+> Experimental results for the local heat transfer coefficient `h_x` for flow over a flat plate with an extremely rough surface were found to fit the relation
+> `h_x(x) = a x^-0.1`
+> where `a` is a coefficient (W/m^1.9·K) and `x` (m) is the distance from the leading edge of the plate.
+> 1. Develop an expression for the ratio of the average heat transfer coefficient `h_bar_x` for a plate of length `x` to the local heat transfer coefficient `h_x` at `x`.
+> 2. Plot the variation of `h_bar_x` and `h_x` as a function of `x`.
+
+**Reading the exponent (this is where the slide bites).** Whole-page OCR of this slide returns `h(x)=ax !` or `ax?!`; a 800 % zoom crop of the superscript reads `-0.1`, and the printed units of `a` are **`W/m^1.9·K`** (not `W/m^1.5·K`). Those two readings agree with each other and with the textbook, and they rule out the reflex answer `x^-1/2`:
+
+```
+a in W/m^1.9 K^-1  ×  x^-0.1 in m^-0.1   =   W m^-2.0 K^-1  =  W/m^2 K      [units close]
+a in W/m^1.5 K^-1  ×  x^-1/2 in m^-0.5   =   W m^-2.0 K^-1                 [would also close]
+```
+
+Units alone cannot pick the exponent (both are dimensionally consistent), so it must be *read* off the slide. Here the printed units `1.9` and the printed superscript `-0.1` say the same thing: `2 − 0.1 = 1.9`.
+
+**Schematic on the slide.** Free stream `T∞` (three arrows) meeting a flat plate with a bevelled leading edge; a curve growing from the leading edge labelled `δ_t(x)`; a leader from inside that curve to "Boundary layer / `h_x = a x^-0.1`"; a leader from the plate surface to `T_s`; an `x` axis along the plate. No plate length is drawn — `x` *is* the length in question.
+
+## Given · Find · Assumptions
+
+| | |
+|---|---|
+| Given | `h_x(x) = a x^-0.1`, `a` in W/m^1.9·K |
+| Find | `h_bar_x / h_x`; sketch `h_bar_x(x)` and `h_x(x)` |
+| Assume | steady state; the power law holds over `0 < ξ ≤ x` (it cannot hold at `x = 0`, where `h_x → a`, and the correlation is an empirical fit for a rough surface) |
+| Definition doing the work | `h_bar_x = (1/x)∫_0^x h_x(ξ) dξ` — the average of a function *over a length* |
+
+## Solution
+
+### Step 1 — Write the definition before writing any algebra
+
+```
+h_bar_x  =  (1/x) * integral_0^x h_x(xi) d(xi)
+```
+
+This is the *only* definition of an average convection coefficient. Everything else — `1.11`, `2`, `1.25` — is a consequence of the exponent.
+
+### Step 2 — Substitute and integrate
+
+```
+h_bar_x = (1/x) * integral_0^x a xi^-0.1 d(xi)
+        = (a/x) * [ xi^0.9 / 0.9 ]_0^x
+        = (a/x) * ( x^0.9 / 0.9 )
+        = (1/0.9) * a x^-0.1
+        = 1.111 * h_x(x)
+```
+
+```
+ratio:  h_bar_x / h_x  =  1 / (1 - 0.1)  =  1.11          (independent of x)
+```
+
+The `x` cancels because both `h_bar_x` and `h_x` are proportional to `x^-0.1`. A power law averages to the *same* power law.
+
+### Step 3 — Generalise (this is the exam-grade version of the question)
+
+For any local law `h_x = a x^-m` with `m < 1`:
+
+```
+h_bar_x = (a/x) * x^(1-m)/(1-m) = h_x /(1-m)
+
+   h_bar_x / h_x  =  1/(1-m)
+```
+
+| local law `h_x ∝` | `m` | `h_bar/h_x` | where you meet it |
+|---|---|---|---|
+| `x^-0.1` | 0.1 | **1.11** | this problem (very rough plate) |
+| `x^-1/2` | 0.5 | **2.00** | laminar flat plate, Blasius ([[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5]]): `Nu_x = 0.332 Re_x^(1/2) Pr^(1/3)`, `Nu_bar = 0.664 Re_L^(1/2) Pr^(1/3)` |
+| `x^-0.2` | 0.2 | 1.25 | turbulent-ish local law (used in [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]]) |
+| `x^-0.25` | 0.25 | 1.33 | laminar free convection, `h_x = C x^-1/4` |
+| `x^0` (constant) | 0 | 1.00 | fully developed internal flow ([[ME 452 - Module 8 - Convection Solution Methods (Blasius and Similarity)|Part 8]] preview) |
+
+`m → 1` makes the average diverge: `h_x ∝ x^-1` is not integrable at the leading edge, which is why `m < 1` is a real condition, not bookkeeping.
+
+### Step 4 — The plot (part 2)
+
+Both curves decrease; `h_bar_x` sits exactly 11 % above `h_x` at every `x`. The *relative* gap is constant; the *absolute* gap shrinks with `x`, because both curves are falling: `h_bar_x − h_x = 0.111 a x^-0.1`, the same shape as `h_x` itself. Textbook plot: `y` axis `h_x, h_bar_x` in units of `a` (ticks `0.5a`, `1.0a`, `1.5a`), `x` axis 0 → 4 m.
+
+```
+ h_x, h_bar_x (W/m2 K)
+  1.5 a |
+        |  \  h_bar_x = 1.11 h_x
+  1.0 a |   \···················
+        |    \  \  h_x = a x^-0.1
+  0.5 a |     \··\····
+        |      \__\________
+    0   |________________________  x (m)
+        0    1    2    3    4
+```
+
+**Why `h_bar_x > h_x` must be true** (this is the "explain it cold" part): `h_x` decreases monotonically with `x`, so the running average of all the values from `0` to `x` includes values larger than the value at `x`. The average of a decreasing function always exceeds its current value. Because the decay is gentle (`m = 0.1`), the excess is only 11 %; for the laminar plate (`m = 0.5`) it is 100 %.
+
+> [!warning] Traps in this problem
+> - **`h_bar = 2 h_x` from memory.** True only for `h_x ∝ x^-1/2`. Read the exponent first. This is the single most common way to lose marks here.
+> - **Averaging means integrating.** Not `(h(0)+h(x))/2`, not `h` at `x/2`.
+> - **Which `x` is which.** `h_bar_x` is the average over `0 → x`, and `h_x` is the local value *at the same* `x`. The problem asks for that pair, not the average over the plate divided by the local value at some other station.
+> - **`h_x` at `x = 0`** is not infinite in the model (`h_x(0) = a`), but the *laminar theory* diverges there; empirical rough-surface fits are given for `x > 0`. Never quote `h` at exactly `x = 0`.
+
+> [!question]- Check yourself
+> 1. A rough plate gives `h_x = a x^-0.1`. A smooth plate in laminar flow gives `h_x ∝ x^-1/2`. Which plate has the *flatter* coefficient distribution, and which has the larger `h_bar/h_x`? (Rough: flatter, 1.11. Smooth laminar: steeper, 2.00 — the steeper the decay, the bigger the average overshoots the tail.)
+> 2. Why is `h_x` smaller farther downstream at fixed `T_s − T∞`? (`δ_t` thickens → the wall gradient `(T_s−T∞)/δ_t` shallows → `h = -k_f(dT/dy)_0/(T_s−T∞)` falls. See [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3]] and [[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1]].)
+> 3. If instead `h_x = a x^-0.9`, what is `h_bar/h_x`? (1/0.1 = 10 — and that is a warning that the local law is very steep near the leading edge.)
+
+## Links
+
+Definition and use: [[ME 452 - 7.4 Local and average coefficients|7.4 Local and average coefficients]] · [[ME 452 - 7.2 The velocity boundary layer - delta, and why it grows downstream|7.2 `delta`(x)]] · [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5 Blasius thermal problem]] · [[ME 452 - A.1 The One-Page Sheet|A.1 one-page sheet]] · [[ME 452 - Appendix B - Traps That Cost Marks|Appendix B traps]]
+
+Next in the set: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2 — the same integral, split at the transition point]]
+
+> [!info]- Slide page
+> ![[ER-page-1.png]]

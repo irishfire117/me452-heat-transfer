@@ -118,4 +118,4 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 
 ---
 
-> ← [[ME 452 - Module 6A - Transient Conduction, Lumped Capacitance|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 7 - Convection, Physical Concepts and Boundary Layers|next module]] → · [[ME 452 - A.5 Which Tool Do I Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]
+> ← [[ME 452 - Module 6A - Transient Conduction, Lumped Capacitance|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 7 - Convection, Physical Concepts and Boundary Layers|next module]] → · [[ME 452 - A.5 Which Tool To Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]

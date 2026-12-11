@@ -98,4 +98,4 @@ incompressible, so c_p = c_v = c.
 
 ---
 
-> ← [[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|next module]] → · [[ME 452 - A.5 Which Tool Do I Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]
+> ← [[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|next module]] → · [[ME 452 - A.5 Which Tool To Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]

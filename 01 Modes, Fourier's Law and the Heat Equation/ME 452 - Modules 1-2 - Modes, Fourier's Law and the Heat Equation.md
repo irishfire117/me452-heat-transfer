@@ -98,4 +98,4 @@ Capital T = temperature, lowercase t = time; read d/dx, d/dt as partials when T 
 
 ---
 
-> [[ME 452 - Home|vault home]] · [[ME 452 - Module 3 - Steady Conduction and Thermal Circuits|next module]] → · [[ME 452 - A.5 Which Tool Do I Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]
+> [[ME 452 - Home|vault home]] · [[ME 452 - Module 3 - Steady Conduction and Thermal Circuits|next module]] → · [[ME 452 - A.5 Which Tool To Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]

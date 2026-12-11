@@ -72,7 +72,7 @@ Folder: `30 End-Term Review - Worked Problems/` — this hub, 7 problem notes, 1
 | ER.5 | [[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1]], [[ME 452 - 7.6 The boundary-layer equations, term by term|7.6]], [[ME 452 - 7.8 Boundary-layer analogies - measuring drag to get heat transfer|7.8]] |
 | ER.6 | [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3]], [[ME 452 - 7.2 The velocity boundary layer - delta, and why it grows downstream|7.2]] |
 
-Related exam-prep notes: [[ME 452 - Appendix B - Traps That Cost Marks|Appendix B — the traps that cost marks]] · [[ME 452 - A.1 The One-Page Sheet|A.1 — the one-page sheet]] · [[ME 452 - A.5 Which Tool Do I Use|A.5 — which tool do I use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|A.6 — the 20 derivations]].
+Related exam-prep notes: [[ME 452 - Appendix B - Traps That Cost Marks|Appendix B — the traps that cost marks]] · [[ME 452 - A.1 The One-Page Sheet|A.1 — the one-page sheet]] · [[ME 452 - A.5 Which Tool To Use|A.5 — which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|A.6 — the 20 derivations]].
 
 ---
 

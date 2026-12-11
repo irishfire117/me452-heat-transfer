@@ -115,4 +115,4 @@ is where that formula comes from, why it is `T^4`, why it needs kelvin, and why 
 
 ---
 
-> ← [[ME 452 - Module 9 - Convective Mass Transfer|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - A.5 Which Tool Do I Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]
+> ← [[ME 452 - Module 9 - Convective Mass Transfer|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - A.5 Which Tool To Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]

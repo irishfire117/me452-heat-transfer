@@ -93,4 +93,4 @@ and 5.10 as the second method. Δx = block width (m), Δt = time step (s).
 
 ---
 
-> ← [[ME 452 - Module 4 - Extended Surfaces (Fins)|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 6A - Transient Conduction, Lumped Capacitance|next module]] → · [[ME 452 - A.5 Which Tool Do I Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]
+> ← [[ME 452 - Module 4 - Extended Surfaces (Fins)|previous module]] · [[ME 452 - Home|vault home]] · [[ME 452 - Module 6A - Transient Conduction, Lumped Capacitance|next module]] → · [[ME 452 - A.5 Which Tool To Use|which tool to use]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|the derivations to reproduce cold]]

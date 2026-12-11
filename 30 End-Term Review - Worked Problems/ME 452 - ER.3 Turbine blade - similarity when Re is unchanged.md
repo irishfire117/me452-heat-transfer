@@ -138,7 +138,7 @@ So the clean answer is right to a few percent, and — as the book's comment say
 
 ## Links
 
-[[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 `Re`, `Pr`, `Nu` — the similarity parameters]] · [[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1 `h` is the wall gradient]] · [[ME 452 - 8.1 Similarity - what the word actually means|8.1 what similarity means]] · [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 `Pr`]] · [[ME 452 - A.3 Dimensionless Groups|A.3 dimensionless groups]] · [[ME 452 - A.5 Which Tool Do I Use|A.5 decision tree]]
+[[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 `Re`, `Pr`, `Nu` — the similarity parameters]] · [[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1 `h` is the wall gradient]] · [[ME 452 - 8.1 Similarity - what the word actually means|8.1 what similarity means]] · [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 `Pr`]] · [[ME 452 - A.3 Dimensionless Groups|A.3 dimensionless groups]] · [[ME 452 - A.5 Which Tool To Use|A.5 decision tree]]
 
 Previous: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]] · Next: [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4 — naphthalene cylinder]]
 

@@ -7,19 +7,17 @@ up: "[[ME 452 - Home]]"
 src: 91_appendix_traps.md
 ---
 
-# ME 452 — Appendix B — The traps that actually cost you marks in this course
+# ME 452 — Appendix B — The traps that actually cost marks in heat transfer courses
 
-Built from  (), the graded the first midterm , and the second midterm .
-Every item below is a mistake that was actually made and graded, not a generic warning. Read this
+These are common mistakes seen across heat transfer courses, not generic warnings. Read this
 before each exam, and read the Traps subsection at the end of the matching Part.
 
 ---
 
 ## B.1 The six habits that carry across every module
 
-Your setup and your math have been strong all semester. The marks lost have been lost at the
-**reading, wording, and "why" step** — which is exactly what a conceptual, no-plug-and-chug exam
-grades.
+Setup and math are usually strong. Marks are lost at the **reading, wording, and "why" step** —
+which is exactly what a conceptual, no-plug-and-chug exam grades.
 
 ```
 1. SAY THE DIRECTION AND THE SIGN IN WORDS        (#1, #4, #5, #22)
@@ -136,9 +134,7 @@ Two more tests worth carrying:
 
 ---
 
-## B.7 the first midterm  — the two things that would have cost real marks
-
-Both were graded full credit anyway; do not repeat them on the take-home final.
+## B.7 Common midterm mistakes — the two things that would have cost real marks
 
 1.  cancelled `x²` against `L²` without stating why the nondimensional group appears.
 2. **** answered "does not satisfy" when the proposed `T(r)` **does** satisfy the heat equation

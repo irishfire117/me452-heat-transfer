@@ -61,21 +61,21 @@ convection correlations and an erf table.
 | `the first midterm`, `the second midterm` | the graded exams: finite-volume/ghost cell, lumped capacitance, semi-infinite with constant surface temperature |
 | `the midterm review`, `the first-midterm practice` + `_Key.md`, `the second-midterm practice`, `the second-midterm practice`, `the first homework`, `the second homework` | practice sets and keys |
 
-## C.3 The teaching scaffold built this semester
+## C.3 The teaching scaffold
 
 | File | What it is |
 |---|---|
 | `README.md` | lesson format + the slide-file ↔ syllabus-module numbering map |
 | `M1_M2_Modes_Fourier_HeatEq.md`, `M3_1D_Steady_Conduction.md`, `M4b_Fins_Remainder.md`, `M5_Numerical.md`, `M6_Transient.md`, `M6_Coverage.md`, `M7_Convection_Concepts.md`, `M8_Mass_Transfer.md`, `M9_External_Convection.md`, `M10_Radiation.md` | teach → check units, one packet per module |
-| `Keys.md` | answers to every check question (tutor side) |
+| `Keys.md` | answers to every check question |
 |  | the accumulated mistakes, with the rule for next time and cold-retry status — the raw material for Appendix B |
 | `Textbook_Map.md` | the page map above, plus the on-disk inventory |
 | `the midterm assistance`, `the Module 6 review plan`, `the study plan` | concept spine, 40-question self-test, dated checkpoints |
 | `the session records`, `transcripts/` | session records and readable session transcripts |
 
-## C.4 The solvers you built yourself (do not lose these)
+## C.4 Finite-difference and flow solvers
 
-These are the thing that made ghost cells and boundary layers click, so they are cited inside Part 4
+These solvers make ghost cells and boundary layers concrete, so they are cited inside Part 4
 and Part 7.
 
 | File | What it solves | What it teaches |

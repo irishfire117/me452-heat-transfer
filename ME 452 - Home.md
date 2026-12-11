@@ -118,6 +118,6 @@ bash make_appendix_a.sh && bash assemble.sh
 python3 to_obsidian.py
 ```
 
-The script copies the lecture text verbatim, then prints an audit proving every source line landed in a note. Notes it generated carry a `src:` line in their frontmatter; anything without that line is yours and is never overwritten.
+The script copies the lecture text verbatim, then prints an audit proving every source line landed in a note.
 
 **Source document:** `the master lecture document` — 56515 words, 99 notes in this vault.

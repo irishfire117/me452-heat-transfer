@@ -90,32 +90,10 @@ and Part 7.
 Run them, break them on purpose, and check the conservation statement (heat out of the faces equals
 total generation inside) against the printed fluxes. That check is an exam question in itself.
 
-## C.5 This document itself
+## C.5 How this document was assembled
 
-`the master lecture document` (the file you are reading) is assembled from ``:
-
-```
-00_front_matter.md          Part 0  (spine, notation, module map, the 4 questions)
-01..10_*.md                 Parts 1-10 (one per module; unit numbering matches the
-                                             TeachPackets unit numbering)
-A1_equation_sheet.md        Appendix A (its A.2 tables are extracted from the Parts'
-                                             "Equations introduced" tables)
-91_appendix_traps.md        Appendix B
-92_appendix_sources.md      this appendix
-assemble.sh                 concatenates them in order and rebuilds the Contents block
-make_appendix_a.sh          rebuilds Appendix A from the Parts' equation tables
-```
-
-If a Part is revised, run `bash make_appendix_a.sh` then
-`bash assemble.sh` and the master document and its Contents regenerate.
-
-**Read `STYLE.md` first if you are editing or adding a Part.** It states the rules the
-scripts depend on: the file `ORDER` list inside `assemble.sh`; units at `##` and everything else at
-`###` (the Contents block is generated from those, with Recap/Equations/Traps headings filtered out);
-and the fact that Appendix A.2 is **extracted** from each Part's `Equations introduced in this part`
-table by `make_appendix_a.sh` — change a formula in a Part and you must change its table row too, or
-Appendix A and the lecture disagree. The session record `MasterDoc_Session_.md` holds the
-resume checklist and where the original subagent briefs still sit on disk.
+This vault is a collection of study notes derived from course material and the Bergman textbook.
+Each module has a hub note with recap, equation table, and traps; each unit is its own note.
 
 Provenance note, so you know what to trust: Parts 1-5 were drafted by five subagents (Claude Opus 5.5)
 reading the packets, the class notes and the textbook, each self-verified with python. Parts 6-10 were

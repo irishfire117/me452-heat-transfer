@@ -59,7 +59,7 @@ $\dot{q}$ $\mathrm{W/m^3}$. Everything is steady, so time $t$ never appears.
 5. Cylinder: $kr\frac{dT}{dr} = C_1$ -> $q_r$ const, $q'' \propto 1/r$, ln profile, $R = \frac{\ln(r_2/r_1)}{2\pi L k}$.
 6. Sphere: $kr^2\frac{dT}{dr} = C_1$ -> 1/r profile, $R = \frac{1/r_1 - 1/r_2}{4\pi k}$, limit $\frac{1}{4\pi k r_1}$.
 7. Critical radius: $\frac{dR'_{tot}}{dr} = 0$ -> $k/h$ (cylinder), $2k/h$ (sphere), plus the sign check.
-8. Generating slab: parabola, $T_{max}$, $q''(x) = \dot{q}x$, $T_s$ by global balance, closing check.
+8. Generating slab: parabola, $T_{\max}$, $q''(x) = \dot{q}x$, $T_s$ by global balance, closing check.
 9. Generating cylinder/sphere: $C_1 = 0$ at $r = 0$, $T_s$ via $V/A_s$, parabolas.
 10. Hollow generating cylinder (ln r term survives); core + sleeve circuit with $q = \dot{q}V_{core}$.
 
@@ -82,7 +82,7 @@ $\dot{q}$ $\mathrm{W/m^3}$. Everything is steady, so time $t$ never appears.
 | $R = \frac{1/r_1 - 1/r_2}{4\pi k} \to \frac{1}{4\pi k r_1}$ | shell; $r_2 \to \infty$ | $\mathrm{K/W}$ | finite in infinite medium | Eqs 3.40-3.41, PDF p155 |
 | $r_{cr} = k_{ins}/h$ (cyl), $2k_{ins}/h$ (sphere) | insulated wire/sphere, const $h$ | m | radius of MAX loss | Ex 3.6, PDF p153; Table 3.3, PDF p156 |
 | $\dot{q} = I^2R_e/V$ | uniform Joule heating | $\mathrm{W/m^3}$ | generation per volume | Eq 3.43, PDF p156 |
-| $T(x) = T_s + \frac{\dot{q}L^2}{2k}\left(1 - \frac{x^2}{L^2}\right)$; $T_{max} = T_s + \frac{\dot{q}L^2}{2k}$ | slab, uniform $\dot{q}$, $\frac{dT}{dx} = 0$ at $x = 0$ | K | parabola, max at center | Eqs 3.47-3.48, PDF p157-158 |
+| $T(x) = T_s + \frac{\dot{q}L^2}{2k}\left(1 - \frac{x^2}{L^2}\right)$; $T_{\max} = T_s + \frac{\dot{q}L^2}{2k}$ | slab, uniform $\dot{q}$, $\frac{dT}{dx} = 0$ at $x = 0$ | K | parabola, max at center | Eqs 3.47-3.48, PDF p157-158 |
 | $q''(x) = \dot{q}x$ | same | $\mathrm{W/m^2}$ | flux builds with $x$ | derived from Eq 3.47 |
 | $T_s = T_\infty + \frac{\dot{q}L}{h}$ | same, convective face | K | generated = convected | Eq 3.51, PDF p158 |
 | $T(r) = T_s + \frac{\dot{q}r_o^2}{4k}\left(1 - \frac{r^2}{r_o^2}\right)$; $T_s = T_\infty + \frac{\dot{q}r_o}{2h}$ | solid cylinder, uniform $\dot{q}$ | K | $V/A_s = r_o/2$ | Eqs 3.58, 3.60, PDF p163 |

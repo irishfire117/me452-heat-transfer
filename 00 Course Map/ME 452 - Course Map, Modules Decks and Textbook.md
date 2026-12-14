@@ -36,7 +36,7 @@ src: "00_front_matter.md#Map of the course: syllabus module ↔ slide deck ↔ t
    syllabus [[ME 452 - Module 9 - Convective Mass Transfer|Module 9]] (mass transfer) is the deck named `the Module 8 slides` and the packet
    `M8_Mass_Transfer.md`. This document follows the **syllabus** numbering.
 
-**[[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|Module 5]] is genuinely not in the textbook.** the instructor said so in the the lecture: the book solves
+**[[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|Module 5]] is genuinely not in the textbook.** the instructor said so in the lecture: the book solves
 with the finite-volume method and nodes on the boundary; he teaches finite differences on
 cell-centered blocks. [[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|Part 4]] teaches **his** method first and the textbook's version second, because
 that is the version that will be graded.

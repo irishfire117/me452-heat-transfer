@@ -35,7 +35,7 @@ src: 05_M6a_lumped.md
 
 ## What this module is about
 
-Scope: Bergman 8ed 5.1-5.3 (PDF p278-296), the Module 6 slides 2-9, the the lecture, booklet p2.
+Scope: Bergman 8ed 5.1-5.3 (PDF p278-296), the Module 6 slides 2-9, the lecture, booklet p2.
 
 Notation. **Capital $T$ = temperature (K or C). Lowercase $t$ = time (s).** $\rho$ ($\mathrm{kg/m^3}$), $c_p$ ($\mathrm{J/(kg\cdot K)}$), $V$ ($\mathrm{m^3}$), $A_s$ = surface area ($\mathrm{m^2}$), $h$ ($\mathrm{W/(m^2\cdot K)}$), $k$ = conductivity of the SOLID ($\mathrm{W/(m\cdot K)}$), $\dot{q}$ ($\mathrm{W/m^3}$), $T_\infty$ = fluid temperature, $T_{sur}$ = radiating surroundings, $\varepsilon$ = emissivity (-), $\sigma$ = $5.67\times10^{-8}$ $\mathrm{W/(m^2\cdot K^4)}$. Bergman writes $c$ for $c_p$ in Chapter 5; a solid is effectively incompressible, so $c_p = c_v = c$.
 

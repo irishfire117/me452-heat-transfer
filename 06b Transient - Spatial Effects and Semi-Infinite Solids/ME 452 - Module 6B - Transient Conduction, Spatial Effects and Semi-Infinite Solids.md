@@ -91,7 +91,7 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 | $q''_s = \frac{k(T_s - T_i)}{\sqrt{\pi\alpha t}}$ | Case 1 | $\mathrm{W/m^2}$, decays as $t^{-1/2}$ | surface flux falls as the profile flattens | 5.61 |
 | $T - T_i = \left[\frac{2q''_o\sqrt{\alpha t/\pi}}{k}\right]e^{-x^2/4\alpha t} - \frac{q''_o x}{k}\operatorname{erfc}(\ldots)$ | Case 2, constant flux | $T_s - T_i = \frac{2q''_o\sqrt{\alpha t/\pi}}{k}$ | imposed flux forces $T_s$ to climb like $\sqrt{t}$ | 5.62 |
 | $\frac{T-T_i}{T_\infty-T_i} = \operatorname{erfc}(\eta) - e^{hx/k + h^2\alpha t/k^2}\operatorname{erfc}\!\left(\eta + \frac{h\sqrt{\alpha t}}{k}\right)$ | Case 3, convective surface | verified numerically | real quenching; $T_s$ approaches $T_\infty$ asymptotically | 5.63 |
-| $\delta_p = 2.3(\alpha t)^{1/2}$; semi-infinite if $\mathrm{Fo} < 0.2$ | 90% penetration definition | m | where [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|Part 6]]'s two tools hand off | 5.7 discussion, PDF p311 |
+| $\delta_p = 2.3(\alpha t)^{1/2}$; semi-infinite if $\mathrm{Fo} < 0.2$ | 90% penetration definition | $\mathrm{m}$ | where [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|Part 6]]'s two tools hand off | 5.7 discussion, PDF p311 |
 | $T_s = [m_A^{1/2}\ldots]$ effusivity-weighted contact temperature, $m = (k\rho c)^{1/2}$ | two semi-infinite bodies, negligible contact resistance | K | the temperature your skin actually touches | 5.66 |
 | $\frac{T - T_m}{T_s - T_m} = e^{-x\sqrt{\omega/2\alpha}}\sin(\omega t - x\sqrt{\omega/2\alpha})$ | periodic surface temperature, semi-infinite | $\omega$ in rad/s | damped, lagged temperature wave | 5.72, PDF p326 |
 

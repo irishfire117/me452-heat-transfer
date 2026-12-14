@@ -38,8 +38,8 @@ next: "[[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged]]"
 
 $$
 \begin{aligned}
-\text{W m}^{-1.5}\,\text{K}^{-1} \times \text{m}^{-0.5} &= \text{W m}^{-2}\,\text{K}^{-1} \rightarrow \text{W/m}^2\text{K} \quad \text{OK (laminar, } -0.5\text{)} \\
-\text{W m}^{-1.8}\,\text{K}^{-1} \times \text{m}^{-0.2} &= \text{W m}^{-2}\,\text{K}^{-1} \rightarrow \text{W/m}^2\text{K} \quad \text{OK (turbulent, } -0.2\text{)}
+\mathrm{W\,m^{-1.5}\,K^{-1}} \times \mathrm{m}^{-0.5} &= \mathrm{W\,m^{-2}\,K^{-1}} \rightarrow \mathrm{W/(m^2\cdot K)} \quad \text{OK (laminar, } -0.5\text{)} \\
+\mathrm{W\,m^{-1.8}\,K^{-1}} \times \mathrm{m}^{-0.2} &= \mathrm{W\,m^{-2}\,K^{-1}} \rightarrow \mathrm{W/(m^2\cdot K)} \quad \text{OK (turbulent, } -0.2\text{)}
 \end{aligned}
 $$
 
@@ -65,8 +65,8 @@ $$
 
 $$
 \begin{aligned}
-\text{300 K:}\quad \nu &= \frac{855\times10^{-6}}{997} = 8.58\times10^{-7}\ \text{m}^2\text{/s} \rightarrow x_c = \frac{5\times10^5 \times 8.58\times10^{-7}}{1} = 0.429\ \text{m} \\
-\text{350 K:}\quad \nu &= \frac{365\times10^{-6}}{974} = 3.75\times10^{-7}\ \text{m}^2\text{/s} \rightarrow x_c = \frac{5\times10^5 \times 3.75\times10^{-7}}{1} = 0.187\ \text{m}
+\text{300 K:}\quad \nu &= \frac{855\times10^{-6}}{997} = 8.58\times10^{-7}\ \mathrm{m^2/s} \rightarrow x_c = \frac{5\times10^5 \times 8.58\times10^{-7}}{1} = 0.429\ \mathrm{m} \\
+\text{350 K:}\quad \nu &= \frac{365\times10^{-6}}{974} = 3.75\times10^{-7}\ \mathrm{m^2/s} \rightarrow x_c = \frac{5\times10^5 \times 3.75\times10^{-7}}{1} = 0.187\ \mathrm{m}
 \end{aligned}
 $$
 
@@ -97,7 +97,7 @@ $$
 \text{laminar area} &= \frac{395}{0.5} \times 0.429^{0.5} = 790 \times 0.655 = 517 \\
 \text{turbulent area} &= \frac{2330}{0.8}\left(0.6^{0.8} - 0.429^{0.8}\right) = 2912.5 \times 0.1563 = 456 \\
 \text{total} &= 973 \\
-\bar{h} &= \frac{973}{0.6\ \text{m}} = 1622 \approx 1620\ \text{W/m}^2\text{K}
+\bar{h} &= \frac{973}{0.6\ \mathrm{m}} = 1622 \approx 1620\ \mathrm{W/(m^2\cdot K)}
 \end{aligned}
 $$
 
@@ -108,7 +108,7 @@ $$
 \text{laminar area} &= \frac{477}{0.5} \times 0.187^{0.5} = 954 \times 0.432 = 413 \\
 \text{turbulent area} &= \frac{3600}{0.8}\left(0.6^{0.8} - 0.187^{0.8}\right) = 4500 \times 0.403 = 1812 \\
 \text{total} &= 2225 \\
-\bar{h} &= \frac{2225}{0.6\ \text{m}} = 3708 \approx 3710\ \text{W/m}^2\text{K}
+\bar{h} &= \frac{2225}{0.6\ \mathrm{m}} = 3708 \approx 3710\ \mathrm{W/(m^2\cdot K)}
 \end{aligned}
 $$
 
@@ -127,9 +127,9 @@ $$
 
 $$
 \begin{aligned}
-\text{300 K:}\quad h_{\text{lam}}(x_c) &= 395 \times 0.429^{-0.5} = 603\ \text{W/m}^2\text{K} \\
-h_{\text{turb}}(x_c) &= 2330 \times 0.429^{-0.2} = 2760\ \text{W/m}^2\text{K} \quad \text{(4.6}\times\text{ jump)} \\
-\text{350 K:}\quad 1102 &\rightarrow 5032\ \text{W/m}^2\text{K} \quad \text{(4.6}\times\text{ jump)}
+\text{300 K:}\quad h_{\text{lam}}(x_c) &= 395 \times 0.429^{-0.5} = 603\ \mathrm{W/(m^2\cdot K)} \\
+h_{\text{turb}}(x_c) &= 2330 \times 0.429^{-0.2} = 2760\ \mathrm{W/(m^2\cdot K)} \quad \text{(4.6}\times\text{ jump)} \\
+\text{350 K:}\quad 1102 &\rightarrow 5032\ \mathrm{W/(m^2\cdot K)} \quad \text{(4.6}\times\text{ jump)}
 \end{aligned}
 $$
 

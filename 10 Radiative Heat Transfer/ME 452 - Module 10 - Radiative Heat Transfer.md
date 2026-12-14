@@ -57,7 +57,7 @@ $\alpha$ and $\varepsilon$ are properties of the **wavelength** as much as of th
 2. Solid angle $d\omega = \frac{dA_n}{r^2}$ and $E = \int_{\text{hemisphere}} I \cos\theta\, d\omega = \pi I$ for a diffuse
    emitter — including why the answer is $\pi$ and not $2\pi$.
 3. $E_b = \sigma T^4$ as the integral of Planck's law; $I_b = \frac{\sigma T^4}{\pi}$; the radiation constants
-   $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mathrm{\mu m\cdot K}$, $C_3 = 2898\ \mathrm{\mu m\cdot K}$.
+   $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mu\mathrm{m\cdot K}$, $C_3 = 2898\ \mu\mathrm{m\cdot K}$.
 4. Wien's law by differentiating Planck's law; the peak wavelengths for $300\,\mathrm{K}$, $1000\,\mathrm{K}$, $5800\,\mathrm{K}$.
 5. Band fractions $F(0 \to \lambda)$ as a function of the product $\lambda T$, and $F(\lambda_1 \to \lambda_2)$
    as a difference.
@@ -79,8 +79,8 @@ $\alpha$ and $\varepsilon$ are properties of the **wavelength** as much as of th
 | $\alpha + \rho + \tau = 1$ | always (surface energy accounting) | dimensionless | nothing disappears; opaque means $\tau = 0$ | 12.15–12.17 |
 | $d\omega = \frac{dA_n}{r^2}$ | geometry of a beam | $\mathrm{sr}$ | the area a cone cuts on a unit sphere | 12.2 |
 | $E = \int_{\text{hemisphere}} I_e \cos\theta\, d\omega = \pi I$ | diffuse emitter | $I$: $\mathrm{W/(m^2\cdot sr)}$ | hemisphere of projected directions sums to $\pi$ | 12.14, 12.20 |
-| $E_{\lambda,b} = \frac{C_1}{\lambda^5 \left(e^{\frac{C_2}{\lambda T}} - 1\right)}$ | blackbody spectral emission | $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mathrm{\mu m\cdot K}$, $\lambda$ in $\mathrm{\mu m}$ | the shape of the spectrum | 12.30 |
-| $\lambda_{max} T = 2898\ \mathrm{\mu m\cdot K}$ | peak of the Planck curve | $\mathrm{\mu m\cdot K}$ | hotter means shorter peak | 12.31 |
+| $E_{\lambda,b} = \frac{C_1}{\lambda^5 \left(e^{\frac{C_2}{\lambda T}} - 1\right)}$ | blackbody spectral emission | $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mu\mathrm{m\cdot K}$, $\lambda$ in $\mu\mathrm{m}$ | the shape of the spectrum | 12.30 |
+| $\lambda_{\max} T = 2898\ \mu\mathrm{m\cdot K}$ | peak of the Planck curve | $\mu\mathrm{m\cdot K}$ | hotter means shorter peak | 12.31 |
 | $E_b = \sigma T^4$, $\sigma = 5.670\times10^{-8}$ | blackbody, integrated | $\mathrm{W/m^2}$ | area under the curve | 12.32 |
 | $I_b = \frac{\sigma T^4}{\pi}$ | blackbody (diffuse) | $\mathrm{W/(m^2\cdot sr)}$ | intensity per steradian | 12.33 |
 | $F(0\to\lambda) = f(\lambda T)$; $F(\lambda_1\to\lambda_2) = F_2 - F_1$ | band emission | dimensionless | fraction of output below a wavelength | 12.34–12.35, Table 12.2 (PDF p746) |

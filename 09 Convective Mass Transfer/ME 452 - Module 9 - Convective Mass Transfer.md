@@ -84,7 +84,7 @@ $\mathrm{Sh}$, $h$ ↔ $h_m$.
 | $j_H = \mathrm{St}\,\mathrm{Pr}^{2/3} = \mathrm{St}_m\,\mathrm{Sc}^{2/3} = j_M$ | $0.6 < \mathrm{Pr}, \mathrm{Sc} < 60$(3000) | — | Chilton–Colburn: the analogy that survives real fluids | 6.7.3 |
 | $N_A = \frac{C D_{AB}}{L}(x_{A,1} - x_{A,2})$ | equimolar counterdiffusion, steady, 1D | $\mathrm{kmol/(m^2\cdot s)}$ | linear profile, $R = \frac{L}{C D_{AB} A}$ | 14.4, Table 14.1 |
 | $N_A = \frac{C D_{AB}}{L} \ln\left[\frac{1 - x_{A,2}}{1 - x_{A,1}}\right]$ | unimolar through stagnant B | $\mathrm{kmol/(m^2\cdot s)}$ | mixture drift adds to A's flux | 14.4 (Stefan) |
-| $h(T_\infty - T_s) + \alpha G = \varepsilon\sigma(\dots) + n_A'' h_{fg}$ | evaporating/condensing surface | $\mathrm{W/m^2}$ | the latent flux is an energy flux | Ch 6.7.2 style balance |
+| $h(T_\infty - T_s) + \alpha G = \varepsilon\sigma T_s^4 + n_A'' h_{fg}$ | evaporating/condensing surface | $\mathrm{W/m^2}$ | the latent flux is an energy flux | Ch 6.7.2 style balance |
 
 ## Traps in this part
 

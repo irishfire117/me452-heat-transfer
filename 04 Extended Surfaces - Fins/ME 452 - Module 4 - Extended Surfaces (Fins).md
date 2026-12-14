@@ -90,7 +90,7 @@ excess temperature; Greek is spelled out (theta, eta, eps).
 
 - **Effectiveness vs efficiency (#16).** Name the ratio. $\eta_f$ vs perfect fin, capped at 1; $\varepsilon_f$ vs no
   fin, uncapped. $\varepsilon_f < 1$ is possible; $\eta_f > 1$ is not.
-- **Why $\eta_f \le 1$ (#15):** $q_{max}$ is a hypothetical fin all at $T_b$, not "the heat that entered."
+- **Why $\eta_f \le 1$ (#15):** $q_{\max}$ is a hypothetical fin all at $T_b$, not "the heat that entered."
 - **"Approaches 1," not "gets large" (#14).**
 - **$\varepsilon_f < 1$ does not heat the wall (#17):** it removes less than the bare patch, so it insulates.
 - **Flipped headlines (#13, #18, #19):** larger $m$ → tip **closer** to $T_\infty$ (steel); fins pay most in

@@ -95,7 +95,7 @@ $\nu_{\text{gas}}$ is the kinematic viscosity of the **boundary-layer fluid**, i
 
 $$
 \begin{aligned}
-h_m &= \frac{\mathrm{Sh}_L\,D_{AB}}{L} = \frac{83.2 \times 2.92\times10^{-5}\ \mathrm{m^2/s}}{0.1\ \text{m}} = 0.0243\ \text{m/s} \approx 0.024\ \text{m/s}
+h_m &= \frac{\mathrm{Sh}_L\,D_{AB}}{L} = \frac{83.2 \times 2.92\times10^{-5}\ \mathrm{m^2/s}}{0.1\ \mathrm{m}} = 0.0243\ \mathrm{m/s} \approx 0.024\ \mathrm{m/s}
 \end{aligned}
 $$
 
@@ -107,7 +107,7 @@ $$
 \begin{aligned}
 h_m &= h\,\frac{D_{AB}}{k}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} \\
 &= 25 \times \frac{2.92\times10^{-5}}{0.030} \times \left(\frac{0.72}{0.724}\right)^{1/3} \\
-&= 25 \times 9.72\times10^{-4} \times 0.998 = 0.0243\ \text{m/s}
+&= 25 \times 9.72\times10^{-4} \times 0.998 = 0.0243\ \mathrm{m/s}
 \end{aligned}
 $$
 

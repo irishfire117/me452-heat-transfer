@@ -32,17 +32,17 @@ the exams actually ask.
 
 | Symbol | Meaning | Units |
 |---|---|---|
-| `T` | temperature (always capital) | K or C |
-| `t` | time (always lowercase) | s |
-| `q`, `q'`, `q''`, `q̇` | rate, per length, per area (flux), generation per volume | W, W/m, W/m^2, W/m^3 |
-| `Ts` / `T∞` / `Tsur` | surface / free-stream fluid / surroundings temperature | K |
-| `θ` | excess temperature, `T − T∞` (or `T − Ti` for transient) | K |
-| `k` | thermal conductivity (a property) | W/(m·K) |
-| `h`, `h_r`, `h_m` | convection / radiation-linearized / convection mass transfer coefficient | W/(m^2·K), W/(m^2·K), m/s |
-| `α = k/(ρ cp)` | thermal diffusivity | m^2/s |
-| `ν = μ/ρ` | kinematic viscosity (momentum diffusivity) | m^2/s |
-| `D_AB` | binary mass diffusivity | m^2/s |
-| `σ` | Stefan–Boltzmann constant, 5.670e-8 | W/(m^2·K^4) |
+| $T$ | temperature (always capital) | K or C |
+| $t$ | time (always lowercase) | s |
+| $q$, $q'$, $q''$, $\dot{q}$ | rate, per length, per area (flux), generation per volume | W, W/m, W/m^2, W/m^3 |
+| $T_s$ / $T_\infty$ / $T_{sur}$ | surface / free-stream fluid / surroundings temperature | K |
+| $\theta$ | excess temperature, $T - T_\infty$ (or $T - T_i$ for transient) | K |
+| $k$ | thermal conductivity (a property) | W/(m·K) |
+| $h$, $h_r$, $h_m$ | convection / radiation-linearized / convection mass transfer coefficient | W/(m^2·K), W/(m^2·K), m/s |
+| $\alpha = \frac{k}{\rho c_p}$ | thermal diffusivity | m^2/s |
+| $\nu = \frac{\mu}{\rho}$ | kinematic viscosity (momentum diffusivity) | m^2/s |
+| $D_{AB}$ | binary mass diffusivity | m^2/s |
+| $\sigma$ | Stefan–Boltzmann constant, $5.670 \times 10^{-8}$ | W/(m^2·K^4) |
 
 Capital **T** for temperature and lowercase **t** for time is not cosmetic: nearly every equation in
 Module 6 contains both, and mixing them is a logged error in this course.
@@ -61,7 +61,7 @@ Module 6 contains both, and mixing them is a logged error in this course.
 Compiled   (, , the professor, ).
 Primary source: **Bergman, Lavine, Incropera, DeWitt, _Fundamentals of Heat and Mass Transfer_, 8th ed.**
 (on disk as ``). Every page citation below is a
-**PDF page**; printed page = PDF page − 24. Secondary sources: the [[ME 452 - Modules 1-2 - Modes, Fourier's Law and the Heat Equation|Module 1]]–9 slide decks,
+**PDF page**; $\text{printed page} = \text{PDF page} - 24$. Secondary sources: the [[ME 452 - Modules 1-2 - Modes, Fourier's Law and the Heat Equation|Module 1]]–9 slide decks,
 `class notes`, the lecture recording, the `` lessons built from
 those decks, and the  record of mistakes actually made in this course.
 

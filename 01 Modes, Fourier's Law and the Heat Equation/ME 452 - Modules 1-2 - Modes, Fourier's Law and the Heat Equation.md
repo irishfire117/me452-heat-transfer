@@ -42,19 +42,19 @@ src: 01_M1_M2.md
 
 Spine for Modules 1-4: **an energy balance plus a rate law for each way energy crosses the
 boundary.** Every the first midterm question was heat equation -> integrate -> BCs -> energy check.
-Capital T = temperature, lowercase t = time; read d/dx, d/dt as partials when T = T(x,t).
+Capital $T$ = temperature, lowercase $t$ = time; read $d/dx$, $d/dt$ as partials when $T = T(x,t)$.
 
 ## Recap: what you must be able to derive cold
 
-1. E_in = E_out at a surface (shrink the CV thickness to zero).
-2. Units of k, h, sigma from the rate laws.
+1. $E_{in} = E_{out}$ at a surface (shrink the CV thickness to zero).
+2. Units of $k$, $h$, $\sigma$ from the rate laws.
 3. Why radiation needs kelvin.
-4. Net radiation (emitted minus absorbed) and h_r by factoring.
-5. q'' normal to isotherms; q_n'' = -k dT/dn.
-6. The 1D heat equation on a slab dx, units-checked, terms named.
+4. Net radiation (emitted minus absorbed) and $h_r$ by factoring.
+5. $q''$ normal to isotherms; $q''_n = -k\frac{dT}{dn}$.
+6. The 1D heat equation on a slab $dx$, units-checked, terms named.
 7. Cylindrical and spherical radial forms from a shell.
-8. Steady, q̇ = 0: wall T linear, cylinder T = C1 ln r + C2; q constant, q'' ~ 1/r.
-9. Given T(x): steady?, q̇, face fluxes with directions, energy check.
+8. Steady, $\dot{q} = 0$: wall $T$ linear, cylinder $T = C_1\ln r + C_2$; $q$ constant, $q'' \sim 1/r$.
+9. Given $T(x)$: steady?, $\dot{q}$, face fluxes with directions, energy check.
 10. The convective BC at either face from in = out.
 11. Two BCs per spatial direction, one IC, from derivative orders.
 
@@ -62,36 +62,36 @@ Capital T = temperature, lowercase t = time; read d/dx, d/dt as partials when T 
 
 | Equation | Applies when | Units | Meaning | Source |
 |---|---|---|---|---|
-| E_in - E_out + E_g = E_st | any control volume | W | in - out + made = stored | PDF p39, Eq 1.12c |
-| E_st = rho cp V dT/dt | fixed mass, no phase change | W | storage rate | PDF p100 |
-| E_in = E_out | any surface, even transient | W | surface stores nothing | PDF p49, Eq 1.13 |
-| q'' = -k grad T; q_n'' = -k dT/dn | conduction, isotropic | W/m^2 | flux runs down the gradient | PDF p85-86, Eq 2.2-2.4 |
-| q'' = h (Ts - T∞) | surface to moving fluid | W/m^2 | Newton cooling, h empirical | PDF p32, Eq 1.3a |
-| h = -k_f (dT/dy at 0)/(Ts - T∞) | wall, no slip | W/(m^2 K) | fluid wall gradient | PDF p30 |
-| E = eps sigma Ts^4; q''_rad = eps sigma (Ts^4 - Tsur^4) | gray surface, large surroundings, K | W/m^2 | emitted; emitted minus absorbed | PDF p33-34, Eq 1.5, 1.7 |
-| h_r = eps sigma (Ts + Tsur)(Ts^2 + Tsur^2) | same, linearized | W/(m^2 K) | radiation as a coefficient | PDF p34, Eq 1.9 |
-| d/dx(k dT/dx) + ... + q̇ = rho cp dT/dt | Cartesian conduction | W/m^3 | net conduction in + gen = storage | PDF p101, Eq 2.19 |
-| del^2 T + q̇/k = (1/alpha) dT/dt | constant k; alpha = k/(rho cp) | K/m^2 | constant-k form | PDF p101, Eq 2.21 |
-| (1/r) d/dr(k r dT/dr) + q̇ = rho cp dT/dt | cylinder, radial | W/m^3 | area 2 pi r L | PDF p103, Eq 2.26 |
-| (1/r^2) d/dr(k r^2 dT/dr) + q̇ = rho cp dT/dt | sphere, radial | W/m^3 | area 4 pi r^2 | PDF p103, Eq 2.29 |
-| q_phi'' = -(k/r) dT/dphi | angular direction | W/m^2 | gradient per arc length | PDF p102, Eq 2.25 |
-| T = Ts; -k dT/dx = q_s''; dT/dx = 0; -k dT/dx at 0 = h (T∞ - T(0,t)) | face x = 0 | K; W/m^2 | 1st / 2nd / adiabatic / 3rd kind | PDF p107, Eq 2.31-2.34 |
+| $E_{in} - E_{out} + E_g = E_{st}$ | any control volume | W | in - out + made = stored | PDF p39, Eq 1.12c |
+| $E_{st} = \rho c_p V\frac{dT}{dt}$ | fixed mass, no phase change | W | storage rate | PDF p100 |
+| $E_{in} = E_{out}$ | any surface, even transient | W | surface stores nothing | PDF p49, Eq 1.13 |
+| $q'' = -k\nabla T$; $q''_n = -k\frac{dT}{dn}$ | conduction, isotropic | W/m^2 | flux runs down the gradient | PDF p85-86, Eq 2.2-2.4 |
+| $q'' = h(T_s - T_\infty)$ | surface to moving fluid | W/m^2 | Newton cooling, $h$ empirical | PDF p32, Eq 1.3a |
+| $h = \dfrac{-k_f\,\frac{dT}{dy}\big\vert_{y=0}}{T_s - T_\infty}$ | wall, no slip | W/(m^2 K) | fluid wall gradient | PDF p30 |
+| $E = \varepsilon\sigma T_s^4$; $q''_{rad} = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | gray surface, large surroundings, K | W/m^2 | emitted; emitted minus absorbed | PDF p33-34, Eq 1.5, 1.7 |
+| $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | same, linearized | W/(m^2 K) | radiation as a coefficient | PDF p34, Eq 1.9 |
+| $\frac{d}{dx}\left(k\frac{dT}{dx}\right) + \cdots + \dot{q} = \rho c_p\frac{dT}{dt}$ | Cartesian conduction | W/m^3 | net conduction in + gen = storage | PDF p101, Eq 2.19 |
+| $\nabla^2 T + \frac{\dot{q}}{k} = \frac{1}{\alpha}\frac{dT}{dt}$ | constant k; $\alpha = \frac{k}{\rho c_p}$ | K/m^2 | constant-k form | PDF p101, Eq 2.21 |
+| $\frac{1}{r}\frac{d}{dr}\left(kr\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | cylinder, radial | W/m^3 | area $2\pi r L$ | PDF p103, Eq 2.26 |
+| $\frac{1}{r^2}\frac{d}{dr}\left(kr^2\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | sphere, radial | W/m^3 | area $4\pi r^2$ | PDF p103, Eq 2.29 |
+| $q''_\phi = -\frac{k}{r}\frac{dT}{d\phi}$ | angular direction | W/m^2 | gradient per arc length | PDF p102, Eq 2.25 |
+| $T = T_s$; $-k\frac{dT}{dx} = q''_s$; $\frac{dT}{dx} = 0$; $-k\frac{dT}{dx}\big\vert_{x=0} = h(T_\infty - T(0,t))$ | face $x = 0$ | K; W/m^2 | 1st / 2nd / adiabatic / 3rd kind | PDF p107, Eq 2.31-2.34 |
 
 ## Traps in this module
 
 1. **Sign without meaning** : say "cooling", say the direction.
-2. **dT/dt vs dT/dx:** storage is the time derivative (#2); capital T, lowercase t.
+2. **$dT/dt$ vs $dT/dx$:** storage is the time derivative (#2); capital $T$, lowercase $t$.
 3. **"No t in T(x), so steady"** (#3).
 4. **Emission on the in side** (#5).
-5. **Wrong face:** convection/radiation act at Ts = T(L), not T(0) (#6).
+5. **Wrong face:** convection/radiation act at $T_s = T(L)$, not $T(0)$ (#6).
 6. **Literal question:** "what equation?" means write it (#7, #21).
 7. **Fourier's law is not the heat equation** (#8).
-8. **h in W/m^3:** h W/(m^2 K), k W/(m K), q̇ W/m^3 (#9).
-9. **Radial area:** cylinder 2 pi r L, sphere 4 pi r^2 (#11).
+8. **h in W/m^3:** $h$ W/(m^2 K), $k$ W/(m K), $\dot{q}$ W/m^3 (#9).
+9. **Radial area:** cylinder $2\pi r L$, sphere $4\pi r^2$ (#11).
 10. **Isotherm direction:** normal, toward **cold** (#22).
 11. **"Metals conduct because dense"** (#23).
 12. **Missing dx in the Taylor step** (#24).
-13. **Curved steady wall profile, q̇ = 0:** must be linear (#25).
+13. **Curved steady wall profile, $\dot{q} = 0$:** must be linear (#25).
 14. **Celsius in radiation.**
 15. **"Insulated" = flat everywhere:** zero slope only **at** the face.
 16. **Flipping one side of a BC** (#34).

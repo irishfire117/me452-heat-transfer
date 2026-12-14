@@ -34,4 +34,4 @@ Fo = α t / L^2      how far heat has diffused vs the body size  (how far along 
 Pr = ν / α          momentum diffusion vs heat diffusion        (δ vs δ_t)
 ```
 
-Everything else (`Nu`, `Re`, `Sc`, `Sh`, `Pe`, `St`, `Le`, `Gr`) is defined in [[ME 452 - Appendix A - Master Equation Sheet|Appendix A]].
+Everything else ($\mathrm{Nu}$, $\mathrm{Re}$, $\mathrm{Sc}$, $\mathrm{Sh}$, $\mathrm{Pe}$, $\mathrm{St}$, $\mathrm{Le}$, $\mathrm{Gr}$) is defined in [[ME 452 - Appendix A - Master Equation Sheet|Appendix A]].

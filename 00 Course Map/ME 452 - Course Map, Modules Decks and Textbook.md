@@ -29,7 +29,7 @@ src: "00_front_matter.md#Map of the course: syllabus module ↔ slide deck ↔ t
 
 **Two numbering traps, both inherited from the course files:**
 
-1. **Module number ≠ textbook chapter number.** Module 6 is textbook Chapter 5; [[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|Module 5]] is spread
+1. **Module number $\neq$ textbook chapter number.** Module 6 is textbook Chapter 5; [[ME 452 - Module 5 - Numerical Methods (Finite Differences, Ghost Cells, MATLAB)|Module 5]] is spread
    over textbook Ch 4.4–4.5 and 5.10. Off by one.
 2. **Modules 8 and 9 are swapped between the deck names and the syllabus.** Syllabus [[ME 452 - Module 8 - Convection Solution Methods (Blasius and Similarity)|Module 8]]
    (Blasius/similarity) is the deck named `the Module 9 slides` and the packet `M9_External_Convection.md`;

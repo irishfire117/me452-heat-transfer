@@ -15,118 +15,129 @@ prev: "[[ME 452 - ER.6 Ethylene glycol - delta over delta_t]]"
 # ME 452 — ER.7 · Gas X and liquid Y: the heat–mass analogy
 
 > [!summary] Answer
-> `h_m ≈ 0.024 m/s`.
-> `Nu_L = 83.3` and `Sh_L = 83.2` — almost identical, because this gas mixture happens to have `Pr ≈ Sc ≈ 0.72` (`Le ≈ 1`). The whole job is (a) borrow `C Re^m` from the heat case, (b) get `Sh` from `Nu` by the `(Sc/Pr)^(1/3)` swap, (c) convert `Sh` to `h_m` with `D_AB = ν/Sc`.
+> $h_m \approx 0.024$ m/s.
+> $\mathrm{Nu}_L = 83.3$ and $\mathrm{Sh}_L = 83.2$ — almost identical, because this gas mixture happens to have $\mathrm{Pr} \approx \mathrm{Sc} \approx 0.72$ ($\mathrm{Le} \approx 1$). The whole job is (a) borrow $C\,\mathrm{Re}^m$ from the heat case, (b) get $\mathrm{Sh}$ from $\mathrm{Nu}$ by the $\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3}$ swap, (c) convert $\mathrm{Sh}$ to $h_m$ with $D_{AB} = \frac{\nu}{\mathrm{Sc}}$.
 
 ## The problem, as printed on the slide
 
-> Consider cross flow of gas X over an object having a characteristic length of `L = 0.1 m`. For a Reynolds number of `1 × 10⁴`, the average heat transfer coefficient is `h = 25 W/m²·K`. The same object is then impregnated with liquid Y and subjected to the same flow conditions. Given the following thermophysical properties, what is the average convection mass transfer coefficient?
+> Consider cross flow of gas X over an object having a characteristic length of $L = 0.1$ m. For a Reynolds number of $1 \times 10^4$, the average heat transfer coefficient is $h = 25$ W/m²·K. The same object is then impregnated with liquid Y and subjected to the same flow conditions. Given the following thermophysical properties, what is the average convection mass transfer coefficient?
 
-| | `ν` (m²/s) | `k` (W/m·K) | `α` (m²/s) |
+| | $\nu$ (m²/s) | $k$ (W/m·K) | $\alpha$ (m²/s) |
 |---|---|---|---|
-| **Gas X** | 21 × 10⁻⁶ | 0.030 | **29 × 10⁻⁶** |
-| Liquid Y | 3.75 × 10⁻⁷ | 0.665 | 1.65 × 10⁻⁷ |
-| Vapor Y | 4.25 × 10⁻⁵ | 0.023 | 4.55 × 10⁻⁵ |
+| **Gas X** | $21 \times 10^{-6}$ | 0.030 | **$29 \times 10^{-6}$** |
+| Liquid Y | $3.75 \times 10^{-7}$ | 0.665 | $1.65 \times 10^{-7}$ |
+| Vapor Y | $4.25 \times 10^{-5}$ | 0.023 | $4.55 \times 10^{-5}$ |
 
-> Mixture of gas X–vapor Y: `Sc = 0.72`
+> Mixture of gas X–vapor Y: $\mathrm{Sc} = 0.72$
 
-Schematic: gas cloud "X(gas), `T∞`", flow arrows, a teardrop object wrapped in a thin wavy film (the liquid Y coating), `L = 0.1 m` across the object, a callout "Dry, `h_L = 25 W/m²·K` / or liquid Y, `h_m,L`", and a surface label **`T_sat = T∞`**.
+Schematic: gas cloud "X(gas), $T_\infty$", flow arrows, a teardrop object wrapped in a thin wavy film (the liquid Y coating), $L = 0.1$ m across the object, a callout "Dry, $h_L = 25$ W/m²·K / or liquid Y, $h_{m,L}$", and a surface label **$T_{\text{sat}} = T_\infty$**.
 
 **Two slide defects worth knowing:**
-1. The drawing labels `Re_L = 1×10⁻⁴`. The problem text says `1 × 10⁴`. Use `10⁴` — and note that `Re` cancels in this problem anyway, since both situations share it.
-2. Whole-page OCR reads Gas X's `α` as `20 × 10⁻⁶`. A digits-only OCR of the zoomed mantissa returns `29` every time, vision shows a closed-loop 9, and the textbook table says `29 × 10⁻⁶`. This mattered: `α = 20e-6` would give `Pr = 1.05` and `h_m = 0.021 m/s` (12 % low). Powers of ten in the table read `10°°`, `1077`, `107>` under ordinary OCR; cropping each superscript at 800 % gives −6, −7, −5 as printed.
+1. The drawing labels $\mathrm{Re}_L = 1\times10^{-4}$. The problem text says $1 \times 10^4$. Use $10^4$ — and note that $\mathrm{Re}$ cancels in this problem anyway, since both situations share it.
+2. Whole-page OCR reads Gas X's $\alpha$ as `20 × 10⁻⁶`. A digits-only OCR of the zoomed mantissa returns `29` every time, vision shows a closed-loop 9, and the textbook table says $29 \times 10^{-6}$. This mattered: $\alpha = 20\times10^{-6}$ would give $\mathrm{Pr} = 1.05$ and $h_m = 0.021$ m/s (12 % low). Powers of ten in the table read `10°°`, `1077`, `107>` under ordinary OCR; cropping each superscript at 800 % gives $-6$, $-7$, $-5$ as printed.
 
 ## Given · Find · Assumptions
 
 | | |
 |---|---|
-| Given | `L = 0.1` m, `Re_L = 1×10⁴`, `h_L = 25` W/m²·K in gas X; properties above; `Sc(mixture) = 0.72` |
-| Find | average `h_m` for sublimation/evaporation of Y into gas X, same object, same flow |
-| Assume | same geometry and flow ⇒ same `C` and `m` in `Nu = C Re^m Pr^(1/3)` and `Sh = C Re^m Sc^(1/3)`; **low mass-transfer rate** (the vapor blowing does not thicken the layer); steady; `T_sat = T∞` (drawn on the slide) so there is no latent-heat temperature drop to solve for |
+| Given | $L = 0.1$ m, $\mathrm{Re}_L = 1\times10^4$, $h_L = 25$ W/m²·K in gas X; properties above; $\mathrm{Sc}_{\text{mixture}} = 0.72$ |
+| Find | average $h_m$ for sublimation/evaporation of Y into gas X, same object, same flow |
+| Assume | same geometry and flow $\Rightarrow$ same $C$ and $m$ in $\mathrm{Nu} = C\,\mathrm{Re}^m\,\mathrm{Pr}^{1/3}$ and $\mathrm{Sh} = C\,\mathrm{Re}^m\,\mathrm{Sc}^{1/3}$; **low mass-transfer rate** (the vapor blowing does not thicken the layer); steady; $T_{\text{sat}} = T_\infty$ (drawn on the slide) so there is no latent-heat temperature drop to solve for |
 
 ## Solution
 
 ### Step 1 — Turn the given heat-transfer number into a dimensionless one
 
-```
-Nu_L = h L / k_gasX = 25 W/m2K × 0.1 m / 0.030 W/mK = 83.3
-Pr_X = nu_X / alpha_X = 21e-6 / 29e-6 = 0.724
-```
+$$
+\begin{aligned}
+\mathrm{Nu}_L &= \frac{hL}{k_{\text{gasX}}} = \frac{25\ \text{W/m}^2\text{K} \times 0.1\ \text{m}}{0.030\ \text{W/mK}} = 83.3 \\
+\mathrm{Pr}_X &= \frac{\nu_X}{\alpha_X} = \frac{21\times10^{-6}}{29\times10^{-6}} = 0.724
+\end{aligned}
+$$
 
-You cannot carry `h = 25 W/m²·K` into a mass-transfer problem — its units belong to heat. Non-dimensionalising is what makes the transfer legal. This is the same move as [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]].
+You cannot carry $h = 25$ W/m²·K into a mass-transfer problem — its units belong to heat. Non-dimensionalising is what makes the transfer legal. This is the same move as [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]].
 
 ### Step 2 — Write the two correlations and delete what is common
 
-```
-heat:   Nu_L = C Re_L^m Pr^(1/3)
-mass:   Sh_L = C Re_L^m Sc^(1/3)          same object, same flow -> same C, same m
+$$
+\begin{aligned}
+\text{heat:}\quad \mathrm{Nu}_L &= C\,\mathrm{Re}_L^m\,\mathrm{Pr}^{1/3} \\
+\text{mass:}\quad \mathrm{Sh}_L &= C\,\mathrm{Re}_L^m\,\mathrm{Sc}^{1/3} \quad \text{same object, same flow} \rightarrow \text{same } C, m \\
+\frac{\mathrm{Sh}_L}{\mathrm{Nu}_L} &= \left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} \\
+\mathrm{Sh}_L &= 83.3 \times \left(\frac{0.72}{0.724}\right)^{1/3} = 83.2
+\end{aligned}
+$$
 
-Sh_L / Nu_L = (Sc/Pr)^(1/3)
-Sh_L = 83.3 × (0.72/0.724)^(1/3) = 83.2
-```
+The ratio $\mathrm{Sh}/\mathrm{Nu} = \left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3}$ is the entire analogy in one line. Here $\mathrm{Sc} \approx \mathrm{Pr}$, so $\mathrm{Sh} \approx \mathrm{Nu}$ — which is not a coincidence: a gas mixture with $\mathrm{Sc} = \mathrm{Pr}$ has $\mathrm{Le} = \frac{\alpha}{D_{AB}} = \frac{\mathrm{Pr}}{\mathrm{Sc}} \approx 1$, meaning heat and momentum *and* mass all diffuse at the same rate and the energy and species equations are literally the same dimensionless equation. That is why this problem can be solved with no correlation at all.
 
-The ratio `Sh/Nu = (Sc/Pr)^{1/3}` is the entire analogy in one line. Here `Sc ≈ Pr`, so `Sh ≈ Nu` — which is not a coincidence: a gas mixture with `Sc = Pr` has `Le = α/D_AB = Pr/Sc ≈ 1`, meaning heat and momentum *and* mass all diffuse at the same rate and the energy and species equations are literally the same dimensionless equation. That is why this problem can be solved with no correlation at all.
+Equivalent statement through the Colburn $j$-factors ([[ME 452 - 9.6 Correlations, and the heat–mass analogy made explicit|9.6]]), which is the version to quote if the examiner asks "on what grounds?":
 
-Equivalent statement through the Colburn `j`-factors ([[ME 452 - 9.6 Correlations, and the heat–mass analogy made explicit|9.6]]), which is the version to quote if the examiner asks "on what grounds?":
+$$
+\begin{aligned}
+j_H &= \mathrm{St}_H\,\mathrm{Pr}^{2/3} = \frac{\mathrm{Nu}_L}{\mathrm{Re}_L\,\mathrm{Pr}^{1/3}} = \frac{83.3}{10^4 \times 0.898} = 9.28\times10^{-3} \\
+j_M &= j_H \rightarrow \mathrm{Sh}_L = j_H\,\mathrm{Re}_L\,\mathrm{Sc}^{1/3} = 9.28\times10^{-3} \times 10^4 \times 0.896 = 83.2 \quad \text{same}
+\end{aligned}
+$$
 
-```
-j_H = St_H Pr^(2/3) = Nu_L/(Re_L Pr^(1/3)) = 83.3/(1e4 × 0.898) = 9.28e-3
-j_M = j_H           ->  Sh_L = j_H Re_L Sc^(1/3) = 9.28e-3 × 1e4 × 0.896 = 83.2   same
-```
+### Step 3 — Get $D_{AB}$ from the Schmidt number
 
-### Step 3 — Get `D_AB` from the Schmidt number
+$\mathrm{Sc}$ is given but $D_{AB}$ is not, and $\mathrm{Sh}$ is useless without $D_{AB}$:
 
-`Sc` is given but `D_AB` is not, and `Sh` is useless without `D_AB`:
+$$
+\begin{aligned}
+\mathrm{Sc} &= \frac{\nu_{\text{gas}}}{D_{AB}} \rightarrow D_{AB} = \frac{\nu_{\text{gas}}}{\mathrm{Sc}} = \frac{21\times10^{-6}}{0.72} = 2.92\times10^{-5}\ \text{m}^2\text{/s}
+\end{aligned}
+$$
 
-```
-Sc = nu_gas / D_AB     ->     D_AB = nu_gas/Sc = 21e-6 / 0.72 = 2.92e-5 m2/s
-```
+$\nu_{\text{gas}}$ is the kinematic viscosity of the **boundary-layer fluid**, i.e. gas X (the vapor Y is dilute, so the mixture's $\nu$ is gas X's $\nu$). $D_{AB} = 2.9\times10^{-5}$ m²/s is a perfectly ordinary vapor-in-gas diffusivity — a useful plausibility check on the arithmetic.
 
-`nu_gas` is the kinematic viscosity of the **boundary-layer fluid**, i.e. gas X (the vapor Y is dilute, so the mixture's `ν` is gas X's `ν`). `D_AB = 2.9×10⁻⁵ m²/s` is a perfectly ordinary vapor-in-gas diffusivity — a useful plausibility check on the arithmetic.
+### Step 4 — Convert $\mathrm{Sh}$ to $h_m$
 
-### Step 4 — Convert `Sh` to `h_m`
-
-```
-h_m = Sh_L D_AB / L = 83.2 × 2.92e-5 m2/s / 0.1 m  =  0.0243 m/s   ≈  0.024 m/s
-```
+$$
+\begin{aligned}
+h_m &= \frac{\mathrm{Sh}_L\,D_{AB}}{L} = \frac{83.2 \times 2.92\times10^{-5}\ \text{m}^2\text{/s}}{0.1\ \text{m}} = 0.0243\ \text{m/s} \approx 0.024\ \text{m/s}
+\end{aligned}
+$$
 
 ### Step 5 — The one-line version of the whole problem
 
 Chain Steps 1–4 and the intermediate dimensionless numbers vanish:
 
-```
-h_m = h × (D_AB / k) × (Sc/Pr)^(1/3)
-    = 25 × (2.92e-5 / 0.030) × (0.72/0.724)^(1/3)
-    = 25 × 9.72e-4 × 0.998  =  0.0243 m/s
-```
+$$
+\begin{aligned}
+h_m &= h\,\frac{D_{AB}}{k}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} \\
+&= 25 \times \frac{2.92\times10^{-5}}{0.030} \times \left(\frac{0.72}{0.724}\right)^{1/3} \\
+&= 25 \times 9.72\times10^{-4} \times 0.998 = 0.0243\ \text{m/s}
+\end{aligned}
+$$
 
-Memorise the *pattern*, not the number: **heat coefficient × (diffusivity ratio) × (property-group correction)**. Units fall out correctly: `(W/m²K)(m²/s)/(W/mK) = m/s`, the same units as `h_m` — a fast self-check that you divided, not multiplied, by `k`.
+Memorise the *pattern*, not the number: **heat coefficient × (diffusivity ratio) × (property-group correction)**. Units fall out correctly: (W/m²K)(m²/s)/(W/mK) = m/s, the same units as $h_m$ — a fast self-check that you divided, not multiplied, by $k$.
 
-## What the Liquid Y and Vapor Y rows are for (they are not for `h_m`)
+## What the Liquid Y and Vapor Y rows are for (they are not for $h_m$)
 
-| row | `ν/α` | role in this problem |
+| row | $\frac{\nu}{\alpha}$ | role in this problem |
 |---|---|---|
 | Gas X | 0.724 | **the only one used** — the boundary layer is gas (gas X + dilute vapor Y) |
-| Liquid Y | 2.27 | distractor. The liquid's viscosity, conductivity and thermal diffusivity never enter a gas-side convective coefficient. Liquid Y's job is to *supply* the vapor and fix the surface concentration `C_A,s` |
-| Vapor Y | 0.93 | distractor, unless you were asked to build mixture properties yourself. Vapor Y's `k`, `ν` are not the mixture's |
+| Liquid Y | 2.27 | distractor. The liquid's viscosity, conductivity and thermal diffusivity never enter a gas-side convective coefficient. Liquid Y's job is to *supply* the vapor and fix the surface concentration $C_{A,s}$ |
+| Vapor Y | 0.93 | distractor, unless you were asked to build mixture properties yourself. Vapor Y's $k$, $\nu$ are not the mixture's |
 
-If you accidentally use the liquid row you get a number in a completely different regime (liquid-side `h_m` is typically 10⁻⁴–10⁻³ m/s, gas-side 10⁻²–10⁻¹ m/s), and the answer lands near 0.1 m/s — an order of magnitude too big. If you mistake vapor Y's `α = 4.55×10⁻⁵` for the mass diffusivity `D_AB`, you get `h_m = 0.038 m/s`, 56 % high. Note also that **`α` is thermal diffusivity; `D_AB` is mass diffusivity. They are different quantities that happen to have the same units** — which is what makes that mistake possible. See [[ME 452 - 9.5 Sc, Sh, St_m, Le - the dimensionless cast|9.5]].
+If you accidentally use the liquid row you get a number in a completely different regime (liquid-side $h_m$ is typically $10^{-4}$–$10^{-3}$ m/s, gas-side $10^{-2}$–$10^{-1}$ m/s), and the answer lands near 0.1 m/s — an order of magnitude too big. If you mistake vapor Y's $\alpha = 4.55\times10^{-5}$ for the mass diffusivity $D_{AB}$, you get $h_m = 0.038$ m/s, 56 % high. Note also that **$\alpha$ is thermal diffusivity; $D_{AB}$ is mass diffusivity. They are different quantities that happen to have the same units** — which is what makes that mistake possible. See [[ME 452 - 9.5 Sc, Sh, St_m, Le - the dimensionless cast|9.5]].
 
-`C_A,s` is never needed here: `h_m` is a *coefficient*. To get a *rate* you would then write `N_A = h_m A_s (C_A,s − C_A,∞)` — that is [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]], where the coefficient was handed over and the concentration was not.
+$C_{A,s}$ is never needed here: $h_m$ is a *coefficient*. To get a *rate* you would then write $N_A = h_m A_s (C_{A,s} - C_{A,\infty})$ — that is [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]], where the coefficient was handed over and the concentration was not.
 
 > [!warning] Traps in this problem
 > - **Reaching for the properties of the liquid.** Decide which *fluid* the boundary layer is in, and use only its properties.
-> - **Reporting `Sh = 83` as the answer.** `Sh` is dimensionless; the question asks for a coefficient in m/s. Always convert back at the end and state the units.
-> - **Using `k` where `D_AB` belongs** (or `α` where `D_AB` belongs). Three different diffusivities, three different groups: `Pr = ν/α`, `Sc = ν/D_AB`, `Le = α/D_AB`.
-> - **Assuming the analogy is free.** It requires the same geometry, the same `Re`, the same boundary-layer equations, and a *small* net mass-transfer rate. Evaporating a lot of vapor blows the layer outward and lowers both `h` and `h_m`.
-> - **Assuming you can transfer `h` itself.** Only dimensionless groups transfer. `h = 25` is meaningless for mass.
-> - **Missing `T_sat = T∞` on the schematic.** That label is the licence to ignore the energy balance at the interface (no evaporative cooling). Without it, this becomes the coupled evaporation problem of [[ME 452 - 9.7 Diffusion through a stagnant layer, and evaporation coupled to energy|9.7]].
+> - **Reporting $\mathrm{Sh} = 83$ as the answer.** $\mathrm{Sh}$ is dimensionless; the question asks for a coefficient in m/s. Always convert back at the end and state the units.
+> - **Using $k$ where $D_{AB}$ belongs** (or $\alpha$ where $D_{AB}$ belongs). Three different diffusivities, three different groups: $\mathrm{Pr} = \frac{\nu}{\alpha}$, $\mathrm{Sc} = \frac{\nu}{D_{AB}}$, $\mathrm{Le} = \frac{\alpha}{D_{AB}}$.
+> - **Assuming the analogy is free.** It requires the same geometry, the same $\mathrm{Re}$, the same boundary-layer equations, and a *small* net mass-transfer rate. Evaporating a lot of vapor blows the layer outward and lowers both $h$ and $h_m$.
+> - **Assuming you can transfer $h$ itself.** Only dimensionless groups transfer. $h = 25$ is meaningless for mass.
+> - **Missing $T_{\text{sat}} = T_\infty$ on the schematic.** That label is the licence to ignore the energy balance at the interface (no evaporative cooling). Without it, this becomes the coupled evaporation problem of [[ME 452 - 9.7 Diffusion through a stagnant layer, and evaporation coupled to energy|9.7]].
 
 > [!question]- Check yourself
-> 1. If gas X's conductivity `k` doubled, what happens to `h_m`? (Nothing — mass transfer does not know about `k`. `Nu` would halve, and `h` would halve; `h_m` is untouched.)
-> 2. If the flow speed doubled (same gas, same object), what happens to `h_m`? (It rises with `Re^m`: with `m ≈ 0.85`, ×1.8. It does **not** stay the same — `h_m` is a property of the flow, not of the fluid.)
-> 3. If instead the object were impregnated with a liquid whose vapor gave `Sc = 2.88` in gas X, how would `h_m` change? (`Sh` ×`(2.88/0.72)^{1/3} = 1.587`, and `D_AB` falls by 4: net `h_m` ×`1.587/4 = 0.40`. Higher Schmidt means thinner concentration layer but slower diffusion — the net effect on `h_m` is a decrease.)
-> 4. Why is `Le ≈ 1` here, and what would it let you skip? (`Le = α/D_AB = Pr/Sc ≈ 1.0`: the energy and species equations coincide, so `Sh = Nu` exactly — you could skip Step 2 entirely.)
+> 1. If gas X's conductivity $k$ doubled, what happens to $h_m$? (Nothing — mass transfer does not know about $k$. $\mathrm{Nu}$ would halve, and $h$ would halve; $h_m$ is untouched.)
+> 2. If the flow speed doubled (same gas, same object), what happens to $h_m$? (It rises with $\mathrm{Re}^m$: with $m \approx 0.85$, ×1.8. It does **not** stay the same — $h_m$ is a property of the flow, not of the fluid.)
+> 3. If instead the object were impregnated with a liquid whose vapor gave $\mathrm{Sc} = 2.88$ in gas X, how would $h_m$ change? ($\mathrm{Sh}$ ×$\left(\frac{2.88}{0.72}\right)^{1/3} = 1.587$, and $D_{AB}$ falls by 4: net $h_m$ ×$\frac{1.587}{4} = 0.40$. Higher Schmidt means thinner concentration layer but slower diffusion — the net effect on $h_m$ is a decrease.)
+> 4. Why is $\mathrm{Le} \approx 1$ here, and what would it let you skip? ($\mathrm{Le} = \frac{\alpha}{D_{AB}} = \frac{\mathrm{Pr}}{\mathrm{Sc}} \approx 1.0$: the energy and species equations coincide, so $\mathrm{Sh} = \mathrm{Nu}$ exactly — you could skip Step 2 entirely.)
 
 ## Links
 

@@ -53,16 +53,16 @@ This is the pattern of Round 6 and Round 7 — the verdict right, the reason not
 > **Self-test:** finish the sentence **"… because the step that does it is ___."**
 > If the blank holds an **activity** ("chopping it up", "accounting for the ratio", "because of
 > convection"), it is not an answer yet.
-> If it holds an **operation** ("substituting the ghost relation, whose −T_1 term lands on the
-> diagonal"; "the wall slope u∞/δ shallows as δ grows"), it is.
+> If it holds an **operation** ("substituting the ghost relation, whose $-T_1$ term lands on the
+> diagonal"; "the wall slope $u_\infty/\delta$ shallows as $\delta$ grows"), it is.
 
 Three real cases:
 
 | # | Question | Answer given | What the answer had to be |
 |---|---|---|---|
-| 32 | Why does chopping the rod turn a differential equation into a matrix? | "tiny individual numbers give a real number" | A derivative at a point is **replaced by a difference between stored neighbour values**, so each block's equation is **algebraic** in 2–3 unknowns; N of those stacked **is** a matrix. "Tiny" is not the operative word — a coarse grid gives a matrix too, just a bad answer |
-| 41 | Why does δ grow downstream? | "less surface shear stress further from the plate" | Backwards **and** wrong axis. τ_s falling is a **consequence** of δ growing; "further from the plate" is y, the question is x. Mechanism: no-slip stops the wall fluid → ν diffuses that slowdown outward → a parcel at x has been exposed for t = x/u∞ → longer exposure, deeper penetration → δ ~ sqrt(ν x/u∞) |
-| 43 | Higher u∞: thicker or thinner δ? | "thinner, because it develops at a smaller distance from the plate" | Circular — "smaller distance from the plate" is a synonym of thinner. Reason: less exposure time (t = x/u∞) → less viscous diffusion → thinner δ |
+| 32 | Why does chopping the rod turn a differential equation into a matrix? | "tiny individual numbers give a real number" | A derivative at a point is **replaced by a difference between stored neighbour values**, so each block's equation is **algebraic** in 2–3 unknowns; $N$ of those stacked **is** a matrix. "Tiny" is not the operative word — a coarse grid gives a matrix too, just a bad answer |
+| 41 | Why does $\delta$ grow downstream? | "less surface shear stress further from the plate" | Backwards **and** wrong axis. $\tau_s$ falling is a **consequence** of $\delta$ growing; "further from the plate" is $y$, the question is $x$. Mechanism: no-slip stops the wall fluid → $\nu$ diffuses that slowdown outward → a parcel at $x$ has been exposed for $t = x/u_\infty$ → longer exposure, deeper penetration → $\delta \sim \sqrt{\nu x/u_\infty}$ |
+| 43 | Higher $u_\infty$: thicker or thinner $\delta$? | "thinner, because it develops at a smaller distance from the plate" | Circular — "smaller distance from the plate" is a synonym of thinner. Reason: less exposure time ($t = x/u_\infty$) → less viscous diffusion → thinner $\delta$ |
 
 Two more tests worth carrying:
 
@@ -76,57 +76,57 @@ Two more tests worth carrying:
 
 - **Arrow first, then write every term to match it, then let the sign tell you the real direction.**
   Do not flip one term because of which side is hotter. (#34) If the fluid is colder than the wall,
-  `h(T∞ − Ts) = −k dT/dx` simply comes out **negative on both sides** — that IS the answer. To
+  $h(T_\infty - T_s) = -k\,\frac{dT}{dx}$ simply comes out **negative on both sides** — that IS the answer. To
   reverse the arrow you must flip **both** sides.
-- **Emission leaves, absorbed irradiation enters.** `αG + q̇L = h(Ts − T∞) + εσTs^4`. Writing
-  `+ εσTs^4` on the in-side produces an equation with no solution even when your arithmetic is
+- **Emission leaves, absorbed irradiation enters.** $\alpha G + \dot{q} L = h(T_s - T_\infty) + \varepsilon\sigma T_s^4$. Writing
+  $+ \varepsilon\sigma T_s^4$ on the in-side produces an equation with no solution even when your arithmetic is
   right — the grader reads the line. (#5)
-- **`Ts` is the surface.** Convection and radiation happen at `T(L)` (or `T(r_o)`), not at `T(0)`,
-  which is the hottest interior point. Label the sketch `x = 0` and `x = L` before writing any `T`. (#6)
-- **`T∞` (fluid) and `Tsur` (surroundings) are different reservoirs**; radiation sees `Tsur`.
-- **The RHS of a finite-difference row may contain only knowns.** A `T_i` on the right-hand side is a
-  red flag. (#37: the wall term `2k/Δx² · T_L` belongs on the RHS evaluated at the known 100 °C.)
+- **$T_s$ is the surface.** Convection and radiation happen at $T(L)$ (or $T(r_o)$), not at $T(0)$,
+  which is the hottest interior point. Label the sketch $x = 0$ and $x = L$ before writing any $T$. (#6)
+- **$T_\infty$ (fluid) and $T_{sur}$ (surroundings) are different reservoirs**; radiation sees $T_{sur}$.
+- **The RHS of a finite-difference row may contain only knowns.** A $T_i$ on the right-hand side is a
+  red flag. (#37: the wall term $\frac{2k}{\Delta x^2} T_L$ belongs on the RHS evaluated at the known 100 °C.)
 - **Before writing a reason about a block, draw the two arrows.** A block hotter than both neighbours
-  **loses** heat out both faces and drains — it cannot be a peak unless `q̇ > 0`. (#36)
+  **loses** heat out both faces and drains — it cannot be a peak unless $\dot{q} > 0$. (#36)
 
 ---
 
 ## B.4 Numerical-method traps (Part 4)
 
-- **Accuracy and cost have different exponents.** Error ~ Δx² (4× finer → 16× better), cost ~ N in
-  1D (4× finer → 4× the system), N² in 2D. Answer "how much better" and "how much more work" as two
+- **Accuracy and cost have different exponents.** Error $\sim \Delta x^2$ (4× finer → 16× better), cost $\sim N$ in
+  1D (4× finer → 4× the system), $N^2$ in 2D. Answer "how much better" and "how much more work" as two
   separate questions. (#33 — missed cold twice)
-- **Read a matrix row as an equation first** (`9T_1 − 18T_2 + 9T_3 = −100`), then interpret:
-  off-diagonal = conductance `k/Δx²` to a neighbour, diagonal = −(sum of conductances), RHS = −source.
+- **Read a matrix row as an equation first** ($9T_1 - 18T_2 + 9T_3 = -100$), then interpret:
+  off-diagonal = conductance $k/\Delta x^2$ to a neighbour, diagonal = $-(\text{sum of conductances})$, RHS = $-\text{source}$.
   That is nodal analysis from circuits. (#35)
 - **Ghost cells are not decoration:** the whole module hangs on the face sitting **half a cell**
-  outside the first block, so the face temperature is `(T_0 + T_1)/2`.
+  outside the first block, so the face temperature is $\frac{T_0 + T_1}{2}$.
 - **Gauss's theorem acts only on the interior-conduction term.** Storage stays a volume integral and
-  is handled later, when the lumped assumption pulls `T` out of it. (#38)
+  is handled later, when the lumped assumption pulls $T$ out of it. (#38)
 
 ---
 
 ## B.5 Transient-conduction traps (Parts 5–6)
 
-- With generation, the lumped balance is `ρ cp V dT/dt = −h A_s (T − T∞) + q̇ V`, and `q̇` does **not**
-  disappear; `T_final = T∞ + q̇ V/(h A_s)`. Writing the equation is part of the answer. (#40)
-- **Sanity-check the sign after writing a balance:** with `q̇ = 0` and `T > T∞`, you must get
-  `dT/dt < 0`.
+- With generation, the lumped balance is $\rho c_p V \frac{dT}{dt} = -h A_s (T - T_\infty) + \dot{q} V$, and $\dot{q}$ does **not**
+  disappear; $T_{\text{final}} = T_\infty + \frac{\dot{q} V}{h A_s}$. Writing the equation is part of the answer. (#40)
+- **Sanity-check the sign after writing a balance:** with $\dot{q} = 0$ and $T > T_\infty$, you must get
+  $\frac{dT}{dt} < 0$.
 - **"Uniform" — uniform in what, space or time?** Lumped means uniform in **space** while changing in
   time. Phase change is constant temperature in **time**. Different axes. (#39)
-- **A lumped body cannot overshoot or undershoot `T∞`** without a source: the solution is monotone.
-- **T(x) is a snapshot.** The absence of `t` in a given `T(x)` proves nothing about steadiness; only
+- **A lumped body cannot overshoot or undershoot $T_\infty$** without a source: the solution is monotone.
+- **$T(x)$ is a snapshot.** The absence of $t$ in a given $T(x)$ proves nothing about steadiness; only
   substituting into the heat equation decides. (#3)
 
 ---
 
 ## B.6 Convection traps (Parts 7–8)
 
-- **τ_s ≈ μ u∞/δ decreases with x** in the laminar region (δ ~ x^(1/2)), so the wall slope gets
-  *shallower*. Saying τ_s increases, or is independent of x, is the logged slip. (#42)
-- **`δ` is a function of x**, `δ(x)` — not "delta x".
-- **Name the law behind a boundary condition:** mass (no penetration → ψ = constant, valid even in
-  inviscid flow) or momentum (no-slip → u = 0 at the wall, viscous only). "No-slip" inside an
+- **$\tau_s \approx \frac{\mu u_\infty}{\delta}$ decreases with $x$** in the laminar region ($\delta \sim x^{1/2}$), so the wall slope gets
+  *shallower*. Saying $\tau_s$ increases, or is independent of $x$, is the logged slip. (#42)
+- **$\delta$ is a function of $x$**, $\delta(x)$ — not "delta x".
+- **Name the law behind a boundary condition:** mass (no penetration → $\psi = \text{constant}$, valid even in
+  inviscid flow) or momentum (no-slip → $u = 0$ at the wall, viscous only). "No-slip" inside an
   inviscid problem is a red flag. (#45)
 - **Assumptions are a kill list.** Run the problem statement through the equation term by term
   (steady, fully developed, no body force, u = u(y)) before listing which terms survive. Reciting the
@@ -136,8 +136,8 @@ Two more tests worth carrying:
 
 ## B.7 Common midterm mistakes — the two things that would have cost real marks
 
-1.  cancelled `x²` against `L²` without stating why the nondimensional group appears.
-2. **** answered "does not satisfy" when the proposed `T(r)` **does** satisfy the heat equation
+1.  cancelled $x^2$ against $L^2$ without stating why the nondimensional group appears.
+2. **** answered "does not satisfy" when the proposed $T(r)$ **does** satisfy the heat equation
    and the symmetry condition. The lesson: run the check by substitution and report what the
    substitution gives, even when you suspect the intended answer is "no".
 

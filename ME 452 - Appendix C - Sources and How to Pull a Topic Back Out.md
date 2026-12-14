@@ -15,7 +15,7 @@ the internet, and nothing here requires re-rendering a slide deck.
 ## C.1 The primary source (the textbook)
 
 `` — Bergman 8th ed., 1046 PDF pages.
-**PDF page = printed page + 24.** Pull only the range you need:
+**$\text{PDF page} = \text{printed page} + 24$.** Pull only the range you need:
 
 ```
 pdftotext -f 296 -l 312 "" -     # Ch 5.4-5.6
@@ -80,11 +80,11 @@ and Part 7.
 
 | File | What it solves | What it teaches |
 |---|---|---|
-| `the finite-difference solver` | steady 1D conduction in a rod, cell-centered blocks, boundary conditions by ghost cells | the four boundary rows and the `A T = b` assembly, done by hand in a spreadsheet |
-| `the finite-difference solver` | steady **2D** 10×10 plate, `k = 1`, all faces held at 0, variable source `q(x,y) = 8[x(1-x) + y(1-y)]`, with the exact solution and an error column | the 5-point stencil in 2D, and what a grid-convergence check looks like |
-| `the flow solver` (+ ``) | steady fully-developed 1D viscous flow between two plates, `mu = 2 Pa·s`, `dp/dx = -500 Pa/m`, no-slip both walls | **the same machinery with a different rate law**: `tau = mu du/dy`, so the wall shear and the force balance fall out of the ghost rows. Momentum diffusion is the twin of heat diffusion |
-| `the flow solver` (+ ``, ``) | 2D inviscid flow around a square block via the stream function, `u = dpsi/dy`, `v = -dpsi/dx` | continuity built in by construction, Laplace's equation for irrotational flow, and why a body surface is a **streamline** (mass law) rather than a no-slip wall (momentum law) |
-| `the finite-difference solver code` | the generic "a and b" finite-difference solver: all four boundary conditions by editing two lines | verified against the Module 3 hand solutions; halving Δx cuts the error by exactly 4.00 |
+| `the finite-difference solver` | steady 1D conduction in a rod, cell-centered blocks, boundary conditions by ghost cells | the four boundary rows and the $A\,T = b$ assembly, done by hand in a spreadsheet |
+| `the finite-difference solver` | steady **2D** 10×10 plate, $k = 1$, all faces held at 0, variable source $q(x,y) = 8[x(1-x) + y(1-y)]$, with the exact solution and an error column | the 5-point stencil in 2D, and what a grid-convergence check looks like |
+| `the flow solver` (+ ``) | steady fully-developed 1D viscous flow between two plates, $\mu = 2$ Pa·s, $\frac{dp}{dx} = -500$ Pa/m, no-slip both walls | **the same machinery with a different rate law**: $\tau = \mu \frac{du}{dy}$, so the wall shear and the force balance fall out of the ghost rows. Momentum diffusion is the twin of heat diffusion |
+| `the flow solver` (+ ``, ``) | 2D inviscid flow around a square block via the stream function, $u = \frac{\partial \psi}{\partial y}$, $v = -\frac{\partial \psi}{\partial x}$ | continuity built in by construction, Laplace's equation for irrotational flow, and why a body surface is a **streamline** (mass law) rather than a no-slip wall (momentum law) |
+| `the finite-difference solver code` | the generic "a and b" finite-difference solver: all four boundary conditions by editing two lines | verified against the Module 3 hand solutions; halving $\Delta x$ cuts the error by exactly 4.00 |
 | ``, ``, `` | the same solver in C++ | the same algorithm without MATLAB |
 
 Run them, break them on purpose, and check the conservation statement (heat out of the faces equals
@@ -95,7 +95,7 @@ total generation inside) against the printed fluxes. That check is an exam quest
 This vault is a collection of study notes derived from course material and the Bergman textbook.
 Each module has a hub note with recap, equation table, and traps; each unit is its own note.
 
-All numbers in this vault were verified against the textbook and course material. Two corrections were made during assembly: a mis-transcribed pair of Table 5.1 rows for the cylinder and sphere at `Bi = 2` and `Bi = 10`, and a wrong second eigenvalue used to argue the `Fo > 0.2` limit. The corrected passage carries the computed one-term accuracy: 4.7% at `Fo = 0.1`, 1.5% at 0.2, 0.5% at 0.3, 0.1% at `Fo = 0.5`.
+All numbers in this vault were verified against the textbook and course material. Two corrections were made during assembly: a mis-transcribed pair of Table 5.1 rows for the cylinder and sphere at $\mathrm{Bi} = 2$ and $\mathrm{Bi} = 10$, and a wrong second eigenvalue used to argue the $\mathrm{Fo} > 0.2$ limit. The corrected passage carries the computed one-term accuracy: 4.7% at $\mathrm{Fo} = 0.1$, 1.5% at 0.2, 0.5% at 0.3, 0.1% at $\mathrm{Fo} = 0.5$.
 
 ---
 

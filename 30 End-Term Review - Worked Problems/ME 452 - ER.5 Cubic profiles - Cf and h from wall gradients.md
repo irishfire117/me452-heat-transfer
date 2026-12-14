@@ -63,7 +63,7 @@ $$
 
 $C_f$ is wall shear measured in units of the flow's dynamic pressure. If you want the *local* value on a flat plate, this is $C_{f,x}$; the plate average is $C_f = \frac{1}{L}\int_0^L C_{f,x}\,dx$ (see [[ME 452 - 8.4 What the numerical solution gives you, and how friction follows|8.4]]).
 
-Units check: $\mu A$ = (kg/m·s)(1/s) = kg/(m·s²) = N/m² = Pa ✓, and $\rho u_\infty^2$ = kg/m³ × m²/s² = Pa ✓.
+Units check: $\mu A = \mathrm{(kg/m\cdot s)(1/s)} = \mathrm{kg/(m\cdot s^2)} = \mathrm{N/m^2} = \mathrm{Pa}$ ✓, and $\rho u_\infty^2 = \mathrm{kg/m^3} \times \mathrm{m^2/s^2} = \mathrm{Pa}$ ✓.
 
 ### Step 3 — Surface heat flux from the temperature profile
 
@@ -89,7 +89,7 @@ Equate and solve:
 
 $$
 \begin{aligned}
-h &= \frac{-k_f E}{T_s - T_\infty} = \frac{-k_f E}{D - T_\infty} = \frac{k_f E}{T_\infty - T_s}\ \text{[W/m}^2\text{K]}
+h &= \frac{-k_f E}{T_s - T_\infty} = \frac{-k_f E}{D - T_\infty} = \frac{k_f E}{T_\infty - T_s}\ \mathrm{[W/m^2K]}
 \end{aligned}
 $$
 

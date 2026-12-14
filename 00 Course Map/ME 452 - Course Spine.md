@@ -18,13 +18,24 @@ boundary of a region you chose.**
 
 ```
         region (control volume)                 rate laws
-   +---------------------------+    conduction  q'' = -k dT/dn
+   +---------------------------+    conduction
 
-   |  E_in - E_out + E_g = E_st|    convection  q'' = h (Ts - T∞)
-   |                           |    radiation   q'' = eps σ (Ts^4 - Tsur^4)
-   +---------------------------+    generation  E_g = q̇ V
-        storage E_st = d/dt(ρ cp V T)          steady state: E_st = 0
+   |                           |    convection
+   |                           |    radiation
+   +---------------------------+    generation
+        storage                                steady state:
 ```
+
+$$
+\begin{aligned}
+E_{in} - E_{out} + E_g &= E_{st} \\
+\text{conduction:}\quad q'' &= -k\frac{dT}{dn} \\
+\text{convection:}\quad q'' &= h (T_s - T_\infty) \\
+\text{radiation:}\quad q'' &= \varepsilon\sigma (T_s^4 - T_{sur}^4) \\
+\text{generation:}\quad E_g &= \dot{q} V \\
+\text{storage:}\quad E_{st} &= \frac{d}{dt}(\rho c_p V T) \quad\text{steady state: } E_{st} = 0
+\end{aligned}
+$$
 
 The single recipe that answers most of the symbolic exam questions:
 
@@ -41,13 +52,11 @@ error before the grader does.
 
 The same spine reappears, with a different rate law, in every later module:
 
-```
-Module 3   heat eq + Fourier        ->  resistance circuits        ΔT = q R
-Module 4   balance on dx + Fourier + Newton  ->  fin equation      d2θ/dx2 - m^2 θ = 0
-Module 5   balance on a block + Fourier      ->  A T = b           (numbers instead of functions)
-Module 6   balance with storage active       ->  Bi and Fo, erf(η)
-Module 7   Newton + no-slip                  ->  h from the wall gradient, δ and δ_t
-Module 8   BL equations                      ->  similarity: PDE collapses to an ODE
-Module 9   same again with mass              ->  Fick's law, Sc, Sh
-Module 10  Newton replaced by σ T^4          ->  intensity, blackbody, emissivity
-```
+- Module 3 heat eq + Fourier -> resistance circuits $\Delta T = q R$
+- Module 4 balance on $dx$ + Fourier + Newton -> fin equation $\frac{d^2\theta}{dx^2} - m^2 \theta = 0$
+- Module 5 balance on a block + Fourier -> $A\,T = b$ (numbers instead of functions)
+- Module 6 balance with storage active -> $\mathrm{Bi}$ and $\mathrm{Fo}$, $\mathrm{erf}(\eta)$
+- Module 7 Newton + no-slip -> $h$ from the wall gradient, $\delta$ and $\delta_t$
+- Module 8 BL equations -> similarity: PDE collapses to an ODE
+- Module 9 same again with mass -> Fick's law, $\mathrm{Sc}$, $\mathrm{Sh}$
+- Module 10 Newton replaced by $\sigma T^4$ -> intensity, blackbody, emissivity

@@ -15,7 +15,7 @@ up: "[[ME 452 - End-Term Review - Worked Problems]]"
 
 ## 1. Rough plate
 
-$h_x(x) = a x^{-0.1}$, $a$ in W/m^1.9·K, $x$ from the leading edge.
+$h_x(x) = a x^{-0.1}$, $a$ in $\mathrm{W/(m^{1.9}\cdot K)}$, $x$ from the leading edge.
 **Ask:** $\bar{h}_x / h_x$ for a plate of length $x$? Plot both vs $x$.
 
 > [!success]- Answer 1
@@ -23,27 +23,27 @@ $h_x(x) = a x^{-0.1}$, $a$ in W/m^1.9·K, $x$ from the leading edge.
 
 ## 2. Water over a flat plate
 
-$u_\infty = 1$ m/s, $L = 0.6$ m, water at 300 K and at 350 K. $h_{\text{lam}} = C_{\text{lam}}x^{-0.5}$, $h_{\text{turb}} = C_{\text{turb}}x^{-0.2}$; $C_{\text{lam}} = 395$, $C_{\text{turb}} = 2330$ (300 K); $C_{\text{lam}} = 477$, $C_{\text{turb}} = 3600$ (350 K), W/m^1.5·K and W/m^1.8·K.
+$u_\infty = 1\ \mathrm{m/s}$, $L = 0.6\ \mathrm{m}$, water at 300 K and at 350 K. $h_{\text{lam}} = C_{\text{lam}}x^{-0.5}$, $h_{\text{turb}} = C_{\text{turb}}x^{-0.2}$; $C_{\text{lam}} = 395$, $C_{\text{turb}} = 2330$ (300 K); $C_{\text{lam}} = 477$, $C_{\text{turb}} = 3600$ (350 K), $\mathrm{W/(m^{1.5}\cdot K)}$ and $\mathrm{W/(m^{1.8}\cdot K)}$.
 **Ask:** average $h$ over the whole plate, each temperature.
 
 > [!success]- Answer 2
-> $x_c = \frac{\mathrm{Re}_{x,c}\,\nu}{u_\infty}$ = 0.429 m (300 K), 0.187 m (350 K); $\bar{h} = 1620$ and 3710 W/m²·K. Full note: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]]
+> $x_c = \frac{\mathrm{Re}_{x,c}\,\nu}{u_\infty}$ = $0.429\ \mathrm{m}$ (300 K), $0.187\ \mathrm{m}$ (350 K); $\bar{h} = 1620$ and $3710\ \mathrm{W/(m^2\cdot K)}$. Full note: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]]
 
 ## 3. Turbine blade
 
-Air, $V = 160$ m/s, $T_\infty = 1150$ °C, blade chord $L = 40$ mm, $T_s = 800$ °C, measured $q''(x^*) = 95{,}000$ W/m².
-**Ask (a):** $q''(x^*)$ when $T_s = 700$ °C. **(b):** $q''(x^*)$ for a similar blade, $L_2 = 80$ mm, $V_2 = 80$ m/s, $T_s = 800$ °C.
+Air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ °C, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ °C, measured $q''(x^*) = 95{,}000\ \mathrm{W/m^2}$.
+**Ask (a):** $q''(x^*)$ when $T_s = 700$ °C. **(b):** $q''(x^*)$ for a similar blade, $L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$, $T_s = 800$ °C.
 
 > [!success]- Answer 3
-> (a) $h$ unchanged ($\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ fixed) → $q''_1 = 95{,}000 \times \frac{450}{350} = 122{,}000$ W/m². (b) $\mathrm{Re}_L$ unchanged → $\mathrm{Nu}$ unchanged → $h_2 = \frac{h L}{L_2}$ → $q''_2 = 47{,}500$ W/m². Full note: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]]
+> (a) $h$ unchanged ($\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ fixed) → $q''_1 = 95{,}000 \times \frac{450}{350} = 122{,}000\ \mathrm{W/m^2}$. (b) $\mathrm{Re}_L$ unchanged → $\mathrm{Nu}$ unchanged → $h_2 = \frac{h L}{L_2}$ → $q''_2 = 47{,}500\ \mathrm{W/m^2}$. Full note: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]]
 
 ## 4. Naphthalene cylinder
 
-$D = 20$ mm solid naphthalene cylinder, $h_m = 0.05$ m/s, $C_{A,s} = 5\times10^{-6}$ kmol/m³, $C_{A,\infty} = 0$, $M = 128$ kg/kmol.
+$D = 20\ \mathrm{mm}$ solid naphthalene cylinder, $h_m = 0.05\ \mathrm{m/s}$, $C_{A,s} = 5\times10^{-6}\ \mathrm{kmol/m^3}$, $C_{A,\infty} = 0$, $M = 128\ \mathrm{kg/kmol}$.
 **Ask:** mass sublimation rate per unit length.
 
 > [!success]- Answer 4
-> $N'_A = (\pi D)\,h_m\,C_{A,s} = 1.57\times10^{-8}$ kmol/(s·m) → $n'_A = 2.01\times10^{-6}$ kg/(s·m). Full note: [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]]
+> $N'_A = (\pi D)\,h_m\,C_{A,s} = 1.57\times10^{-8}\ \mathrm{kmol/(s\cdot m)}$ → $n'_A = 2.01\times10^{-6}\ \mathrm{kg/(s\cdot m)}$. Full note: [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]]
 
 ## 5. Cubic profiles
 
@@ -63,11 +63,11 @@ Air at 20 °C, 1 atm, laminar flat plate: $\delta_t$ $\approx$ 13 % larger than 
 
 ## 7. Gas X / liquid Y
 
-Object, $L = 0.1$ m, $\mathrm{Re}_L = 1\times10^4$, gas X: $\nu = 21\times10^{-6}$, $k = 0.030$, $\alpha = 29\times10^{-6}$; $h = 25$ W/m²·K. Object then wet with liquid Y; mixture $\mathrm{Sc} = 0.72$; $T_{\text{sat}} = T_\infty$.
+Object, $L = 0.1\ \mathrm{m}$, $\mathrm{Re}_L = 1\times10^4$, gas X: $\nu = 21\times10^{-6}$, $k = 0.030$, $\alpha = 29\times10^{-6}$; $h = 25\ \mathrm{W/(m^2\cdot K)}$. Object then wet with liquid Y; mixture $\mathrm{Sc} = 0.72$; $T_{\text{sat}} = T_\infty$.
 **Ask:** average $h_m$.
 
 > [!success]- Answer 7
-> $\mathrm{Nu} = 83.3$, $\mathrm{Pr} = 0.724$, $\mathrm{Sh} = \mathrm{Nu}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} = 83.2$, $D_{AB} = \frac{\nu}{\mathrm{Sc}} = 2.92\times10^{-5}$ → $h_m = 0.024$ m/s. Liquid Y and Vapor Y rows are distractors. Full note: [[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy|ER.7]]
+> $\mathrm{Nu} = 83.3$, $\mathrm{Pr} = 0.724$, $\mathrm{Sh} = \mathrm{Nu}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} = 83.2$, $D_{AB} = \frac{\nu}{\mathrm{Sc}} = 2.92\times10^{-5}$ → $h_m = 0.024\ \mathrm{m/s}$. Liquid Y and Vapor Y rows are distractors. Full note: [[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy|ER.7]]
 
 ---
 
@@ -77,7 +77,7 @@ $$
 \begin{aligned}
 \text{1.}\quad \bar{h} &= \frac{1}{L}\int h_x\,dx \rightarrow \frac{1}{1-m} \text{ for } h_x \sim x^{-m}\text{; split at } x_c \text{ from } \mathrm{Re}_{x,c} = 5\times10^5 \\
 \text{2.}\quad \mathrm{Nu} &= f(x^*, \mathrm{Re}_L, \mathrm{Pr}) \rightarrow \text{same shape} + \mathrm{Re} + \mathrm{Pr} \Rightarrow \text{same } \mathrm{Nu}\text{; } h = \frac{\mathrm{Nu}\,k}{L} \\
-\text{3.}\quad h &= \frac{-k_f\left.\frac{dT}{dy}\right\vert_0}{T_s - T_\infty}\text{; }\ \tau_s = \mu\left.\frac{du}{dy}\right\vert_0\text{; }\ C_f = \frac{\tau_s}{\rho u_\infty^2/2} \\
+\text{3.}\quad h &= \frac{-k_f\left.\frac{dT}{dy}\right\vert_0}{T_s - T_\infty}\text{; }\ \tau_s = \mu\left.\frac{du}{dy}\right\vert_0\text{; }\ C_f = \frac{\tau_s}{\frac{\rho u_\infty^2}{2}} \\
 \text{4.}\quad \mathrm{Nu} &\leftrightarrow \mathrm{Sh},\ \mathrm{Pr} \leftrightarrow \mathrm{Sc},\ k \leftrightarrow D_{AB} \rightarrow h_m = h\,\frac{D_{AB}}{k}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3}
 \end{aligned}
 $$

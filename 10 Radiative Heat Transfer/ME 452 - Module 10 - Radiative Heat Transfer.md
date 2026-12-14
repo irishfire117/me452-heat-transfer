@@ -57,8 +57,8 @@ $\alpha$ and $\varepsilon$ are properties of the **wavelength** as much as of th
 2. Solid angle $d\omega = \frac{dA_n}{r^2}$ and $E = \int_{\text{hemisphere}} I \cos\theta\, d\omega = \pi I$ for a diffuse
    emitter — including why the answer is $\pi$ and not $2\pi$.
 3. $E_b = \sigma T^4$ as the integral of Planck's law; $I_b = \frac{\sigma T^4}{\pi}$; the radiation constants
-   $C_1 = 3.742\times10^{8}$ W·um⁴/m², $C_2 = 1.439\times10^{4}$ um·K, $C_3 = 2898$ um·K.
-4. Wien's law by differentiating Planck's law; the peak wavelengths for 300 K, 1000 K, 5800 K.
+   $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mathrm{\mu m\cdot K}$, $C_3 = 2898\ \mathrm{\mu m\cdot K}$.
+4. Wien's law by differentiating Planck's law; the peak wavelengths for $300\,\mathrm{K}$, $1000\,\mathrm{K}$, $5800\,\mathrm{K}$.
 5. Band fractions $F(0 \to \lambda)$ as a function of the product $\lambda T$, and $F(\lambda_1 \to \lambda_2)$
    as a difference.
 6. The emissivity ladder (spectral-directional → spectral-hemispherical → total-hemispherical) and the
@@ -73,23 +73,23 @@ $\alpha$ and $\varepsilon$ are properties of the **wavelength** as much as of th
 
 | Equation | Applies when | Units / notes | Meaning in one line | Source |
 |---|---|---|---|---|
-| $E = \varepsilon\sigma T_s^4$ | real surface, total hemispherical | W/m² | emission relative to the blackbody maximum | 12.26 |
-| $q''_{rad,net} = E - \alpha G$ | any surface | W/m² | what leaves minus what is absorbed | 12.1 |
-| $J = \varepsilon\sigma T_s^4 + \rho G$ | opaque, diffuse, gray | radiosity, W/m² | everything leaving the surface | 12.22 |
+| $E = \varepsilon\sigma T_s^4$ | real surface, total hemispherical | $\mathrm{W/m^2}$ | emission relative to the blackbody maximum | 12.26 |
+| $q''_{rad,net} = E - \alpha G$ | any surface | $\mathrm{W/m^2}$ | what leaves minus what is absorbed | 12.1 |
+| $J = \varepsilon\sigma T_s^4 + \rho G$ | opaque, diffuse, gray | radiosity, $\mathrm{W/m^2}$ | everything leaving the surface | 12.22 |
 | $\alpha + \rho + \tau = 1$ | always (surface energy accounting) | dimensionless | nothing disappears; opaque means $\tau = 0$ | 12.15–12.17 |
-| $d\omega = \frac{dA_n}{r^2}$ | geometry of a beam | sr | the area a cone cuts on a unit sphere | 12.2 |
-| $E = \int_{\text{hemisphere}} I_e \cos\theta\, d\omega = \pi I$ | diffuse emitter | $I$: W/(m²·sr) | hemisphere of projected directions sums to $\pi$ | 12.14, 12.20 |
-| $E_{\lambda,b} = \frac{C_1}{\lambda^5 \left(e^{\frac{C_2}{\lambda T}} - 1\right)}$ | blackbody spectral emission | $C_1 = 3.742\times10^{8}$ W·um⁴/m², $C_2 = 1.439\times10^{4}$ um·K, $\lambda$ in um | the shape of the spectrum | 12.30 |
-| $\lambda_{max} T = 2898$ um·K | peak of the Planck curve | um·K | hotter means shorter peak | 12.31 |
-| $E_b = \sigma T^4$, $\sigma = 5.670\times10^{-8}$ | blackbody, integrated | W/m² | area under the curve | 12.32 |
-| $I_b = \frac{\sigma T^4}{\pi}$ | blackbody (diffuse) | W/(m²·sr) | intensity per steradian | 12.33 |
+| $d\omega = \frac{dA_n}{r^2}$ | geometry of a beam | $\mathrm{sr}$ | the area a cone cuts on a unit sphere | 12.2 |
+| $E = \int_{\text{hemisphere}} I_e \cos\theta\, d\omega = \pi I$ | diffuse emitter | $I$: $\mathrm{W/(m^2\cdot sr)}$ | hemisphere of projected directions sums to $\pi$ | 12.14, 12.20 |
+| $E_{\lambda,b} = \frac{C_1}{\lambda^5 \left(e^{\frac{C_2}{\lambda T}} - 1\right)}$ | blackbody spectral emission | $C_1 = 3.742\times10^{8}\ \mathrm{W\cdot\mu m^4/m^2}$, $C_2 = 1.439\times10^{4}\ \mathrm{\mu m\cdot K}$, $\lambda$ in $\mathrm{\mu m}$ | the shape of the spectrum | 12.30 |
+| $\lambda_{max} T = 2898\ \mathrm{\mu m\cdot K}$ | peak of the Planck curve | $\mathrm{\mu m\cdot K}$ | hotter means shorter peak | 12.31 |
+| $E_b = \sigma T^4$, $\sigma = 5.670\times10^{-8}$ | blackbody, integrated | $\mathrm{W/m^2}$ | area under the curve | 12.32 |
+| $I_b = \frac{\sigma T^4}{\pi}$ | blackbody (diffuse) | $\mathrm{W/(m^2\cdot sr)}$ | intensity per steradian | 12.33 |
 | $F(0\to\lambda) = f(\lambda T)$; $F(\lambda_1\to\lambda_2) = F_2 - F_1$ | band emission | dimensionless | fraction of output below a wavelength | 12.34–12.35, Table 12.2 (PDF p746) |
 | $\varepsilon = \frac{E}{E_b}$ (total hemispherical), and the spectral/directional variants | real surfaces | dimensionless | how close to the ideal the emission is | 12.26, 12.36–12.40 |
 | $\alpha_{\lambda,\theta} = \varepsilon_{\lambda,\theta}$ at equilibrium | Kirchhoff | — | good absorber = good emitter, per wavelength and direction | 12.44 |
-| $q'' = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | small/convex surface in large black surroundings, gray | W/m² | the workhorse net-exchange law | 12.45 |
-| $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | linearization | W/(m²K), depends on $T_s$ | radiation as a circuit element — if $T_s$ is known | 12.46 |
+| $q'' = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | small/convex surface in large black surroundings, gray | $\mathrm{W/m^2}$ | the workhorse net-exchange law | 12.45 |
+| $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | linearization | $\mathrm{W/(m^2\cdot K)}$, depends on $T_s$ | radiation as a circuit element — if $T_s$ is known | 12.46 |
 | $A_i F_{i\to j} = A_j F_{j\to i}$, $\sum_j F_{i\to j} = 1$ | enclosure geometry (Ch 13, not examined) | — | reciprocity and the sum rule | 13.1 |
-| $R_{surface} = \frac{1-\varepsilon}{\varepsilon A}$, $R_{space} = \frac{1}{A_i F_{i\to j}}$ | two-surface gray enclosure (Ch 13) | K/W with $\sigma T^4$ as the potential | radiation exchange as a resistance chain | 13.3.3 |
+| $R_{surface} = \frac{1-\varepsilon}{\varepsilon A}$, $R_{space} = \frac{1}{A_i F_{i\to j}}$ | two-surface gray enclosure (Ch 13) | $\mathrm{K/W}$ with $\sigma T^4$ as the potential | radiation exchange as a resistance chain | 13.3.3 |
 
 ## Traps in this part
 
@@ -99,14 +99,14 @@ $\alpha$ and $\varepsilon$ are properties of the **wavelength** as much as of th
   requires it.
 - **Emission is not net exchange.** A surface at the same temperature as its surroundings emits and
   absorbs heavily and nets zero.
-- **$\varepsilon$, $\alpha$ are wavelength- and direction-dependent.** Saying "alpha = eps" without saying
+- **$\varepsilon$, $\alpha$ are wavelength- and direction-dependent.** Saying "$\alpha = \varepsilon$" without saying
   "gray, same temperatures" is the misapplication of Kirchhoff.
 - **$\alpha + \rho + \tau = 1$ is an arithmetic check**, and an opaque surface with $\alpha + \rho > 1$ is
   impossible, not just suspicious.
 - **$E = \pi I$, not $2\pi I$.** The $\cos\theta$ projection is the whole reason.
 - **$h_r$ depends on the unknown.** If you are solving for $T_s$, do not precompute $h_r$ and treat it as
   a constant — keep $T^4$ or iterate.
-- **Magnitude check:** $\sigma T^4$ at 300 K is 459 W/m²; at 1000 K it is 56,700. If an answer has
+- **Magnitude check:** $\sigma T^4$ at $300\,\mathrm{K}$ is 459 $\mathrm{W/m^2}$; at $1000\,\mathrm{K}$ it is 56,700. If an answer has
   radiation dominating at room temperature under forced flow, or negligible in a furnace, re-examine
   the mode selection.
 - **Do not confuse diffuse emission with diffuse reflection**, and do not call a mirror diffuse.

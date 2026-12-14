@@ -20,7 +20,7 @@ src: 03_M4_fins.md
 > Part 3 — Module 4: Extended surfaces (fins)
 
 > [!summary] What this module is
-> Fins: one ODE (d2theta/dx2 = m^2 theta) and four tip conditions; decay length 1/m, efficiency versus effectiveness, tanh(mL) diminishing returns, corrected length, arrays.
+> Fins: one ODE ($\frac{d^2\theta}{dx^2} = m^2\theta$) and four tip conditions; decay length $1/m$, efficiency versus effectiveness, $\tanh(mL)$ diminishing returns, corrected length, arrays.
 
 > [!warning] Before an exam: [[ME 452 - Appendix B - Traps That Cost Marks|the traps that actually cost you marks]]
 
@@ -48,7 +48,7 @@ excess temperature; Greek is spelled out (theta, eta, eps).
 ## Recap: what you must be able to derive cold
 
 1. Fin equation from a balance on dx, to $m^2 = \frac{hP}{kA_c}$, naming each step's assumption.
-2. $Bi = \frac{h(t/2)}{k}$ as inside/outside series resistances, from the side-surface balance.
+2. $\mathrm{Bi} = \frac{h(t/2)}{k}$ as inside/outside series resistances, from the side-surface balance.
 3. General solution; why $e^{-mx}$ makes $1/m$ a decay length.
 4. $\frac{dq_x}{dx} = -hP\theta$: why $q_x$ falls, and why the curve arrives flat at an adiabatic tip.
 5. Case D: $\theta = \theta_b e^{-mx}$, $q_f = M$.
@@ -67,10 +67,10 @@ excess temperature; Greek is spelled out (theta, eta, eps).
 
 | Equation | Applies when | Units | Meaning | Source |
 |---|---|---|---|---|
-| $\frac{d^2\theta}{dx^2} - m^2\theta = 0$, $m^2 = \frac{hP}{kA_c}$ | 1D, steady, const $k$, $A_c$, $P$, $h$; no $\dot{q}$ | m: 1/m | curvature $\propto$ excess $T$ (leak vs carry) | Bergman 8ed PDF p171-172, Eqs. 3.69-3.70 |
+| $\frac{d^2\theta}{dx^2} - m^2\theta = 0$, $m^2 = \frac{hP}{kA_c}$ | 1D, steady, const $k$, $A_c$, $P$, $h$; no $\dot{q}$ | m: $\mathrm{1/m}$ | curvature $\propto$ excess $T$ (leak vs carry) | Bergman 8ed PDF p171-172, Eqs. 3.69-3.70 |
 | $\theta = C_1 e^{mx} + C_2 e^{-mx}$ | uniform fin | K | general solution | PDF p172, Eq. 3.71 |
 | $M = \sqrt{hPkA_c}\,\theta_b$ | uniform fin | W | infinite-fin ceiling | PDF p174, Table 3.4 |
-| $h\theta(L) = -k\frac{d\theta}{dx}$ at $L$ | Case A | W/m^2 | tip: conduction in = convection out | PDF p172, Eq. 3.73 |
+| $h\theta(L) = -k\frac{d\theta}{dx}$ at $L$ | Case A | $\mathrm{W/m^2}$ | tip: conduction in = convection out | PDF p172, Eq. 3.73 |
 | $q_f = M\frac{\sinh mL + (h/mk)\cosh mL}{\cosh mL + (h/mk)\sinh mL}$ | Case A | W | convective-tip rate | PDF p173, Eq. 3.77 |
 | $\frac{\theta}{\theta_b} = \frac{\cosh m(L-x)}{\cosh mL}$; $q_f = M\tanh mL$ | Case B | -, W | capped hose | PDF p174, Eqs. 3.80-3.81 |
 | $q_f = M\frac{\cosh mL - \theta_L/\theta_b}{\sinh mL}$ | Case C | W | base rate only | PDF p174, Eq. 3.83 |
@@ -78,13 +78,13 @@ excess temperature; Greek is spelled out (theta, eta, eps).
 | $\eta_f = \frac{q_f}{hA_f\theta_b} = \frac{\tanh mL}{mL}$ | adiabatic straight fin | - | fraction of perfect fin | PDF p178, Eqs. 3.91-3.92 |
 | $\varepsilon_f = \frac{q_f}{hA_{c,b}\theta_b} = R_{t,b}/R_{t,f}$ | any fin | - | fin vs no fin | PDF p177-178, Eqs. 3.86, 3.90 |
 | $\varepsilon_f = \sqrt{\frac{kP}{hA_c}}$ | infinite fin | - | effectiveness ceiling | PDF p177, Eq. 3.87 |
-| $R_{t,f} = \frac{\theta_b}{q_f} = \frac{1}{hA_f\eta_f}$; $R_{t,b} = \frac{1}{hA_{c,b}}$ | any fin | K/W | fin, bare-patch resistances | PDF p178, Eqs. 3.88-3.89, 3.93 |
+| $R_{t,f} = \frac{\theta_b}{q_f} = \frac{1}{hA_f\eta_f}$; $R_{t,b} = \frac{1}{hA_{c,b}}$ | any fin | $\mathrm{K/W}$ | fin, bare-patch resistances | PDF p178, Eqs. 3.88-3.89, 3.93 |
 | $L_c = L + D/4$ (pin), $L + t/2$ (rect) | $ht/k$, $hD/2k \le 0.0625$ | m | tip area moved to side | PDF p179, Eqs. 3.94-3.95 |
 | $q_t = N\eta_f hA_f\theta_b + hA_b\theta_b = \eta_o hA_t\theta_b$ | array, same $h$ | W | fins parallel with prime surface | PDF p183, Eqs. 3.104-3.106 |
-| $\eta_o = 1 - \frac{NA_f}{A_t}(1 - \eta_f)$; $R_{t,o} = \frac{1}{\eta_o hA_t}$ | array | -, K/W | array efficiency, resistance | PDF p183-184, Eqs. 3.107-3.108 |
+| $\eta_o = 1 - \frac{NA_f}{A_t}(1 - \eta_f)$; $R_{t,o} = \frac{1}{\eta_o hA_t}$ | array | -, $\mathrm{K/W}$ | array efficiency, resistance | PDF p183-184, Eqs. 3.107-3.108 |
 | fin helps iff $\frac{kP}{hA_c} > 1$ | Case A | - | from $\frac{dq_A}{dL} \propto 1 - \frac{hA_c}{kP}$ | derived here from Eq. 3.77 |
 | $q_{total} = 2M\tanh(mL/2)$ | rod between two $T_b$ walls | W | two adiabatic half-fins | packet Unit 4b.5 |
-| $\frac{d^2\theta}{dr^2} + \frac{1}{r}\frac{d\theta}{dr} - m^2\theta = 0$, $m^2 = \frac{2h}{kt}$ | annular fin | K/m^2 | Bessel; $\eta_f$ from chart | PDF p180 |
+| $\frac{d^2\theta}{dr^2} + \frac{1}{r}\frac{d\theta}{dr} - m^2\theta = 0$, $m^2 = \frac{2h}{kt}$ | annular fin | $\mathrm{K/m^2}$ | Bessel; $\eta_f$ from chart | PDF p180 |
 
 ## Traps in this module
 
@@ -101,7 +101,7 @@ excess temperature; Greek is spelled out (theta, eta, eps).
 - **Case C:** $q_f$ is the base rate; heat also leaves through the tip.
 - **"Double L, double q":** false past $mL \approx 2$; added area sits at $T \approx T_\infty$.
 - **Array areas:** include exposed $A_b$; don't also count the footprints under the fins.
-- **Thin-fin test uses half-thickness:** $Bi = \frac{h(t/2)}{k}$.
+- **Thin-fin test uses half-thickness:** $\mathrm{Bi} = \frac{h(t/2)}{k}$.
 - **Lowercase $t$ here is fin thickness** (and time elsewhere); capital $T$ is temperature.
 
 ---

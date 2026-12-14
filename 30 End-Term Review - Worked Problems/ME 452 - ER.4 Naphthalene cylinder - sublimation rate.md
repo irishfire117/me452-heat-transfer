@@ -16,23 +16,23 @@ next: "[[ME 452 - ER.5 Cubic profiles - Cf and h from wall gradients]]"
 # ME 452 — ER.4 · Naphthalene cylinder: sublimation rate per unit length
 
 > [!summary] Answer
-> $N'_A = 1.57 \times 10^{-8}$ kmol/(s·m) → $n'_A = 2.01 \times 10^{-6}$ kg/(s·m) ($\approx$ 7.2 g per hour per metre of cylinder).
+> $N'_A = 1.57 \times 10^{-8}\,\mathrm{kmol/(s\cdot m)}$ → $n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$ ($\approx$ 7.2 g per hour per metre of cylinder).
 > One line: **rate = $h_m$ × (surface area per unit length $\pi D$) × (concentration difference)**.
 
 ## The problem, as printed on the slide
 
-> A long circular cylinder 20 mm in diameter is fabricated from solid naphthalene, a common moth repellant, and is exposed to an airstream that provides for an average convection mass transfer coefficient of $h_m = 0.05$ m/s. The molar concentration of naphthalene vapor at the cylinder surface is $5 \times 10^{-6}$ kmol/m³, and its molecular weight is 128 kg/kmol. **What is the mass sublimation rate per unit length of cylinder?**
+> A long circular cylinder 20 mm in diameter is fabricated from solid naphthalene, a common moth repellant, and is exposed to an airstream that provides for an average convection mass transfer coefficient of $h_m = 0.05\,\mathrm{m/s}$. The molar concentration of naphthalene vapor at the cylinder surface is $5 \times 10^{-6}\,\mathrm{kmol/m^3}$, and its molecular weight is 128 kg/kmol. **What is the mass sublimation rate per unit length of cylinder?**
 
-Schematic on the slide: the cylinder drawn at an angle with a broken (cut) end and a dash-dot centreline; at the near end a dimension $D = 20$ mm; a dimension line $L$ along the axis with break marks (meaning "per unit length"); three arrows from a cloud labelled "Air" carrying the labels $C_{A,\infty} = 0$ and $h_m = 0.05$ m/s; a leader to the surface labelled $C_{A,s} = 5 \times 10^{-6}$ kmol/m³; and a red arrow pointing away from the surface labelled $n'_A$ — the mass rate per unit length you are solving for.
+Schematic on the slide: the cylinder drawn at an angle with a broken (cut) end and a dash-dot centreline; at the near end a dimension $D = 20$ mm; a dimension line $L$ along the axis with break marks (meaning "per unit length"); three arrows from a cloud labelled "Air" carrying the labels $C_{A,\infty} = 0$ and $h_m = 0.05\,\mathrm{m/s}$; a leader to the surface labelled $C_{A,s} = 5 \times 10^{-6}\,\mathrm{kmol/m^3}$; and a red arrow pointing away from the surface labelled $n'_A$ — the mass rate per unit length you are solving for.
 
-**Exponent check:** whole-page OCR reads the superscript as `10~®` or `107`. A zoomed crop of the schematic label OCRs as `106`/`6` and vision shows $10^{-6}$. The textbook agrees: $5 \times 10^{-6}$ kmol/m³. (The only $10^{-8}$ in this problem is the *answer* $N'_A = 1.57\times10^{-8}$ kmol/s·m — don't read it back into the data.)
+**Exponent check:** whole-page OCR reads the superscript as `10~®` or `107`. A zoomed crop of the schematic label OCRs as `106`/`6` and vision shows $10^{-6}$. The textbook agrees: $5 \times 10^{-6}\,\mathrm{kmol/m^3}$. (The only $10^{-8}$ in this problem is the *answer* $N'_A = 1.57\times10^{-8}\,\mathrm{kmol/(s\cdot m)}$ — don't read it back into the data.)
 
 ## Given · Find · Assumptions
 
 | | |
 |---|---|
-| Given | $D = 0.020$ m; $h_m = 0.05$ m/s (average); $C_{A,s} = 5\times10^{-6}$ kmol/m³; $M_A = 128$ kg/kmol |
-| Find | $n'_A$, kg/(s·m) |
+| Given | $D = 0.020\,\mathrm{m}$; $h_m = 0.05\,\mathrm{m/s}$ (average); $C_{A,s} = 5\times10^{-6}\,\mathrm{kmol/m^3}$; $M_A = 128\,\mathrm{kg/kmol}$ |
+| Find | $n'_A$, $\mathrm{kg/(s\cdot m)}$ |
 | Assume | steady state; **$C_{A,\infty} = 0$** (dry air, stated in the schematic); sublimation only (no liquid, no reaction); $h_m$ already averaged over the cylinder |
 | Rate law | $N_A = h_m A_s (C_{A,s} - C_{A,\infty})$ (Incropera Eq. 6.15) |
 
@@ -55,7 +55,7 @@ $$
 \end{aligned}
 $$
 
-$h_m$ has units m/s (velocity!) — see [[ME 452 - 9.4 The convective mass transfer coefficient h_m|9.4]]. That is not a coincidence: it is the same "diffusion across a film of thickness $\delta$" argument with $D_{AB}$ in place of $k_f$.
+$h_m$ has units $\mathrm{m/s}$ (velocity!) — see [[ME 452 - 9.4 The convective mass transfer coefficient h_m|9.4]]. That is not a coincidence: it is the same "diffusion across a film of thickness $\delta$" argument with $D_{AB}$ in place of $k_f$.
 
 ### Step 2 — Area **per unit length** of a cylinder
 
@@ -119,19 +119,19 @@ $$
 
 12 Pa is the right order for naphthalene's vapour pressure at room temperature (single-digit to tens of Pa), so the data are a saturated-vapor concentration near ambient temperature. This is the kind of check that tells you you did not misread a power of ten.
 
-And the physical scale: a 1 m length of 20 mm rod holds $\rho\pi(D/2)^2 \approx 1145 \times 3.14\times10^{-4} \approx 0.36$ kg, so at $2.0\times10^{-6}$ kg/(s·m) it would sublime away in $\approx 5\times10^4$ s $\approx$ 2 days; the radius recedes at $\frac{n'_A}{\rho_s \pi D} \approx 2.8\times10^{-8}$ m/s. A mothball in *still* air lasts months, so $h_m = 0.05$ m/s is clearly a **forced-flow** value (natural-convection $h_m$ is more like 1–3×10⁻³ m/s). The problem statement says "an airstream", which is exactly what licenses it.
+And the physical scale: a 1 m length of 20 mm rod holds $\rho\pi(D/2)^2 \approx 1145 \times 3.14\times10^{-4} \approx 0.36$ kg, so at $2.0\times10^{-6}\,\mathrm{kg/(s\cdot m)}$ it would sublime away in $\approx 5\times10^4$ s $\approx$ 2 days; the radius recedes at $\frac{n'_A}{\rho_s \pi D} \approx 2.8\times10^{-8}\,\mathrm{m/s}$. A mothball in *still* air lasts months, so $h_m = 0.05$ m/s is clearly a **forced-flow** value (natural-convection $h_m$ is more like $1$–$3\times10^{-3}\,\mathrm{m/s}$). The problem statement says "an airstream", which is exactly what licenses it.
 
 > [!warning] Traps in this problem
 > - **$\pi D$ vs $D$ vs $\pi D L$.** The area for a cylinder is the *lateral* area, $\pi D L$; no end faces (the ends are also exposed in reality, but a "long cylinder" means they are negligible — and the problem asks per unit length).
-> - **kmol vs mol.** $5\times10^{-6}$ kmol/m³ = $5\times10^{-3}$ mol/m³. Mixing the two moves every answer by 1000. See [[ME 452 - 9.1 Concentration measures, and how to convert between them|9.1 concentration measures]].
-> - **$h_m$ looks like a heat-transfer coefficient.** It is not W/m²·K; it is m/s. You cannot multiply it by a temperature difference.
+> - **kmol vs mol.** $5\times10^{-6}\,\mathrm{kmol/m^3}$ = $5\times10^{-3}\,\mathrm{mol/m^3}$. Mixing the two moves every answer by 1000. See [[ME 452 - 9.1 Concentration measures, and how to convert between them|9.1 concentration measures]].
+> - **$h_m$ looks like a heat-transfer coefficient.** It is not $\mathrm{W/(m^2\cdot K)}$; it is $\mathrm{m/s}$. You cannot multiply it by a temperature difference.
 > - **$C_{A,\infty} = 0$ is an assumption**, not a measurement: it is "dry air". If the air already carried naphthalene vapor, the driving force is the *difference*, and the answer scales with it.
 > - **Sublimation is not evaporation.** There is no liquid, no latent-heat balance to close here, and no interface temperature to solve for — $C_{A,s}$ is handed to you. Contrast [[ME 452 - 9.7 Diffusion through a stagnant layer, and evaporation coupled to energy|9.7]], where the surface temperature *is* unknown and energy and mass must be solved together.
-> - **$n'_A$ vs $N'_A$.** Lowercase $n$ = mass, uppercase $N$ = molar. The slide's red arrow is labelled $n'_A$, i.e. it wants the mass rate; give kg/(s·m), not kmol/(s·m).
+> - **$n'_A$ vs $N'_A$.** Lowercase $n$ = mass, uppercase $N$ = molar. The slide's red arrow is labelled $n'_A$, i.e. it wants the mass rate; give $\mathrm{kg/(s\cdot m)}$, not $\mathrm{kmol/(s\cdot m)}$.
 
 > [!question]- Check yourself
 > 1. If the air were saturated with naphthalene ($C_{A,\infty} = C_{A,s}$), what is the sublimation rate? (Zero — the driving force is the difference, not the surface value.)
-> 2. The cylinder diameter doubles. What happens to (a) $n'_A$ per unit length and (b) the surface recession rate? ($n'_A$ ×2 (more area). Recession rate is roughly unchanged: mass per unit length goes as $D^2$ while area goes as $D$, so lifetime doubles.)
+> 2. The cylinder diameter doubles. What happens to (a) $n'_A$ per unit length and (b) the surface recession rate? ($n'_A$ $\times 2$ (more area). Recession rate is roughly unchanged: mass per unit length goes as $D^2$ while area goes as $D$, so lifetime doubles.)
 > 3. What would you need to *compute* $h_m$ instead of being given it? ($\mathrm{Sh} = \frac{h_m L}{D_{AB}} = f(\mathrm{Re}, \mathrm{Sc})$ — a correlation, plus $D_{AB}$ for naphthalene–air. See [[ME 452 - 9.6 Correlations, and the heat–mass analogy made explicit|9.6]] and [[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy|ER.7]].)
 > 4. Would the answer change if the cylinder were square rather than round? (Only through the perimeter, and through $h_m$ itself, which depends on the shape's correlation.)
 

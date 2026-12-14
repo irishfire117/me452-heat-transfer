@@ -45,8 +45,8 @@ the first midterm question had this shape: heat equation -> integrate -> BCs -> 
 Sources: Bergman 8ed Ch 3.1-3.5 (PDF p124-166); the Module 3 slides / the Module 3 slides via
 `M3_1D_Steady_Conduction.md`; practice problems P5, P9.
 
-Symbols: $T$ temperature (K or C); $k$ W/(m·K); $h$ W/(m^2·K); $q$ W; $q'$ W/m; $q''$ W/m^2;
-$\dot{q}$ W/m^3. Everything is steady, so time $t$ never appears.
+Symbols: $T$ temperature (K or C); $k$ $\mathrm{W/(m\cdot K)}$; $h$ $\mathrm{W/(m^2\cdot K)}$; $q$ W; $q'$ $\mathrm{W/m}$; $q''$ $\mathrm{W/m^2}$;
+$\dot{q}$ $\mathrm{W/m^3}$. Everything is steady, so time $t$ never appears.
 
 ---
 
@@ -68,27 +68,27 @@ $\dot{q}$ W/m^3. Everything is steady, so time $t$ never appears.
 | Equation | Applies when | Units | Meaning | Source |
 |---|---|---|---|---|
 | $T(x) = T_{s,1} + (T_{s,2} - T_{s,1})\frac{x}{L}$ | slab, steady, $\dot{q} = 0$, const $k$ | K | linear profile | Bergman Eq 3.3, PDF p125 |
-| $q''_x = \frac{k(T_{s,1} - T_{s,2})}{L}$ | same | W/m^2 | flux constant in $x$ | Eq 3.5, PDF p126 |
-| $q'' = \frac{k_m(T_{s,1} - T_{s,2})}{L}$, $k_m = k(T_{mean})$ | slab, $k = k_0(1 + \beta T)$ | W/m^2 | use $k$ at mean $T$ | from Eq 3.26, PDF p146 |
-| $R = \frac{L}{kA}$, $\frac{1}{hA}$, $\frac{1}{h_rA}$, $\frac{R''_{tc}}{A}$ | element with $\dot{q} = 0$ | K/W | drop per watt | Eqs 3.6, 3.9, 3.13, 3.20, PDF p126-129 |
+| $q''_x = \frac{k(T_{s,1} - T_{s,2})}{L}$ | same | $\mathrm{W/m^2}$ | flux constant in $x$ | Eq 3.5, PDF p126 |
+| $q'' = \frac{k_m(T_{s,1} - T_{s,2})}{L}$, $k_m = k(T_{mean})$ | slab, $k = k_0(1 + \beta T)$ | $\mathrm{W/m^2}$ | use $k$ at mean $T$ | from Eq 3.26, PDF p146 |
+| $R = \frac{L}{kA}$, $\frac{1}{hA}$, $\frac{1}{h_rA}$, $\frac{R''_{tc}}{A}$ | element with $\dot{q} = 0$ | $\mathrm{K/W}$ | drop per watt | Eqs 3.6, 3.9, 3.13, 3.20, PDF p126-129 |
 | $q = \frac{T_{\infty,1} - T_{\infty,2}}{R_{tot}}$, $R_{tot} = \sum R$ | series, $\dot{q} = 0$ | W | drops add, $q$ common | Eqs 3.11-3.14, PDF p127-128 |
-| $UA = 1/R_{tot}$; $U_1A_1 = U_2A_2 = \cdots$ | any circuit | W/K | only UA is fixed | Eqs 3.17-3.19, PDF p128-129; Eq 3.37, PDF p151 |
-| $R''_{tc} = \frac{T_A - T_B}{q''}$ | interface (measured) | m^2·K/W | interface jump | Eq 3.20, PDF p129 |
+| $UA = 1/R_{tot}$; $U_1A_1 = U_2A_2 = \cdots$ | any circuit | $\mathrm{W/K}$ | only UA is fixed | Eqs 3.17-3.19, PDF p128-129; Eq 3.37, PDF p151 |
+| $R''_{tc} = \frac{T_A - T_B}{q''}$ | interface (measured) | $\mathrm{m^2\cdot K/W}$ | interface jump | Eq 3.20, PDF p129 |
 | $T(r) = \frac{(T_{s,1} - T_{s,2})\ln(r/r_2)}{\ln(r_1/r_2)} + T_{s,2}$ | tube wall, $\dot{q} = 0$, const $k$ | K | log profile | Eq 3.31, PDF p150 |
 | $q_r = \frac{2\pi L k(T_{s,1} - T_{s,2})}{\ln(r_2/r_1)}$ | same | W | $q_r$ const, $q'' \propto 1/r$ | Eq 3.32, PDF p150 |
-| $R = \frac{\ln(r_2/r_1)}{2\pi L k}$; $R' = \frac{\ln(r_2/r_1)}{2\pi k}$ | same | K/W; m·K/W | shell sum | Eq 3.33, PDF p150 |
-| $R'_{conv} = \frac{1}{2\pi r h}$ | tube film | m·K/W | film per length | Ex 3.6, PDF p152 |
+| $R = \frac{\ln(r_2/r_1)}{2\pi L k}$; $R' = \frac{\ln(r_2/r_1)}{2\pi k}$ | same | $\mathrm{K/W}$; $\mathrm{m\cdot K/W}$ | shell sum | Eq 3.33, PDF p150 |
+| $R'_{conv} = \frac{1}{2\pi r h}$ | tube film | $\mathrm{m\cdot K/W}$ | film per length | Ex 3.6, PDF p152 |
 | $T(r) = T_{s,1} - (T_{s,1} - T_{s,2})\frac{1 - r_1/r}{1 - r_1/r_2}$ | spherical shell, $\dot{q} = 0$ | K | 1/r profile | Table 3.3, PDF p156 |
-| $R = \frac{1/r_1 - 1/r_2}{4\pi k} \to \frac{1}{4\pi k r_1}$ | shell; $r_2 \to \infty$ | K/W | finite in infinite medium | Eqs 3.40-3.41, PDF p155 |
+| $R = \frac{1/r_1 - 1/r_2}{4\pi k} \to \frac{1}{4\pi k r_1}$ | shell; $r_2 \to \infty$ | $\mathrm{K/W}$ | finite in infinite medium | Eqs 3.40-3.41, PDF p155 |
 | $r_{cr} = k_{ins}/h$ (cyl), $2k_{ins}/h$ (sphere) | insulated wire/sphere, const $h$ | m | radius of MAX loss | Ex 3.6, PDF p153; Table 3.3, PDF p156 |
-| $\dot{q} = I^2R_e/V$ | uniform Joule heating | W/m^3 | generation per volume | Eq 3.43, PDF p156 |
+| $\dot{q} = I^2R_e/V$ | uniform Joule heating | $\mathrm{W/m^3}$ | generation per volume | Eq 3.43, PDF p156 |
 | $T(x) = T_s + \frac{\dot{q}L^2}{2k}\left(1 - \frac{x^2}{L^2}\right)$; $T_{max} = T_s + \frac{\dot{q}L^2}{2k}$ | slab, uniform $\dot{q}$, $\frac{dT}{dx} = 0$ at $x = 0$ | K | parabola, max at center | Eqs 3.47-3.48, PDF p157-158 |
-| $q''(x) = \dot{q}x$ | same | W/m^2 | flux builds with $x$ | derived from Eq 3.47 |
+| $q''(x) = \dot{q}x$ | same | $\mathrm{W/m^2}$ | flux builds with $x$ | derived from Eq 3.47 |
 | $T_s = T_\infty + \frac{\dot{q}L}{h}$ | same, convective face | K | generated = convected | Eq 3.51, PDF p158 |
 | $T(r) = T_s + \frac{\dot{q}r_o^2}{4k}\left(1 - \frac{r^2}{r_o^2}\right)$; $T_s = T_\infty + \frac{\dot{q}r_o}{2h}$ | solid cylinder, uniform $\dot{q}$ | K | $V/A_s = r_o/2$ | Eqs 3.58, 3.60, PDF p163 |
 | $T(r) = T_s + \frac{\dot{q}r_o^2}{6k}\left(1 - \frac{r^2}{r_o^2}\right)$; $T_s = T_\infty + \frac{\dot{q}r_o}{3h}$ | solid sphere, uniform $\dot{q}$ | K | $V/A_s = r_o/3$ | the Module 3 slides via packet; derived here |
 | $T = -\frac{\dot{q}r^2}{4k} + C_1\ln r + C_2$ | hollow cylinder with $\dot{q}$ | K | ln term survives | Eq 3.56, Ex 3.8, PDF p162-166 |
-| $q' = \dot{q}\pi r_1^2$ through outer layers | $\dot{q} = 0$ layers around a core | W/m | circuit outside the core | Practice P9; Ex 3.7, PDF p158-162 |
+| $q' = \dot{q}\pi r_1^2$ through outer layers | $\dot{q} = 0$ layers around a core | $\mathrm{W/m}$ | circuit outside the core | Practice P9; Ex 3.7, PDF p158-162 |
 
 ## Traps in this module
 

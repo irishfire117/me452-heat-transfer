@@ -21,11 +21,11 @@ next: "[[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average]
 
 > Experimental results for the local heat transfer coefficient $h_x$ for flow over a flat plate with an extremely rough surface were found to fit the relation
 > $h_x(x) = a x^{-0.1}$
-> where $a$ is a coefficient (W/m^1.9·K) and $x$ (m) is the distance from the leading edge of the plate.
+> where $a$ is a coefficient ($\mathrm{W/m^{1.9}\cdot K}$) and $x$ ($\mathrm{m}$) is the distance from the leading edge of the plate.
 > 1. Develop an expression for the ratio of the average heat transfer coefficient $\bar{h}_x$ for a plate of length $x$ to the local heat transfer coefficient $h_x$ at $x$.
 > 2. Plot the variation of $\bar{h}_x$ and $h_x$ as a function of $x$.
 
-**Reading the exponent (this is where the slide bites).** Whole-page OCR of this slide returns `h(x)=ax !` or `ax?!`; a 800 % zoom crop of the superscript reads $-0.1$, and the printed units of $a$ are **W/m^1.9·K** (not W/m^1.5·K). Those two readings agree with each other and with the textbook, and they rule out the reflex answer $x^{-1/2}$:
+**Reading the exponent (this is where the slide bites).** Whole-page OCR of this slide returns `h(x)=ax !` or `ax?!`; a 800 % zoom crop of the superscript reads $-0.1$, and the printed units of $a$ are **$\mathrm{W/m^{1.9}\cdot K}$** (not $\mathrm{W/m^{1.5}\cdot K}$). Those two readings agree with each other and with the textbook, and they rule out the reflex answer $x^{-1/2}$:
 
 $$
 \begin{aligned}
@@ -42,7 +42,7 @@ Units alone cannot pick the exponent (both are dimensionally consistent), so it 
 
 | | |
 |---|---|
-| Given | $h_x(x) = a x^{-0.1}$, $a$ in W/m^1.9·K |
+| Given | $h_x(x) = a x^{-0.1}$, $a$ in $\mathrm{W/m^{1.9}\cdot K}$ |
 | Find | $\bar{h}_x / h_x$; sketch $\bar{h}_x(x)$ and $h_x(x)$ |
 | Assume | steady state; the power law holds over $0 < \xi \le x$ (it cannot hold at $x = 0$, where $h_x \to a$, and the correlation is an empirical fit for a rough surface) |
 | Definition doing the work | $\bar{h}_x = \frac{1}{x}\int_0^x h_x(\xi)\,d\xi$ — the average of a function *over a length* |
@@ -102,7 +102,7 @@ $m \to 1$ makes the average diverge: $h_x \propto x^{-1}$ is not integrable at t
 
 ### Step 4 — The plot (part 2)
 
-Both curves decrease; $\bar{h}_x$ sits exactly 11 % above $h_x$ at every $x$. The *relative* gap is constant; the *absolute* gap shrinks with $x$, because both curves are falling: $\bar{h}_x - h_x = 0.111\,a\,x^{-0.1}$, the same shape as $h_x$ itself. Textbook plot: $y$ axis $h_x$, $\bar{h}_x$ in units of $a$ (ticks $0.5a$, $1.0a$, $1.5a$), $x$ axis 0 → 4 m.
+Both curves decrease; $\bar{h}_x$ sits exactly 11 % above $h_x$ at every $x$. The *relative* gap is constant; the *absolute* gap shrinks with $x$, because both curves are falling: $\bar{h}_x - h_x = 0.111\,a\,x^{-0.1}$, the same shape as $h_x$ itself. Textbook plot: $y$ axis $h_x$, $\bar{h}_x$ in units of $a$ (ticks $0.5a$, $1.0a$, $1.5a$), $x$ axis 0 → 4 $\mathrm{m}$.
 
 ```
  h_x, h_bar_x (W/m2 K)

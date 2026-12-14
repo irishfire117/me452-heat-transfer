@@ -32,17 +32,17 @@ the exams actually ask.
 
 | Symbol | Meaning | Units |
 |---|---|---|
-| $T$ | temperature (always capital) | K or C |
-| $t$ | time (always lowercase) | s |
-| $q$, $q'$, $q''$, $\dot{q}$ | rate, per length, per area (flux), generation per volume | W, W/m, W/m^2, W/m^3 |
-| $T_s$ / $T_\infty$ / $T_{sur}$ | surface / free-stream fluid / surroundings temperature | K |
-| $\theta$ | excess temperature, $T - T_\infty$ (or $T - T_i$ for transient) | K |
-| $k$ | thermal conductivity (a property) | W/(m·K) |
-| $h$, $h_r$, $h_m$ | convection / radiation-linearized / convection mass transfer coefficient | W/(m^2·K), W/(m^2·K), m/s |
-| $\alpha = \frac{k}{\rho c_p}$ | thermal diffusivity | m^2/s |
-| $\nu = \frac{\mu}{\rho}$ | kinematic viscosity (momentum diffusivity) | m^2/s |
-| $D_{AB}$ | binary mass diffusivity | m^2/s |
-| $\sigma$ | Stefan–Boltzmann constant, $5.670 \times 10^{-8}$ | W/(m^2·K^4) |
+| $T$ | temperature (always capital) | $\mathrm{K}$ or $\mathrm{C}$ |
+| $t$ | time (always lowercase) | $\mathrm{s}$ |
+| $q$, $q'$, $q''$, $\dot{q}$ | rate, per length, per area (flux), generation per volume | $\mathrm{W}$, $\mathrm{W/m}$, $\mathrm{W/m^2}$, $\mathrm{W/m^3}$ |
+| $T_s$ / $T_\infty$ / $T_{sur}$ | surface / free-stream fluid / surroundings temperature | $\mathrm{K}$ |
+| $\theta$ | excess temperature, $T - T_\infty$ (or $T - T_i$ for transient) | $\mathrm{K}$ |
+| $k$ | thermal conductivity (a property) | $\mathrm{W/(m\cdot K)}$ |
+| $h$, $h_r$, $h_m$ | convection / radiation-linearized / convection mass transfer coefficient | $\mathrm{W/(m^2\cdot K)}$, $\mathrm{W/(m^2\cdot K)}$, $\mathrm{m/s}$ |
+| $\alpha = \frac{k}{\rho c_p}$ | thermal diffusivity | $\mathrm{m^2/s}$ |
+| $\nu = \frac{\mu}{\rho}$ | kinematic viscosity (momentum diffusivity) | $\mathrm{m^2/s}$ |
+| $D_{AB}$ | binary mass diffusivity | $\mathrm{m^2/s}$ |
+| $\sigma$ | Stefan–Boltzmann constant, $5.670 \times 10^{-8}$ | $\mathrm{W/(m^2\cdot K^4)}$ |
 
 Capital **T** for temperature and lowercase **t** for time is not cosmetic: nearly every equation in
 Module 6 contains both, and mixing them is a logged error in this course.

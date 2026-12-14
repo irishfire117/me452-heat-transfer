@@ -34,11 +34,11 @@ OCR note: tesseract misreads $\delta$ as `6`/`8`/`0,` and $\delta_t$ as `9,`/$\m
 | Given | air at 20 °C, 1 atm: $\delta_t/\delta \approx 1.13$; same plate, same laminar flow, fluid now ethylene glycol at 20 °C |
 | Find | $\delta/\delta_t$ for ethylene glycol |
 | Assume | laminar, zero pressure gradient, constant properties, both layers starting together at the leading edge |
-| Property table | Incropera Table A.5 (saturated liquids). Columns: $T$ (K), $\rho$, $c_p$ (kJ/kg·K), $\mu\times10^2$, $\nu\times10^6$, $k\times10^3$, $\alpha\times10^7$, $\mathrm{Pr}$, $\beta\times10^3$ |
+| Property table | Incropera Table A.5 (saturated liquids). Columns: $T$ (K), $\rho$, $c_p$ ($\mathrm{kJ/(kg\cdot K)}$), $\mu\times10^2$, $\nu\times10^6$, $k\times10^3$, $\alpha\times10^7$, $\mathrm{Pr}$, $\beta\times10^3$ |
 
 Ethylene glycol rows (Table A.5, $\text{C}_2\text{H}_4(\text{OH})_2$):
 
-| $T$ (K) | $\rho$ (kg/m³) | $c_p$ (kJ/kg·K) | $\mu\times10^2$ (N·s/m²) | $\nu\times10^6$ (m²/s) | $k\times10^3$ (W/m·K) | $\alpha\times10^7$ (m²/s) | **$\mathrm{Pr}$** |
+| $T$ (K) | $\rho$ ($\mathrm{kg/m^3}$) | $c_p$ ($\mathrm{kJ/(kg\cdot K)}$) | $\mu\times10^2$ ($\mathrm{N\cdot s/m^2}$) | $\nu\times10^6$ ($\mathrm{m^2/s}$) | $k\times10^3$ ($\mathrm{W/(m\cdot K)}$) | $\alpha\times10^7$ ($\mathrm{m^2/s}$) | **$\mathrm{Pr}$** |
 |---|---|---|---|---|---|---|---|
 | 290 | 1118.8 | 2.368 | 2.47 | 22.1 | 248 | 0.936 | **236** |
 | 300 | 1114.4 | 2.415 | 1.57 | 14.1 | 252 | 0.939 | **151** |
@@ -47,7 +47,7 @@ At 293 K (20 °C), interpolating $\nu$ logarithmically against $1/T$ (viscosity 
 
 $$
 \begin{aligned}
-\nu(293\ \text{K}) &\approx 1.93\times10^{-5}\ \text{m}^2\text{/s}, \quad \alpha(293\ \text{K}) \approx 9.37\times10^{-8}\ \text{m}^2\text{/s}, \quad k \approx 0.249\ \text{W/m·K} \\
+\nu(293\ \text{K}) &\approx 1.93\times10^{-5}\ \mathrm{m^2/s}, \quad \alpha(293\ \text{K}) \approx 9.37\times10^{-8}\ \mathrm{m^2/s}, \quad k \approx 0.249\ \mathrm{W/(m\cdot K)} \\
 \mathrm{Pr} &= \frac{\nu}{\alpha} \approx 205 \quad \text{(table check: 236 at 290 K, 151 at 300 K)}
 \end{aligned}
 $$
@@ -66,7 +66,7 @@ The crude **scaling** argument you meet in [[ME 452 - 7.3 The thermal boundary l
 
 $$
 \begin{aligned}
-\text{air, 20 C (293 K):}\quad \nu &= 1.53\times10^{-5}\ \text{m}^2\text{/s}, \ \alpha = 2.17\times10^{-5}\ \text{m}^2\text{/s} \rightarrow \mathrm{Pr} = 0.704 \\
+\text{air, 20 C (293 K):}\quad \nu &= 1.53\times10^{-5}\ \mathrm{m^2/s}, \ \alpha = 2.17\times10^{-5}\ \mathrm{m^2/s} \rightarrow \mathrm{Pr} = 0.704 \\
 \mathrm{Pr}^{1/3}\text{:}\quad \frac{\delta_t}{\delta} &= 0.704^{-1/3} = 1.124 \rightarrow \text{12 \% larger} \quad \text{matches ``about 13 \%''} \\
 \mathrm{Pr}^{1/2}\text{:}\quad \frac{\delta_t}{\delta} &= 0.704^{-1/2} = 1.192 \rightarrow \text{19 \% larger} \quad \text{does NOT match}
 \end{aligned}
@@ -88,7 +88,7 @@ $$
 \end{aligned}
 $$
 
-**Report $\delta/\delta_t \approx 6$ (5.3 – 6.2 depending on which table row you use)** and say which $\mathrm{Pr}$ you used — the temperature sensitivity here is ±10 %, entirely from the viscosity of a cold liquid. Graders care that you named the $\mathrm{Pr}$ you used, not that you matched one decimal.
+**Report $\delta/\delta_t \approx 6$ (5.3 – 6.2 depending on which table row you use)** and say which $\mathrm{Pr}$ you used — the temperature sensitivity here is $\pm 10\ \%$, entirely from the viscosity of a cold liquid. Graders care that you named the $\mathrm{Pr}$ you used, not that you matched one decimal.
 
 ### Step 3 — Read the answer physically
 
@@ -102,12 +102,12 @@ This is the same ladder as in [[ME 452 - 7.3 The thermal boundary layer and Pr|7
 
 ### Step 4 — The consequence people get backwards
 
-A thin thermal layer is **not** a small $h$. Through the wall, $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{0}}{T_s-T_\infty} \approx \frac{k_f}{\delta_t}$, and glycol's $k_f$ (0.25 W/m·K) is ten times air's while $\delta_t$ is far thinner. Same plate, same speed ($V = 1$ m/s, $L = 1$ m, laminar):
+A thin thermal layer is **not** a small $h$. Through the wall, $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{0}}{T_s-T_\infty} \approx \frac{k_f}{\delta_t}$, and glycol's $k_f$ ($0.25\ \mathrm{W/(m\cdot K)}$) is ten times air's while $\delta_t$ is far thinner. Same plate, same speed ($V = 1\ \mathrm{m/s}$, $L = 1\ \mathrm{m}$, laminar):
 
 $$
 \begin{aligned}
-\text{air:}\quad \mathrm{Re} &= 6.5\times10^4, \quad \mathrm{Nu} = 0.332\,\mathrm{Re}^{0.5}\,\mathrm{Pr}^{1/3} = 75.6, \quad h = \frac{\mathrm{Nu}\,k}{L} = 2.0\ \text{W/m}^2\text{K} \\
-\text{glycol:}\quad \mathrm{Re} &= 5.2\times10^4, \quad \mathrm{Nu} = 446, \quad h = 111\ \text{W/m}^2\text{K}
+\text{air:}\quad \mathrm{Re} &= 6.5\times10^4, \quad \mathrm{Nu} = 0.332\,\mathrm{Re}^{0.5}\,\mathrm{Pr}^{1/3} = 75.6, \quad h = \frac{\mathrm{Nu}\,k}{L} = 2.0\ \mathrm{W/(m^2\cdot K)} \\
+\text{glycol:}\quad \mathrm{Re} &= 5.2\times10^4, \quad \mathrm{Nu} = 446, \quad h = 111\ \mathrm{W/(m^2\cdot K)}
 \end{aligned}
 $$
 

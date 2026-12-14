@@ -9,7 +9,7 @@ src: "00_front_matter.md#Map of the course: syllabus module ↔ slide deck ↔ t
 
 # ME 452 — Course map: syllabus module, slide deck, textbook
 
-> [!summary] Two numbering traps live here: module number = textbook chapter - 1, and syllabus Modules 8 and 9 are swapped between the deck filenames and the syllabus.
+> [!summary] Two numbering traps live here: module number $=$ textbook chapter $- 1$, and syllabus Modules 8 and 9 are swapped between the deck filenames and the syllabus.
 
 ## Map of the course: syllabus module ↔ slide deck ↔ textbook
 

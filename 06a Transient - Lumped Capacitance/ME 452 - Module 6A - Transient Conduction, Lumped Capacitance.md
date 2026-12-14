@@ -37,7 +37,7 @@ src: 05_M6a_lumped.md
 
 Scope: Bergman 8ed 5.1-5.3 (PDF p278-296), the Module 6 slides 2-9, the the lecture, booklet p2.
 
-Notation. **Capital $T$ = temperature (K or C). Lowercase $t$ = time (s).** $\rho$ (kg/m^3), $c_p$ (J/kg.K), $V$ (m^3), $A_s$ = surface area (m^2), $h$ (W/m^2.K), $k$ = conductivity of the SOLID (W/m.K), $\dot{q}$ (W/m^3), $T_\infty$ = fluid temperature, $T_{sur}$ = radiating surroundings, $\varepsilon$ = emissivity (-), $\sigma$ = 5.67e-8 W/m^2.K^4. Bergman writes $c$ for $c_p$ in Chapter 5; a solid is effectively incompressible, so $c_p = c_v = c$.
+Notation. **Capital $T$ = temperature (K or C). Lowercase $t$ = time (s).** $\rho$ ($\mathrm{kg/m^3}$), $c_p$ ($\mathrm{J/(kg\cdot K)}$), $V$ ($\mathrm{m^3}$), $A_s$ = surface area ($\mathrm{m^2}$), $h$ ($\mathrm{W/(m^2\cdot K)}$), $k$ = conductivity of the SOLID ($\mathrm{W/(m\cdot K)}$), $\dot{q}$ ($\mathrm{W/m^3}$), $T_\infty$ = fluid temperature, $T_{sur}$ = radiating surroundings, $\varepsilon$ = emissivity (-), $\sigma$ = $5.67\times10^{-8}$ $\mathrm{W/(m^2\cdot K^4)}$. Bergman writes $c$ for $c_p$ in Chapter 5; a solid is effectively incompressible, so $c_p = c_v = c$.
 
 ---
 
@@ -67,9 +67,9 @@ Notation. **Capital $T$ = temperature (K or C). Lowercase $t$ = time (s).** $\rh
 | $\rho c_p V\frac{dT}{dt} = q_s''A_{s,h} + \dot{q}V - [h(T - T_\infty) + \varepsilon\sigma(T^4 - T_{sur}^4)]A_{s(c,r)}$ | general lumped | W | heater + generation - conv - rad | Eq 5.15, PDF p285; booklet p2 |
 | $\frac{T - T_\infty - b/a}{T_i - T_\infty - b/a} = e^{-at}$, $a = 1/\tau$, $b = \frac{q_s''A_{s,h} + \dot{q}V}{\rho c_p V}$ | no radiation | - | decay toward $T_\infty + b/a$ | Eq 5.24, PDF p287 |
 | $t = \frac{\rho c_p V}{3\varepsilon A_{s,r}\sigma}\left(\frac{1}{T^3} - \frac{1}{T_i^3}\right)$ | radiation only, $T_{sur} = 0$ | s | cooling time to deep space | Eq 5.19, PDF p286 |
-| $h_r = \varepsilon\sigma(T + T_{sur})(T^2 + T_{sur}^2)$ | linearized radiation | W/m^2.K | radiation as a conductance | booklet p1; PDF p289-290 |
+| $h_r = \varepsilon\sigma(T + T_{sur})(T^2 + T_{sur}^2)$ | linearized radiation | $\mathrm{W/(m^2\cdot K)}$ | radiation as a conductance | booklet p1; PDF p289-290 |
 | $\mathrm{Bi} = hL_c/k = R_{\text{cond}}/R_{\text{conv}} < 0.1$; $L_c = V/A_s$ ($L$, $r_o/2$, $r_o/3$) | lumped validity | - | inside drop / outside drop | Eqs 5.9-5.10, PDF p281-283; slides 6, 8 |
-| $\alpha = k/(\rho c_p)$ | conduction | m^2/s | conduction / storage per volume | booklet p1 |
+| $\alpha = k/(\rho c_p)$ | conduction | $\mathrm{m^2/s}$ | conduction / storage per volume | booklet p1 |
 | $\mathrm{Fo} = \alpha t/L_c^2$; $\theta/\theta_i = e^{-\mathrm{Bi}\,\mathrm{Fo}}$ | transient; lumped | - | time in diffusion times | Eqs 5.12-5.13, PDF p283; slide 9 |
 
 ## Traps in this module
@@ -80,7 +80,7 @@ Notation. **Capital $T$ = temperature (K or C). Lowercase $t$ = time (s).** $\rh
 - **Answering the old setup** (#40). On "New setup:" or "now with...", underline the change and rerun the chain.
 - **Gauss converts conduction only** (#38). **"Uniform" in space, not time** (#39).
 - **$h$ and $\tau$ move oppositely**; a bigger $h$ also means a bigger $\mathrm{Bi}$.
-- **Whose $k$?** $\mathrm{Bi}$ uses the solid's $k$; Nu uses the fluid's.
+- **Whose $k$?** $\mathrm{Bi}$ uses the solid's $k$; $\mathrm{Nu}$ uses the fluid's.
 - **Wrong $L_c$.** Half-thickness for a two-sided wall, full thickness if one face is insulated, $r_o/2$ for a cylinder, $r_o/3 = D/6$ for a sphere. Never the diameter.
 - **$A_s$ vs $V$** in $\tau$: $V$ on top; units must give s. **Kelvin** in $T^4$ and $h_r$.
 - **Heating problems**: $\theta$ and $\theta_i$ are both negative; leave the signs alone.

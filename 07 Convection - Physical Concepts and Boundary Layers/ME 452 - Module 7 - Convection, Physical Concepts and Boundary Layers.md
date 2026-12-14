@@ -20,7 +20,7 @@ src: 07_M7_concepts.md
 > Part 7 — Module 7: Convection — physical concepts and boundary layers
 
 > [!summary] What this module is
-> What convection physically is: conduction at the wall plus advection in the fluid, the velocity and thermal boundary layers, Pr, local versus average h, laminar versus turbulent.
+> What convection physically is: conduction at the wall plus advection in the fluid, the velocity and thermal boundary layers, $\mathrm{Pr}$, local versus average $h$, laminar versus turbulent.
 
 > [!warning] Before an exam: [[ME 452 - Appendix B - Traps That Cost Marks|the traps that actually cost you marks]]
 
@@ -54,39 +54,39 @@ surface, and with which fluid you use. $h$ is not a property of a fluid. It is a
 
 1. $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{y=0}}{T_s - T_\infty}$ from no-slip plus the fact that the wall-adjacent fluid is
    stationary, so it transfers heat by conduction.
-2. $\delta(x) \sim \sqrt{\nu x/u_\infty}$ and $\frac{\delta}{L} \sim Re^{-1/2}$ by **scaling** the BL momentum equation:
+2. $\delta(x) \sim \sqrt{\nu x/u_\infty}$ and $\frac{\delta}{L} \sim \mathrm{Re}^{-1/2}$ by **scaling** the BL momentum equation:
    inertia $\sim\frac{V^2}{L}$ balances viscous diffusion $\sim\frac{\nu V}{\delta^2}$.
-3. The same scaling on the energy equation: $\delta_t \sim \sqrt{\alpha x/V}$ and $\frac{\delta}{\delta_t} \sim Pr^{1/2}$.
+3. The same scaling on the energy equation: $\delta_t \sim \sqrt{\alpha x/V}$ and $\frac{\delta}{\delta_t} \sim \mathrm{Pr}^{1/2}$.
 4. $\tau_s = \mu\left.\frac{du}{dy}\right\vert_{y=0}$ decreases downstream in laminar flow, as a chain: $\delta$ up → slope down
    → $\tau_s$ down.
 5. $\overline{h} = 2h(L)$ for $h_x \propto x^{-1/2}$, by doing the integral.
-6. Why $h$ jumps at transition (wall gradient through a thin sublayer), and why $Re$ decides
+6. Why $h$ jumps at transition (wall gradient through a thin sublayer), and why $\mathrm{Re}$ decides
    transition (inertia vs viscous damping of disturbances).
-7. $C_f$ and $Nu$ from the dimensionless wall gradients, and the three readings of $Nu$.
-8. $Nu$ vs $Bi$: which $k$, and which question is being answered.
-9. Reynolds analogy $C_f/2 = St$ from the two conditions ($\frac{dp^*}{dx^*} \approx 0$, $Pr = 1$) — and
-   Chilton–Colburn $C_f/2 = St\,Pr^{2/3}$ as its repair.
+7. $C_f$ and $\mathrm{Nu}$ from the dimensionless wall gradients, and the three readings of $\mathrm{Nu}$.
+8. $\mathrm{Nu}$ vs $\mathrm{Bi}$: which $k$, and which question is being answered.
+9. Reynolds analogy $C_f/2 = \mathrm{St}$ from the two conditions ($\frac{dp^*}{dx^*} \approx 0$, $\mathrm{Pr} = 1$) — and
+   Chilton–Colburn $C_f/2 = \mathrm{St}\,\mathrm{Pr}^{2/3}$ as its repair.
 
 ## Equations introduced in this part
 
 | Equation | Applies when | Units / notes | Meaning in one line | Source |
 |---|---|---|---|---|
-| $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{y=0}}{T_s - T_\infty}$ | any convective surface; Newtonian fluid in the layer | $h$: W/(m²K); $k_f$ is the **fluid's** | $h$ is the wall temperature gradient, normalized | Bergman 6.9 / Module7 deck |
-| $\tau_s = \mu\left.\frac{du}{dy}\right\vert_{y=0}$ | Newtonian fluid, no-slip wall | Pa | wall shear from the velocity slope | Ch 6.1.1 |
-| $\delta \sim \sqrt{\nu x/u_\infty}$, $\frac{\delta}{L} \sim Re^{-1/2}$ | laminar BL, zero pressure gradient | m | momentum diffuses over $\sqrt{\nu \times \text{travel time}}$ | scaling of 6.24–6.25 |
-| $\delta_t \sim \sqrt{\alpha x/u_\infty}$, $\frac{\delta}{\delta_t} \sim Pr^{1/2}$ | laminar, same starting point | — | which diffusivity spreads faster decides which layer is thicker | Ch 6.5 |
-| $Pr = \frac{\nu}{\alpha}$ | any fluid | dimensionless | momentum diffusivity over heat diffusivity | 6.6 |
-| $Re_x = \frac{u_\infty x}{\nu}$, $Re_{x,c} \approx 5\times10^{5}$ | flat plate transition | — | inertia over viscous damping | Ch 6.3 |
-| $Pe = Re\,Pr$, $St = \frac{Nu}{Re\,Pr} = \frac{h}{\rho V c_p}$ | defined from $Re$, $Pr$, $Nu$ | — | carried vs diffused; absorbed vs available | Ch 6.5–6.6 |
-| $C_f = \frac{\tau_s}{\rho V^2/2}$ | any external flow | — | wall shear in units of the flow's dynamic pressure | 6.8 |
-| $Nu = \frac{hL}{k_f}$ | any convective surface | — | convection / conduction-across-a-layer; the dimensionless wall gradient | 6.7 |
+| $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{y=0}}{T_s - T_\infty}$ | any convective surface; Newtonian fluid in the layer | $h$: $\mathrm{W/(m^2\cdot K)}$; $k_f$ is the **fluid's** | $h$ is the wall temperature gradient, normalized | Bergman 6.9 / Module7 deck |
+| $\tau_s = \mu\left.\frac{du}{dy}\right\vert_{y=0}$ | Newtonian fluid, no-slip wall | $\mathrm{Pa}$ | wall shear from the velocity slope | Ch 6.1.1 |
+| $\delta \sim \sqrt{\nu x/u_\infty}$, $\frac{\delta}{L} \sim \mathrm{Re}^{-1/2}$ | laminar BL, zero pressure gradient | $\mathrm{m}$ | momentum diffuses over $\sqrt{\nu \times \text{travel time}}$ | scaling of 6.24–6.25 |
+| $\delta_t \sim \sqrt{\alpha x/u_\infty}$, $\frac{\delta}{\delta_t} \sim \mathrm{Pr}^{1/2}$ | laminar, same starting point | — | which diffusivity spreads faster decides which layer is thicker | Ch 6.5 |
+| $\mathrm{Pr} = \frac{\nu}{\alpha}$ | any fluid | dimensionless | momentum diffusivity over heat diffusivity | 6.6 |
+| $\mathrm{Re}_x = \frac{u_\infty x}{\nu}$, $\mathrm{Re}_{x,c} \approx 5\times10^{5}$ | flat plate transition | — | inertia over viscous damping | Ch 6.3 |
+| $\mathrm{Pe} = \mathrm{Re}\,\mathrm{Pr}$, $\mathrm{St} = \frac{\mathrm{Nu}}{\mathrm{Re}\,\mathrm{Pr}} = \frac{h}{\rho V c_p}$ | defined from $\mathrm{Re}$, $\mathrm{Pr}$, $\mathrm{Nu}$ | — | carried vs diffused; absorbed vs available | Ch 6.5–6.6 |
+| $C_f = \frac{\tau_s}{\frac{\rho V^2}{2}}$ | any external flow | — | wall shear in units of the flow's dynamic pressure | 6.8 |
+| $\mathrm{Nu} = \frac{hL}{k_f}$ | any convective surface | — | convection / conduction-across-a-layer; the dimensionless wall gradient | 6.7 |
 | BL equations: mass, $u\frac{du}{dx} + v\frac{du}{dy} = -\frac{1}{\rho}\frac{dp_\infty}{dx} + \nu\frac{d^2u}{dy^2}$, $u\frac{dT}{dx} + v\frac{dT}{dy} = \alpha\frac{d^2T}{dy^2} + \frac{\nu}{c_p}\left(\frac{du}{dy}\right)^2$ | steady 2D incompressible laminar BL | — | parcel carrying momentum/heat; pressure imposed by the outer flow; diffusion across the layer; friction heating | 6.24–6.26 |
-| $C_f/2 = St$ (Reynolds) | $\frac{dp^*}{dx^*} \approx 0$ and $Pr = 1$ | — | identical equations give identical wall gradients | 6.33 |
-| $C_f/2 = St\,Pr^{2/3}$ (Chilton–Colburn) | $0.6 < Pr < 60$, laminar or turbulent | — | the analogy repaired for real fluids | 6.35 |
+| $C_f/2 = \mathrm{St}$ (Reynolds) | $\frac{dp^*}{dx^*} \approx 0$ and $\mathrm{Pr} = 1$ | — | identical equations give identical wall gradients | 6.33 |
+| $C_f/2 = \mathrm{St}\,\mathrm{Pr}^{2/3}$ (Chilton–Colburn) | $0.6 < \mathrm{Pr} < 60$, laminar or turbulent | — | the analogy repaired for real fluids | 6.35 |
 
 ## Traps in this part
 
-- **$k_f$ in $h$ and $Nu$; the solid's $k$ in $Bi$.** Say which before you compute.
+- **$k_f$ in $h$ and $\mathrm{Nu}$; the solid's $k$ in $\mathrm{Bi}$.** Say which before you compute.
 - **$h$ is not a fluid property.** Quoting "$h$ for air = 25" is meaningless without the flow.
 - **Direction words:** $\tau_s$ and $h$ **decrease** with $x$ in the laminar region; $\delta$ and
   $\delta_t$ **increase**. Get the axis right: $x$ along the plate, $y$ away from it. (#41, #42)

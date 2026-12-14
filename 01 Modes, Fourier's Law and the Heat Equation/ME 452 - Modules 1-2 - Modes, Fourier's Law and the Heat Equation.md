@@ -19,7 +19,7 @@ src: 01_M1_M2.md
 > Part 1 — Modules 1-2: Heat-transfer modes, rate laws, Fourier's law, the heat equation
 
 > [!summary] What this module is
-> The base layer: the three modes, the rate laws that give every symbol its units, the energy balance, Fourier's law, k, the heat equation, radial coordinates, and the boundary/initial conditions that finish every problem.
+> The base layer: the three modes, the rate laws that give every symbol its units, the energy balance, Fourier's law, $k$, the heat equation, radial coordinates, and the boundary/initial conditions that finish every problem.
 
 > [!warning] Before an exam: [[ME 452 - Appendix B - Traps That Cost Marks|the traps that actually cost you marks]]
 
@@ -62,20 +62,20 @@ Capital $T$ = temperature, lowercase $t$ = time; read $d/dx$, $d/dt$ as partials
 
 | Equation | Applies when | Units | Meaning | Source |
 |---|---|---|---|---|
-| $E_{in} - E_{out} + E_g = E_{st}$ | any control volume | W | in - out + made = stored | PDF p39, Eq 1.12c |
-| $E_{st} = \rho c_p V\frac{dT}{dt}$ | fixed mass, no phase change | W | storage rate | PDF p100 |
-| $E_{in} = E_{out}$ | any surface, even transient | W | surface stores nothing | PDF p49, Eq 1.13 |
-| $q'' = -k\nabla T$; $q''_n = -k\frac{dT}{dn}$ | conduction, isotropic | W/m^2 | flux runs down the gradient | PDF p85-86, Eq 2.2-2.4 |
-| $q'' = h(T_s - T_\infty)$ | surface to moving fluid | W/m^2 | Newton cooling, $h$ empirical | PDF p32, Eq 1.3a |
-| $h = \dfrac{-k_f\,\frac{dT}{dy}\big\vert_{y=0}}{T_s - T_\infty}$ | wall, no slip | W/(m^2 K) | fluid wall gradient | PDF p30 |
-| $E = \varepsilon\sigma T_s^4$; $q''_{rad} = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | gray surface, large surroundings, K | W/m^2 | emitted; emitted minus absorbed | PDF p33-34, Eq 1.5, 1.7 |
-| $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | same, linearized | W/(m^2 K) | radiation as a coefficient | PDF p34, Eq 1.9 |
-| $\frac{d}{dx}\left(k\frac{dT}{dx}\right) + \cdots + \dot{q} = \rho c_p\frac{dT}{dt}$ | Cartesian conduction | W/m^3 | net conduction in + gen = storage | PDF p101, Eq 2.19 |
-| $\nabla^2 T + \frac{\dot{q}}{k} = \frac{1}{\alpha}\frac{dT}{dt}$ | constant k; $\alpha = \frac{k}{\rho c_p}$ | K/m^2 | constant-k form | PDF p101, Eq 2.21 |
-| $\frac{1}{r}\frac{d}{dr}\left(kr\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | cylinder, radial | W/m^3 | area $2\pi r L$ | PDF p103, Eq 2.26 |
-| $\frac{1}{r^2}\frac{d}{dr}\left(kr^2\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | sphere, radial | W/m^3 | area $4\pi r^2$ | PDF p103, Eq 2.29 |
-| $q''_\phi = -\frac{k}{r}\frac{dT}{d\phi}$ | angular direction | W/m^2 | gradient per arc length | PDF p102, Eq 2.25 |
-| $T = T_s$; $-k\frac{dT}{dx} = q''_s$; $\frac{dT}{dx} = 0$; $-k\frac{dT}{dx}\big\vert_{x=0} = h(T_\infty - T(0,t))$ | face $x = 0$ | K; W/m^2 | 1st / 2nd / adiabatic / 3rd kind | PDF p107, Eq 2.31-2.34 |
+| $E_{in} - E_{out} + E_g = E_{st}$ | any control volume | $\mathrm{W}$ | in - out + made = stored | PDF p39, Eq 1.12c |
+| $E_{st} = \rho c_p V\frac{dT}{dt}$ | fixed mass, no phase change | $\mathrm{W}$ | storage rate | PDF p100 |
+| $E_{in} = E_{out}$ | any surface, even transient | $\mathrm{W}$ | surface stores nothing | PDF p49, Eq 1.13 |
+| $q'' = -k\nabla T$; $q''_n = -k\frac{dT}{dn}$ | conduction, isotropic | $\mathrm{W/m^2}$ | flux runs down the gradient | PDF p85-86, Eq 2.2-2.4 |
+| $q'' = h(T_s - T_\infty)$ | surface to moving fluid | $\mathrm{W/m^2}$ | Newton cooling, $h$ empirical | PDF p32, Eq 1.3a |
+| $h = \dfrac{-k_f\,\frac{dT}{dy}\big\vert_{y=0}}{T_s - T_\infty}$ | wall, no slip | $\mathrm{W/(m^2\cdot K)}$ | fluid wall gradient | PDF p30 |
+| $E = \varepsilon\sigma T_s^4$; $q''_{rad} = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | gray surface, large surroundings, $\mathrm{K}$ | $\mathrm{W/m^2}$ | emitted; emitted minus absorbed | PDF p33-34, Eq 1.5, 1.7 |
+| $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | same, linearized | $\mathrm{W/(m^2\cdot K)}$ | radiation as a coefficient | PDF p34, Eq 1.9 |
+| $\frac{d}{dx}\left(k\frac{dT}{dx}\right) + \cdots + \dot{q} = \rho c_p\frac{dT}{dt}$ | Cartesian conduction | $\mathrm{W/m^3}$ | net conduction in + gen = storage | PDF p101, Eq 2.19 |
+| $\nabla^2 T + \frac{\dot{q}}{k} = \frac{1}{\alpha}\frac{dT}{dt}$ | constant k; $\alpha = \frac{k}{\rho c_p}$ | $\mathrm{K/m^2}$ | constant-k form | PDF p101, Eq 2.21 |
+| $\frac{1}{r}\frac{d}{dr}\left(kr\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | cylinder, radial | $\mathrm{W/m^3}$ | area $2\pi r L$ | PDF p103, Eq 2.26 |
+| $\frac{1}{r^2}\frac{d}{dr}\left(kr^2\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | sphere, radial | $\mathrm{W/m^3}$ | area $4\pi r^2$ | PDF p103, Eq 2.29 |
+| $q''_\phi = -\frac{k}{r}\frac{dT}{d\phi}$ | angular direction | $\mathrm{W/m^2}$ | gradient per arc length | PDF p102, Eq 2.25 |
+| $T = T_s$; $-k\frac{dT}{dx} = q''_s$; $\frac{dT}{dx} = 0$; $-k\frac{dT}{dx}\big\vert_{x=0} = h(T_\infty - T(0,t))$ | face $x = 0$ | $\mathrm{K}$; $\mathrm{W/m^2}$ | 1st / 2nd / adiabatic / 3rd kind | PDF p107, Eq 2.31-2.34 |
 
 ## Traps in this module
 
@@ -86,7 +86,7 @@ Capital $T$ = temperature, lowercase $t$ = time; read $d/dx$, $d/dt$ as partials
 5. **Wrong face:** convection/radiation act at $T_s = T(L)$, not $T(0)$ (#6).
 6. **Literal question:** "what equation?" means write it (#7, #21).
 7. **Fourier's law is not the heat equation** (#8).
-8. **h in W/m^3:** $h$ W/(m^2 K), $k$ W/(m K), $\dot{q}$ W/m^3 (#9).
+8. **h in $\mathrm{W/m^3}$:** $h$ $\mathrm{W/(m^2\cdot K)}$, $k$ $\mathrm{W/(m\cdot K)}$, $\dot{q}$ $\mathrm{W/m^3}$ (#9).
 9. **Radial area:** cylinder $2\pi r L$, sphere $4\pi r^2$ (#11).
 10. **Isotherm direction:** normal, toward **cold** (#22).
 11. **"Metals conduct because dense"** (#23).

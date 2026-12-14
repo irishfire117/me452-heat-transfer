@@ -18,7 +18,7 @@ conditions, units and plain-language meaning collected from the derivations them
 the exam sheet. Read A.2 as the reference: each entry says **when you are allowed to write it**.
 
 Legend for the Validity column: "exact" = definition, always true. "1-D, steady, no gen" = the
-assumptions baked into the formula. "k const" = constant properties. A correlation is empirical: it is
+assumptions baked into the formula. "$k$ const" = constant properties. A correlation is empirical: it is
 valid only inside the Reynolds/Prandtl/geometry range printed with it.
 
 ---

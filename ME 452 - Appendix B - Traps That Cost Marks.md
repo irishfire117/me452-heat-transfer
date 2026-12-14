@@ -19,30 +19,39 @@ before each exam, and read the Traps subsection at the end of the matching Part.
 Setup and math are usually strong. Marks are lost at the **reading, wording, and "why" step** —
 which is exactly what a conceptual, no-plug-and-chug exam grades.
 
-```
-1. SAY THE DIRECTION AND THE SIGN IN WORDS        (#1, #4, #5, #22)
-   A flux answer is not finished until it names which way the heat goes.
-   "q'' = -140 W/m^2, so heat flows in the -x direction, i.e. upward out of the wall."
+1. **SAY THE DIRECTION AND THE SIGN IN WORDS** (#1, #4, #5, #22)
 
-2. ANSWER THE LITERAL QUESTION BEFORE ELABORATING  (#7, #21)
-   "What can you say about x = 0?"  ->  "dT/dx = 0 there, so that face is adiabatic."
+   A flux answer is not finished until it names which way the heat goes.
+
+   "$q'' = -140\,\mathrm{W/m^2}$, so heat flows in the $-x$ direction, i.e. upward out of the wall."
+
+2. **ANSWER THE LITERAL QUESTION BEFORE ELABORATING** (#7, #21)
+
+   "What can you say about $x = 0$?" → "$\frac{dT}{dx} = 0$ there, so that face is adiabatic."
+
    Not a derivation, not the sketch. The sentence first.
 
-3. NAME THE CONSEQUENCE, NOT JUST THE MECHANISM    (#17, #30)
-   "Bi < 0.1 means internal conduction is easy" is the mechanism.
-   "...so there is no T(x), only T(t), so one ODE and one initial condition" is the consequence.
+3. **NAME THE CONSEQUENCE, NOT JUST THE MECHANISM** (#17, #30)
 
-4. UNITS CHECK EVERY TERM, EVERY TIME              (#9, #24)
-   Bi and Fo MUST come out dimensionless. If they don't, a resistance or a length is wrong.
-   h is W/(m^2 K), never W/m^3. k is W/(m K). h_m is m/s.
+   "$\mathrm{Bi} < 0.1$ means internal conduction is easy" is the mechanism.
 
-5. CAPITAL T IS TEMPERATURE, LOWERCASE t IS TIME   (#2, #33, #44)
+   "...so there is no $T(x)$, only $T(t)$, so one ODE and one initial condition" is the consequence.
+
+4. **UNITS CHECK EVERY TERM, EVERY TIME** (#9, #24)
+
+   $\mathrm{Bi}$ and $\mathrm{Fo}$ MUST come out dimensionless. If they don't, a resistance or a length is wrong.
+
+   $h$ is $\mathrm{W/(m^2\cdot K)}$, never $\mathrm{W/m^3}$. $k$ is $\mathrm{W/(m\cdot K)}$. $h_m$ is $\mathrm{m/s}$.
+
+5. **CAPITAL $T$ IS TEMPERATURE, LOWERCASE $t$ IS TIME** (#2, #33, #44)
+
    Live hazard, not a retired one: every equation in Module 6 contains both.
-   Storage is rho cp dT/dt. rho cp dT/dx is a different equation.
 
-6. DO NOT SKIP SUB-PARTS                           (#3, #45, the first midterm )
+   Storage is $\rho c_p \frac{dT}{dt}$. $\rho c_p \frac{dT}{dx}$ is a different equation.
+
+6. **DO NOT SKIP SUB-PARTS** (#3, #45, the first midterm )
+
    Multi-part questions were skipped repeatedly. Count the parts, answer each, tick each off.
-```
 
 ---
 
@@ -93,8 +102,8 @@ Two more tests worth carrying:
 
 ## B.4 Numerical-method traps (Part 4)
 
-- **Accuracy and cost have different exponents.** Error $\sim \Delta x^2$ (4× finer → 16× better), cost $\sim N$ in
-  1D (4× finer → 4× the system), $N^2$ in 2D. Answer "how much better" and "how much more work" as two
+- **Accuracy and cost have different exponents.** Error $\sim \Delta x^2$ ($4\times$ finer → $16\times$ better), cost $\sim N$ in
+  1D ($4\times$ finer → $4\times$ the system), $N^2$ in 2D. Answer "how much better" and "how much more work" as two
   separate questions. (#33 — missed cold twice)
 - **Read a matrix row as an equation first** ($9T_1 - 18T_2 + 9T_3 = -100$), then interpret:
   off-diagonal = conductance $k/\Delta x^2$ to a neighbour, diagonal = $-(\text{sum of conductances})$, RHS = $-\text{source}$.
@@ -124,12 +133,12 @@ Two more tests worth carrying:
 
 - **$\tau_s \approx \frac{\mu u_\infty}{\delta}$ decreases with $x$** in the laminar region ($\delta \sim x^{1/2}$), so the wall slope gets
   *shallower*. Saying $\tau_s$ increases, or is independent of $x$, is the logged slip. (#42)
-- **$\delta$ is a function of $x$**, $\delta(x)$ — not "delta x".
+- **$\delta$ is a function of $x$**, $\delta(x)$ — not "$\delta\,x$".
 - **Name the law behind a boundary condition:** mass (no penetration → $\psi = \text{constant}$, valid even in
   inviscid flow) or momentum (no-slip → $u = 0$ at the wall, viscous only). "No-slip" inside an
   inviscid problem is a red flag. (#45)
 - **Assumptions are a kill list.** Run the problem statement through the equation term by term
-  (steady, fully developed, no body force, u = u(y)) before listing which terms survive. Reciting the
+  (steady, fully developed, no body force, $u = u(y)$) before listing which terms survive. Reciting the
   generic Navier–Stokes form instead of the problem's equation is a red flag. (#44)
 
 ---

@@ -88,7 +88,7 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 | $\eta = x/(4\alpha t)^{1/2}$ | semi-infinite, 1D, constant properties | dimensionless | the only length the problem can build is $\sqrt{\alpha t}$ | 5.57 discussion, PDF p310 |
 | $\frac{d^2T}{d\eta^2} + 2\eta\frac{dT}{d\eta} = 0$ | after the similarity substitution | ODE | the PDE has collapsed | 5.57 |
 | $\frac{T - T_i}{T_s - T_i} = \operatorname{erfc}(\eta)$ | Case 1, constant $T_s$ | erf table, [[ME 452 - Appendix B - Traps That Cost Marks|Appendix B]] | penetration profile; 1 far away, 0 at the surface | 5.60 |
-| $q''_s = \frac{k(T_s - T_i)}{\sqrt{\pi\alpha t}}$ | Case 1 | W/m², decays as $t^{-1/2}$ | surface flux falls as the profile flattens | 5.61 |
+| $q''_s = \frac{k(T_s - T_i)}{\sqrt{\pi\alpha t}}$ | Case 1 | $\mathrm{W/m^2}$, decays as $t^{-1/2}$ | surface flux falls as the profile flattens | 5.61 |
 | $T - T_i = \left[\frac{2q''_o\sqrt{\alpha t/\pi}}{k}\right]e^{-x^2/4\alpha t} - \frac{q''_o x}{k}\operatorname{erfc}(\ldots)$ | Case 2, constant flux | $T_s - T_i = \frac{2q''_o\sqrt{\alpha t/\pi}}{k}$ | imposed flux forces $T_s$ to climb like $\sqrt{t}$ | 5.62 |
 | $\frac{T-T_i}{T_\infty-T_i} = \operatorname{erfc}(\eta) - e^{hx/k + h^2\alpha t/k^2}\operatorname{erfc}\!\left(\eta + \frac{h\sqrt{\alpha t}}{k}\right)$ | Case 3, convective surface | verified numerically | real quenching; $T_s$ approaches $T_\infty$ asymptotically | 5.63 |
 | $\delta_p = 2.3(\alpha t)^{1/2}$; semi-infinite if $\mathrm{Fo} < 0.2$ | 90% penetration definition | m | where [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|Part 6]]'s two tools hand off | 5.7 discussion, PDF p311 |

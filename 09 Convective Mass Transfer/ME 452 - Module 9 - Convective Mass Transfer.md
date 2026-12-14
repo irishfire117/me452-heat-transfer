@@ -53,7 +53,7 @@ $\mathrm{Sh}$, $h$ ↔ $h_m$.
 
 ## Recap: what you must be able to derive cold
 
-1. Concentration conversions: $C_A = \frac{\rho_A}{M_A}$, $x_A = \frac{C_A}{C} = \frac{p_A}{p}$, $C = \frac{p}{\bar{R}T}$ at 298 K →
+1. Concentration conversions: $C_A = \frac{\rho_A}{M_A}$, $x_A = \frac{C_A}{C} = \frac{p_A}{p}$, $C = \frac{p}{\bar{R}T}$ at $298\ \mathrm{K}$ →
    $0.04$ $\mathrm{kmol/m^3}$.
 2. Fick's law in mass and molar form, its direction statement, and $D_{AB} \sim \frac{T^{3/2}}{p}$ for gases from
    the mean-free-path argument.
@@ -93,7 +93,7 @@ $\mathrm{Sh}$, $h$ ↔ $h_m$.
 - **Mole fraction vs mass fraction.** $x_A$ and $m_A$ differ by the molecular weights. For water vapour
   in air, $M$ differs by a factor 18 vs 29, so confusing them is a ~1.6 error, not a rounding error.
 - **$D_{AB}$ is a pair property**, symmetric, and it changes with $T$ and $p$. Do not reuse a value
-  quoted at 298 K for a 400 K problem without scaling it.
+  quoted at $298\ \mathrm{K}$ for a $400\ \mathrm{K}$ problem without scaling it.
 - **$\mathrm{Sc}$ is $\frac{\nu}{D_{AB}}$, $\mathrm{Pr}$ is $\frac{\nu}{\alpha}$.** Both share $\nu$. If you write $\mathrm{Pr} = \frac{D_{AB}}{\alpha}$ you have invented
   $\frac{1}{\mathrm{Le}}$ and called it a number you know.
 - **Equimolar vs stagnant-film.** Using the linear law for evaporation through still air is wrong by

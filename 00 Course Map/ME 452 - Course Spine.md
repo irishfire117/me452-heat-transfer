@@ -16,16 +16,6 @@ src: "00_front_matter.md#The spine of the whole course"
 **Every problem in this course is an energy balance plus a rate law for each way energy crosses the
 boundary of a region you chose.**
 
-```
-        region (control volume)                 rate laws
-   +---------------------------+    conduction
-
-   |                           |    convection
-   |                           |    radiation
-   +---------------------------+    generation
-        storage                                steady state:
-```
-
 $$
 \begin{aligned}
 E_{in} - E_{out} + E_g &= E_{st} \\

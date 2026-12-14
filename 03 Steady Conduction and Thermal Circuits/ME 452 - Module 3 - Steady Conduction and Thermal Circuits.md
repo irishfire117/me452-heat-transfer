@@ -45,7 +45,7 @@ the first midterm question had this shape: heat equation -> integrate -> BCs -> 
 Sources: Bergman 8ed Ch 3.1-3.5 (PDF p124-166); the Module 3 slides / the Module 3 slides via
 `M3_1D_Steady_Conduction.md`; practice problems P5, P9.
 
-Symbols: $T$ temperature (K or C); $k$ $\mathrm{W/(m\cdot K)}$; $h$ $\mathrm{W/(m^2\cdot K)}$; $q$ W; $q'$ $\mathrm{W/m}$; $q''$ $\mathrm{W/m^2}$;
+Symbols: $T$ temperature (K or C); $k$ $\mathrm{W/(m\cdot K)}$; $h$ $\mathrm{W/(m^2\cdot K)}$; $q\ \mathrm{W}$; $q'$ $\mathrm{W/m}$; $q''$ $\mathrm{W/m^2}$;
 $\dot{q}$ $\mathrm{W/m^3}$. Everything is steady, so time $t$ never appears.
 
 ---

@@ -23,11 +23,11 @@ up: "[[ME 452 - Home]]"
 | # | Slide problem | Where it comes from | Answer | Note |
 |---|---|---|---|---|
 | 1 | $h_x = a x^{-0.1}$ on a very rough flat plate; ratio $\bar{h}_x/h_x$ | Ex. 6.1 | **$\frac{\bar{h}_x}{h_x} = \frac{1}{0.9} = 1.11$**, constant in $x$ | $1.11$, **not** 2 — 2 is only for $x^{-1/2}$ |
-| 2 | Water, 1 m/s, $L = 0.6$ m, $T = 300$ K and 350 K; average $h$ | Ex. 6.4 | **1620 $\mathrm{W/(m^2\cdot K)}$** (300 K), **3710 $\mathrm{W/(m^2\cdot K)}$** (350 K) | slide never states the question; transition at $x_c = 0.43$ / $0.19$ m |
-| 3 | Turbine blade, $q'' = 95{,}000\,\mathrm{W/m^2}$, $T_\infty = 1150$ °C | Ex. 6.5 | **$q''_1 = 122{,}000\,\mathrm{W/m^2}$** ($T_s = 700$ °C), **$q''_2 = 47{,}500\,\mathrm{W/m^2}$** ($L_2 = 80$ mm, $V_2 = 80$ m/s) | $\mathrm{Nu}$ unchanged $\neq$ $h$ unchanged |
-| 4 | Naphthalene cylinder, $D = 20$ mm, $h_m = 0.05$ m/s | Ex. 6.2 | **$n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$** | area per unit length is $\pi D$, not $D$ |
+| 2 | Water, 1 m/s, $L = 0.6\ \mathrm{m}$, $T = 300\ \mathrm{K}$ and $350\ \mathrm{K}$; average $h$ | Ex. 6.4 | **1620 $\mathrm{W/(m^2\cdot K)}$** ($300\ \mathrm{K}$), **3710 $\mathrm{W/(m^2\cdot K)}$** ($350\ \mathrm{K}$) | slide never states the question; transition at $x_c = 0.43$ / $0.19\ \mathrm{m}$ |
+| 3 | Turbine blade, $q'' = 95{,}000\,\mathrm{W/m^2}$, $T_\infty = 1150$ $^\circ\mathrm{C}$ | Ex. 6.5 | **$q''_1 = 122{,}000\,\mathrm{W/m^2}$** ($T_s = 700$ $^\circ\mathrm{C}$), **$q''_2 = 47{,}500\,\mathrm{W/m^2}$** ($L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$) | $\mathrm{Nu}$ unchanged $\neq$ $h$ unchanged |
+| 4 | Naphthalene cylinder, $D = 20\ \mathrm{mm}$, $h_m = 0.05\ \mathrm{m/s}$ | Ex. 6.2 | **$n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$** | area per unit length is $\pi D$, not $D$ |
 | 5 | $u = Ay + By^2 - Cy^3$, $T = D + Ey + Fy^2 - Gy^3$; find $C_f$, $h$ | Prob. 6.2 | **$C_f = \frac{2\mu A}{\rho u_\infty^2}$**, **$h = \frac{-k_f E}{T_s - T_\infty}$** | only the $y = 0$ slopes ($A$, $E$) matter |
-| 6 | Air $\delta_t$ 13 % > $\delta$; find $\delta/\delta_t$ for ethylene glycol | Prob. 6.36 | **$\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3} \approx 5.3$–$6.0$** ($\mathrm{Pr} = 151$ at 300 K, $\approx 210$ at 293 K) | ask is the *inverse* of the given ratio |
+| 6 | Air $\delta_t$ 13 % > $\delta$; find $\delta/\delta_t$ for ethylene glycol | Prob. 6.36 | **$\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3} \approx 5.3$–$6.0$** ($\mathrm{Pr} = 151$ at $300\ \mathrm{K}$, $\approx 210$ at $293\ \mathrm{K}$) | ask is the *inverse* of the given ratio |
 | 7 | Gas X over an object, $\bar{h} = 25\,\mathrm{W/(m^2\cdot K)}$; object now wet with liquid Y | Prob. 6.57 | **$h_m = 0.024\,\mathrm{m/s}$** | `Liquid Y` row is a distractor |
 
 ## The four moves this set drills
@@ -50,12 +50,12 @@ up: "[[ME 452 - Home]]"
 
 ## The seven notes
 
-- [[ME 452 - ER.1 Local vs average h on a rough plate|ER.1 — local vs average `h` on a rough plate]]
+- [[ME 452 - ER.1 Local vs average h on a rough plate|ER.1 — local vs average $h$ on a rough plate]]
 - [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2 — water over a flat plate: laminar + turbulent average]]
-- [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3 — turbine blade: similarity when `Re` is unchanged]]
+- [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3 — turbine blade: similarity when $\mathrm{Re}$ is unchanged]]
 - [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4 — naphthalene cylinder: sublimation rate]]
-- [[ME 452 - ER.5 Cubic profiles - Cf and h from wall gradients|ER.5 — cubic profiles: `Cf` and `h` from wall gradients]]
-- [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6 — ethylene glycol: `δ/δ_t`]]
+- [[ME 452 - ER.5 Cubic profiles - Cf and h from wall gradients|ER.5 — cubic profiles: $\mathrm{Cf}$ and $h$ from wall gradients]]
+- [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6 — ethylene glycol: $\delta/\delta_t$]]
 - [[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy|ER.7 — gas X and liquid Y: the heat–mass analogy]]
 
 Drill version (questions first, answers folded shut): [[ME 452 - End-Term Review - Self-Test Sheet|End-term review — self-test sheet]]
@@ -77,7 +77,7 @@ Related exam-prep notes: [[ME 452 - Appendix B - Traps That Cost Marks|Appendix 
 ---
 
 > [!info]- How these slides were decoded (provenance)
-> `pdftotext` on the PDF returns only `Prob1 … Prob7` — every other character is inside the slide images (PowerPoint export, 792 × 612 pt). Each page was rendered at 250 dpi (`pdftoppm -r 250`), OCR'd with tesseract (`--psm 4`, `--psm 6`, `--psm 7` on crops), then superscripts, Greek letters and table cells were cropped at 300–800 % and re-OCR'd, and finally read by vision. Numbers below come from OCR where OCR and vision agreed; the exponent in ER.1 ($-0.1$, and the units $\mathrm{W/m^{1.9}\cdot K}$), the $29 \times 10^{-6}$ in ER.7, and every $\delta$, $\delta_t$ in ER.6 came from zoomed crops plus vision, because whole-page OCR mangles superscripts and Greek letters. Every problem was then matched to its textbook source and the textbook's own arithmetic re-derived independently.
+> `pdftotext` on the PDF returns only `Prob1 … Prob7` — every other character is inside the slide images (PowerPoint export, $792\times612\ \mathrm{pt}$). Each page was rendered at 250 dpi (`pdftoppm -r 250`), OCR'd with tesseract (`--psm 4`, `--psm 6`, `--psm 7` on crops), then superscripts, Greek letters and table cells were cropped at 300–800 % and re-OCR'd, and finally read by vision. Numbers below come from OCR where OCR and vision agreed; the exponent in ER.1 ($-0.1$, and the units $\mathrm{W/m^{1.9}\cdot K}$), the $29 \times 10^{-6}$ in ER.7, and every $\delta$, $\delta_t$ in ER.6 came from zoomed crops plus vision, because whole-page OCR mangles superscripts and Greek letters. Every problem was then matched to its textbook source and the textbook's own arithmetic re-derived independently.
 >
 > Two slide defects found while decoding, both worth knowing before an exam:
 > - **ER.2's slide never states the question.** It stops after the four constants. The textbook sentence is "Determine the average convection coefficient, $\bar{h}$, over the entire plate for the two water temperatures."

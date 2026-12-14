@@ -172,9 +172,9 @@ Second-order point worth being able to say: the *laminar* contribution to the in
 
 ## Links
 
-[[ME 452 - 7.4 Local and average coefficients|7.4 local vs average]] · [[ME 452 - 7.5 Laminar, transition, turbulent — and why h jumps at transition|7.5 transition]] · [[ME 452 - 8.6 Turbulent and mixed boundary layers|8.6 mixed-plate correlation]] · [[ME 452 - A.3 Dimensionless Groups|A.3 `Re`, `Pr`, `Nu`]] · [[ME 452 - A.4 Units Audit|A.4 units audit]]
+[[ME 452 - 7.4 Local and average coefficients|7.4 local vs average]] · [[ME 452 - 7.5 Laminar, transition, turbulent — and why h jumps at transition|7.5 transition]] · [[ME 452 - 8.6 Turbulent and mixed boundary layers|8.6 mixed-plate correlation]] · [[ME 452 - A.3 Dimensionless Groups|A.3 $\mathrm{Re}$, $\mathrm{Pr}$, $\mathrm{Nu}$]] · [[ME 452 - A.4 Units Audit|A.4 units audit]]
 
-Previous: [[ME 452 - ER.1 Local vs average h on a rough plate|ER.1 — one power law, ratio 1.11]] · Next: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3 — similarity when `Re` is unchanged]]
+Previous: [[ME 452 - ER.1 Local vs average h on a rough plate|ER.1 — one power law, ratio 1.11]] · Next: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3 — similarity when $\mathrm{Re}$ is unchanged]]
 
 > [!info]- Slide page
 > ![[ER-page-2.png]]

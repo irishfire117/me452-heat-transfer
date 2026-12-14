@@ -23,16 +23,16 @@ $h_x(x) = a x^{-0.1}$, $a$ in $\mathrm{W/(m^{1.9}\cdot K)}$, $x$ from the leadin
 
 ## 2. Water over a flat plate
 
-$u_\infty = 1\ \mathrm{m/s}$, $L = 0.6\ \mathrm{m}$, water at 300 K and at 350 K. $h_{\text{lam}} = C_{\text{lam}}x^{-0.5}$, $h_{\text{turb}} = C_{\text{turb}}x^{-0.2}$; $C_{\text{lam}} = 395$, $C_{\text{turb}} = 2330$ (300 K); $C_{\text{lam}} = 477$, $C_{\text{turb}} = 3600$ (350 K), $\mathrm{W/(m^{1.5}\cdot K)}$ and $\mathrm{W/(m^{1.8}\cdot K)}$.
+$u_\infty = 1\ \mathrm{m/s}$, $L = 0.6\ \mathrm{m}$, water at $300\ \mathrm{K}$ and at $350\ \mathrm{K}$. $h_{\text{lam}} = C_{\text{lam}}x^{-0.5}$, $h_{\text{turb}} = C_{\text{turb}}x^{-0.2}$; $C_{\text{lam}} = 395$, $C_{\text{turb}} = 2330$ ($300\ \mathrm{K}$); $C_{\text{lam}} = 477$, $C_{\text{turb}} = 3600$ ($350\ \mathrm{K}$), $\mathrm{W/(m^{1.5}\cdot K)}$ and $\mathrm{W/(m^{1.8}\cdot K)}$.
 **Ask:** average $h$ over the whole plate, each temperature.
 
 > [!success]- Answer 2
-> $x_c = \frac{\mathrm{Re}_{x,c}\,\nu}{u_\infty}$ = $0.429\ \mathrm{m}$ (300 K), $0.187\ \mathrm{m}$ (350 K); $\bar{h} = 1620$ and $3710\ \mathrm{W/(m^2\cdot K)}$. Full note: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]]
+> $x_c = \frac{\mathrm{Re}_{x,c}\,\nu}{u_\infty}$ = $0.429\ \mathrm{m}$ ($300\ \mathrm{K}$), $0.187\ \mathrm{m}$ ($350\ \mathrm{K}$); $\bar{h} = 1620$ and $3710\ \mathrm{W/(m^2\cdot K)}$. Full note: [[ME 452 - ER.2 Water over a flat plate - laminar plus turbulent average|ER.2]]
 
 ## 3. Turbine blade
 
-Air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ °C, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ °C, measured $q''(x^*) = 95{,}000\ \mathrm{W/m^2}$.
-**Ask (a):** $q''(x^*)$ when $T_s = 700$ °C. **(b):** $q''(x^*)$ for a similar blade, $L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$, $T_s = 800$ °C.
+Air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ $^\circ\mathrm{C}$, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ $^\circ\mathrm{C}$, measured $q''(x^*) = 95{,}000\ \mathrm{W/m^2}$.
+**Ask (a):** $q''(x^*)$ when $T_s = 700$ $^\circ\mathrm{C}$. **(b):** $q''(x^*)$ for a similar blade, $L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$, $T_s = 800$ $^\circ\mathrm{C}$.
 
 > [!success]- Answer 3
 > (a) $h$ unchanged ($\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ fixed) → $q''_1 = 95{,}000 \times \frac{450}{350} = 122{,}000\ \mathrm{W/m^2}$. (b) $\mathrm{Re}_L$ unchanged → $\mathrm{Nu}$ unchanged → $h_2 = \frac{h L}{L_2}$ → $q''_2 = 47{,}500\ \mathrm{W/m^2}$. Full note: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]]
@@ -55,15 +55,15 @@ $u = Ay + By^2 - Cy^3$, $T = D + Ey + Fy^2 - Gy^3$.
 
 ## 6. Air vs ethylene glycol
 
-Air at 20 °C, 1 atm, laminar flat plate: $\delta_t$ $\approx$ 13 % larger than $\delta$.
-**Ask:** $\delta/\delta_t$ for ethylene glycol at 20 °C, same flow.
+Air at $20\,^\circ\mathrm{C}$, 1 atm, laminar flat plate: $\delta_t$ $\approx$ 13 % larger than $\delta$.
+**Ask:** $\delta/\delta_t$ for ethylene glycol at $20\,^\circ\mathrm{C}$, same flow.
 
 > [!success]- Answer 6
-> The 13 % datum fixes the exponent at $\frac{1}{3}$: $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$. Glycol $\mathrm{Pr} \approx 205$ at 293 K (151 at 300 K) → **$\delta/\delta_t \approx 5.9$** (5.3–6.2). Full note: [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6]]
+> The 13 % datum fixes the exponent at $\frac{1}{3}$: $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$. Glycol $\mathrm{Pr} \approx 205$ at $293\ \mathrm{K}$ (151 at $300\ \mathrm{K}$) → **$\delta/\delta_t \approx 5.9$** (5.3–6.2). Full note: [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6]]
 
 ## 7. Gas X / liquid Y
 
-Object, $L = 0.1\ \mathrm{m}$, $\mathrm{Re}_L = 1\times10^4$, gas X: $\nu = 21\times10^{-6}$, $k = 0.030$, $\alpha = 29\times10^{-6}$; $h = 25\ \mathrm{W/(m^2\cdot K)}$. Object then wet with liquid Y; mixture $\mathrm{Sc} = 0.72$; $T_{\text{sat}} = T_\infty$.
+Object, $L = 0.1\ \mathrm{m}$, $\mathrm{Re}_L = 1\times10^4$, gas X: $\nu = 21\times10^{-6}\ \mathrm{m^2/s}$, $k = 0.030\ \mathrm{W/(m\cdot K)}$, $\alpha = 29\times10^{-6}\ \mathrm{m^2/s}$; $h = 25\ \mathrm{W/(m^2\cdot K)}$. Object then wet with liquid Y; mixture $\mathrm{Sc} = 0.72$; $T_{\text{sat}} = T_\infty$.
 **Ask:** average $h_m$.
 
 > [!success]- Answer 7

@@ -64,17 +64,17 @@ and 5.10 as the second method. $\Delta x$ = block width (m), $\Delta t$ = time s
 | $x_i = (i - 0.5)\Delta x$, $\Delta x = L/N$ | course grid | m | unknowns at centres | Class notes M5 p1 |
 | $\frac{k}{\Delta x^2}(T_{i-1} - 2T_i + T_{i+1}) = -\dot{q}_i$ | interior, steady | $\mathrm{W/m^3}$ | block balance | Class notes M5 p1 |
 | $q''_{i+1/2} = -k\frac{T_{i+1} - T_i}{\Delta x}$ | any face | $\mathrm{W/m^2}$ | centred Fourier | derived |
-| $T_0 = 2T_s - T_1$ | given face $T$ | °C | face = midpoint | Class notes M5 p2 |
-| $T_0 = \frac{2-\mathrm{Bi}}{2+\mathrm{Bi}}T_1 + \frac{2\mathrm{Bi}\,T_\infty}{2+\mathrm{Bi}}$ | convective face | °C | face stores nothing | Class notes M5 p4 |
-| $T_0 = T_1 + \frac{q''_0\Delta x}{k}$; $T_0 = T_1$ | flux in; adiabatic | °C | slope at face | Class notes M5 p4 |
+| $T_0 = 2T_s - T_1$ | given face $T$ | $^\circ\mathrm{C}$ | face = midpoint | Class notes M5 p2 |
+| $T_0 = \frac{2-\mathrm{Bi}}{2+\mathrm{Bi}}T_1 + \frac{2\mathrm{Bi}\,T_\infty}{2+\mathrm{Bi}}$ | convective face | $^\circ\mathrm{C}$ | face stores nothing | Class notes M5 p4 |
+| $T_0 = T_1 + \frac{q''_0\Delta x}{k}$; $T_0 = T_1$ | flux in; adiabatic | $^\circ\mathrm{C}$ | slope at face | Class notes M5 p4 |
 | $A_{1,1} = c(a-2)$, $b_1 = -\dot{q}_1 - c\,b$ | generic row 1 | $\mathrm{W/m^3}$ | only BC lines | the finite-difference solver code |
-| $\text{error} = \frac{\Delta x^2\dot{q}}{8k}$ | parabolic T, Dirichlet | °C | 2nd-order face error | derived |
+| $\text{error} = \frac{\Delta x^2\dot{q}}{8k}$ | parabolic T, Dirichlet | $^\circ\mathrm{C}$ | 2nd-order face error | derived |
 | $\sum$ face outflow $= \sum \dot{q}_i\Delta x$ | steady, any $N$ | $\mathrm{W/m^2}$ | exact conservation | derived |
-| 4 neighbours + $\frac{\dot{q}\Delta x^2}{k} - 4T = 0$ | 2D interior | °C | 5-point stencil | Bergman PDF p248 (4.35) |
-| $2T_{m-1,n} + T_{m,n+1} + T_{m,n-1} + 2\mathrm{Bi}\,T_\infty - 2(\mathrm{Bi}+2)T = 0$ | plane convective node | °C | half-cell balance | PDF p250 (4.42) |
-| $T_i^{p+1} = \mathrm{Fo}(T_{i-1}^p + T_{i+1}^p) + (1-2\mathrm{Fo})T_i^p$ | 1D explicit | °C | march in time | PDF p329 (5.81) |
+| 4 neighbours + $\frac{\dot{q}\Delta x^2}{k} - 4T = 0$ | 2D interior | $^\circ\mathrm{C}$ | 5-point stencil | Bergman PDF p248 (4.35) |
+| $2T_{m-1,n} + T_{m,n+1} + T_{m,n-1} + 2\mathrm{Bi}\,T_\infty - 2(\mathrm{Bi}+2)T = 0$ | plane convective node | $^\circ\mathrm{C}$ | half-cell balance | PDF p250 (4.42) |
+| $T_i^{p+1} = \mathrm{Fo}(T_{i-1}^p + T_{i+1}^p) + (1-2\mathrm{Fo})T_i^p$ | 1D explicit | $^\circ\mathrm{C}$ | march in time | PDF p329 (5.81) |
 | $\mathrm{Fo} \le 1/2$ (1D), $1/4$ (2D); $\mathrm{Fo}(1+\mathrm{Bi}) \le 1/2$ | explicit | - | weights $\ge 0$ | PDF p330-331 |
-| $(1+2\mathrm{Fo})T_i^{p+1} - \mathrm{Fo}(T_{i-1}^{p+1} + T_{i+1}^{p+1}) = T_i^p$ | 1D implicit | °C | always stable | PDF p336 (5.97) |
+| $(1+2\mathrm{Fo})T_i^{p+1} - \mathrm{Fo}(T_{i-1}^{p+1} + T_{i+1}^{p+1}) = T_i^p$ | 1D implicit | $^\circ\mathrm{C}$ | always stable | PDF p336 (5.97) |
 | $u = \partial\psi/\partial y$, $v = -\partial\psi/\partial x$; $\psi_{xx} + \psi_{yy} = 0$ | 2D inviscid | $\mathrm{m/s}$ | continuity built in |  |
 
 ## Traps in this module

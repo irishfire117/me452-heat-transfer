@@ -16,22 +16,22 @@ next: "[[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy]]"
 # ME 452 — ER.6 · Ethylene glycol: $\delta/\delta_t$
 
 > [!summary] Answer
-> $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$. For ethylene glycol at 20 °C, $\mathrm{Pr} \approx 205$ $\Rightarrow$ **$\delta/\delta_t \approx 5.9$** ($\approx 5.3$ if you use the 300 K table row, $\mathrm{Pr} = 151$). The velocity boundary layer is about six times thicker than the thermal one.
+> $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$. For ethylene glycol at $20\,^\circ\mathrm{C}$, $\mathrm{Pr} \approx 205$ $\Rightarrow$ **$\delta/\delta_t \approx 5.9$** ($\approx 5.3$ if you use the $300\ \mathrm{K}$ table row, $\mathrm{Pr} = 151$). The velocity boundary layer is about six times thicker than the thermal one.
 > The "13 % larger" air datum is not filler: it is what tells you the exponent is $\frac{1}{3}$ and not $\frac{1}{2}$.
 
 ## The problem, as printed on the slide
 
-> For laminar boundary layer flow over a flat plate with air at 20 °C and 1 atm, the thermal boundary layer thickness $\delta_t$ is approximately 13 % larger than the velocity boundary layer thickness $\delta$. Determine the ratio $\delta/\delta_t$ if the fluid is ethylene glycol under the same flow conditions.
+> For laminar boundary layer flow over a flat plate with air at $20\,^\circ\mathrm{C}$ and 1 atm, the thermal boundary layer thickness $\delta_t$ is approximately 13 % larger than the velocity boundary layer thickness $\delta$. Determine the ratio $\delta/\delta_t$ if the fluid is ethylene glycol under the same flow conditions.
 
-Schematic: two panels. **Left** — "Air, 20 °C, 1 atm" cloud, two free-stream arrows, a hatched plate with a bevelled leading edge, and two curves from the leading edge, upper labelled $\delta_t$, lower $\delta$ (so $\delta_t > \delta$, matching the text). **Right** — "Ethylene glycol, 20 °C" cloud, same plate and arrows, but the curves swap order: upper $\delta$, lower $\delta_t$ (so $\delta_t < \delta$). The swap is drawn on the slide and is the answer in picture form: the ratio you are asked for is **greater than 1**.
+Schematic: two panels. **Left** — "Air, $20\,^\circ\mathrm{C}$, 1 atm" cloud, two free-stream arrows, a hatched plate with a bevelled leading edge, and two curves from the leading edge, upper labelled $\delta_t$, lower $\delta$ (so $\delta_t > \delta$, matching the text). **Right** — "Ethylene glycol, $20\,^\circ\mathrm{C}$" cloud, same plate and arrows, but the curves swap order: upper $\delta$, lower $\delta_t$ (so $\delta_t < \delta$). The swap is drawn on the slide and is the answer in picture form: the ratio you are asked for is **greater than 1**.
 
-OCR note: tesseract misreads $\delta$ as `6`/`8`/`0,` and $\delta_t$ as `9,`/$\mathrm{St}$/`é`. The numbers (20 °C, 1 atm, 13 %, "ethylene glycol") OCR correctly; the Greek letters had to be read visually from crops.
+OCR note: tesseract misreads $\delta$ as `6`/`8`/`0,` and $\delta_t$ as `9,`/$\mathrm{St}$/`é`. The numbers ($20\,^\circ\mathrm{C}$, 1 atm, 13 %, "ethylene glycol") OCR correctly; the Greek letters had to be read visually from crops.
 
 ## Given · Find · Assumptions
 
 | | |
 |---|---|
-| Given | air at 20 °C, 1 atm: $\delta_t/\delta \approx 1.13$; same plate, same laminar flow, fluid now ethylene glycol at 20 °C |
+| Given | air at $20\,^\circ\mathrm{C}$, 1 atm: $\delta_t/\delta \approx 1.13$; same plate, same laminar flow, fluid now ethylene glycol at $20\,^\circ\mathrm{C}$ |
 | Find | $\delta/\delta_t$ for ethylene glycol |
 | Assume | laminar, zero pressure gradient, constant properties, both layers starting together at the leading edge |
 | Property table | Incropera Table A.5 (saturated liquids). Columns: $T$ (K), $\rho$, $c_p$ ($\mathrm{kJ/(kg\cdot K)}$), $\mu\times10^2$, $\nu\times10^6$, $k\times10^3$, $\alpha\times10^7$, $\mathrm{Pr}$, $\beta\times10^3$ |
@@ -43,7 +43,7 @@ Ethylene glycol rows (Table A.5, $\text{C}_2\text{H}_4(\text{OH})_2$):
 | 290 | 1118.8 | 2.368 | 2.47 | 22.1 | 248 | 0.936 | **236** |
 | 300 | 1114.4 | 2.415 | 1.57 | 14.1 | 252 | 0.939 | **151** |
 
-At 293 K (20 °C), interpolating $\nu$ logarithmically against $1/T$ (viscosity is Arrhenius-like, so this is the honest interpolation) and $k$, $\alpha$ linearly:
+At $293\ \mathrm{K}$ ($20\,^\circ\mathrm{C}$), interpolating $\nu$ logarithmically against $1/T$ (viscosity is Arrhenius-like, so this is the honest interpolation) and $k$, $\alpha$ linearly:
 
 $$
 \begin{aligned}
@@ -96,7 +96,7 @@ $$
 \mathrm{Pr} = \frac{\nu}{\alpha} = \frac{\text{(momentum diffusivity)}}{\text{(heat diffusivity)}} = 205 \quad \text{for glycol}
 $$
 
-Momentum spreads 200× faster than heat. Viscous influence reaches far out into the flow; thermal influence stays huddled against the wall. So the thermal layer is **buried inside** a much thicker velocity layer — exactly what the right-hand panel of the slide draws ($\delta$ above $\delta_t$). Compare the left panel: for air, $\mathrm{Pr} < 1$, heat slightly outruns momentum, so $\delta_t > \delta$.
+Momentum spreads $200\times$ faster than heat. Viscous influence reaches far out into the flow; thermal influence stays huddled against the wall. So the thermal layer is **buried inside** a much thicker velocity layer — exactly what the right-hand panel of the slide draws ($\delta$ above $\delta_t$). Compare the left panel: for air, $\mathrm{Pr} < 1$, heat slightly outruns momentum, so $\delta_t > \delta$.
 
 This is the same ladder as in [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3]]: liquid metals $\mathrm{Pr} \sim 0.005$ (huge thermal layer), gases $\mathrm{Pr} \sim 0.7$ (nearly equal), oils/glycols $\mathrm{Pr} \sim 10^2$–$10^4$ (thin thermal layer).
 
@@ -111,25 +111,25 @@ $$
 \end{aligned}
 $$
 
-Glycol gives ~57× the $h$ of air even though its velocity boundary layer is thicker and its $\mathrm{Re}$ is *lower*. "Thick boundary layer $\Rightarrow$ bad heat transfer" is only a within-fluid, within-regime statement.
+Glycol gives ~$57\times$ the $h$ of air even though its velocity boundary layer is thicker and its $\mathrm{Re}$ is *lower*. "Thick boundary layer $\Rightarrow$ bad heat transfer" is only a within-fluid, within-regime statement.
 
 > [!warning] Traps in this problem
 > - **Inverting the ratio.** The datum is $\delta_t/\delta = 1.13$; the question is $\delta/\delta_t$. Write which one you are computing before substituting numbers.
 > - **Using $\mathrm{Pr}^{1/2}$.** It is the scaling estimate; the slide's own air number shows $\frac{1}{3}$ is the one in use.
-> - **Property temperature.** Air at 20 °C vs 300 K changes little; glycol at 20 °C vs 300 K changes $\mathrm{Pr}$ by 35 % (205 vs 151) because viscosity of a cold liquid is ferociously temperature-dependent. The schematic says 20 °C for both fluids.
+> - **Property temperature.** Air at $20\,^\circ\mathrm{C}$ vs $300\ \mathrm{K}$ changes little; glycol at $20\,^\circ\mathrm{C}$ vs $300\ \mathrm{K}$ changes $\mathrm{Pr}$ by 35 % (205 vs 151) because viscosity of a cold liquid is ferociously temperature-dependent. The schematic says $20\,^\circ\mathrm{C}$ for both fluids.
 > - **Thinking the flow speed or plate length matters.** They cancel: the ratio is a function of $\mathrm{Pr}$ only (given both layers start at the leading edge). "Same flow conditions" is doing nothing except fixing $\mathrm{Pr}$'s evaluation temperature and keeping the flow laminar.
 > - **Assuming the relation also works for $\mathrm{Pr} \ll 1$** (liquid metals). $\mathrm{Pr}^{1/3}$ is a $\mathrm{Pr} \gtrsim 0.6$ result. For $\mathrm{Pr} \ll 1$ the thermal layer spans the whole velocity layer and the scaling argument takes over — which is precisely the regime where $\frac{1}{2}$ would be defensible.
 > - **Laminar assumption.** $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$ is a laminar (Blasius/Pohlhausen) result; turbulent flat-plate layers have their own structure.
 
 > [!question]- Check yourself
 > 1. Which fluid, air or glycol, has the thicker *velocity* boundary layer at the same $V$ and $x$? (Glycol: $\delta \propto \sqrt{\nu}$, and $\nu_{\text{glycol}} = 1.9\times10^{-5} > \nu_{\text{air}} = 1.5\times10^{-5}$.) And the thicker *thermal* one? (Air: $\delta_t = \delta\,\mathrm{Pr}^{-1/3}$ → air $1.12\,\delta$ vs glycol $0.17\,\delta$.)
-> 2. Water is $\mathrm{Pr} \approx 6$ at 25 °C. Estimate $\delta/\delta_t$. ($6^{1/3} \approx 1.82$.)
-> 3. Glycerin at 300 K has $\mathrm{Pr} = 6780$ (Table A.5). Estimate $\delta/\delta_t$. ($6780^{1/3} \approx 18.9$ — three orders of magnitude in $\mathrm{Pr}$ become a factor of ~45 in the ratio. Cube roots flatten everything, which is worth remembering for quick estimates.)
+> 2. Water is $\mathrm{Pr} \approx 6$ at $25\,^\circ\mathrm{C}$. Estimate $\delta/\delta_t$. ($6^{1/3} \approx 1.82$.)
+> 3. Glycerin at $300\ \mathrm{K}$ has $\mathrm{Pr} = 6780$ (Table A.5). Estimate $\delta/\delta_t$. ($6780^{1/3} \approx 18.9$ — three orders of magnitude in $\mathrm{Pr}$ become a factor of ~45 in the ratio. Cube roots flatten everything, which is worth remembering for quick estimates.)
 > 4. Why does $\mathrm{Pr}^{1/3}$ appear in $\mathrm{Nu} = 0.332\,\mathrm{Re}^{1/2}\,\mathrm{Pr}^{1/3}$ too? (Same physics: the thermal layer thickness sets the wall gradient, and $\delta_t = \delta\,\mathrm{Pr}^{-1/3}$ feeds directly into $\mathrm{Nu}$. See [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5]].)
 
 ## Links
 
-[[ME 452 - 7.2 The velocity boundary layer - delta, and why it grows downstream|7.2 `δ(x)`]] · [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 `δ_t` and `Pr`]] · [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 dimensionless groups]] · [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5 `Nu_x` with `Pr^(1/3)`]] · [[ME 452 - A.3 Dimensionless Groups|A.3 `Pr`]]
+[[ME 452 - 7.2 The velocity boundary layer - delta, and why it grows downstream|7.2 $\delta(x)$]] · [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 $\delta_t$ and $\mathrm{Pr}$]] · [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 dimensionless groups]] · [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5 $\mathrm{Nu}_x$ with $\mathrm{Pr}^{1/3}$]] · [[ME 452 - A.3 Dimensionless Groups|A.3 $\mathrm{Pr}$]]
 
 Previous: [[ME 452 - ER.5 Cubic profiles - Cf and h from wall gradients|ER.5]] · Next: [[ME 452 - ER.7 Gas X and liquid Y - heat-mass analogy|ER.7 — the heat–mass analogy]]
 

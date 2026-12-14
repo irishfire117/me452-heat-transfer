@@ -94,7 +94,7 @@ Two more tests worth carrying:
   which is the hottest interior point. Label the sketch $x = 0$ and $x = L$ before writing any $T$. (#6)
 - **$T_\infty$ (fluid) and $T_{sur}$ (surroundings) are different reservoirs**; radiation sees $T_{sur}$.
 - **The RHS of a finite-difference row may contain only knowns.** A $T_i$ on the right-hand side is a
-  red flag. (#37: the wall term $\frac{2k}{\Delta x^2} T_L$ belongs on the RHS evaluated at the known 100 °C.)
+  red flag. (#37: the wall term $\frac{2k}{\Delta x^2} T_L$ belongs on the RHS evaluated at the known $100\,^\circ\mathrm{C}$.)
 - **Before writing a reason about a block, draw the two arrows.** A block hotter than both neighbours
   **loses** heat out both faces and drains — it cannot be a peak unless $\dot{q} > 0$. (#36)
 

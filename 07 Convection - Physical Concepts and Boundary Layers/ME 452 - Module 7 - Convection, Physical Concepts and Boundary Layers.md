@@ -30,11 +30,11 @@ src: 07_M7_concepts.md
 
 - [[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1 Convection = conduction at the wall + advection in the fluid]]
 - [[ME 452 - 7.2 The velocity boundary layer - delta, and why it grows downstream|7.2 The velocity boundary layer: `delta`, and why it grows downstream]]
-- [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 The thermal boundary layer and `Pr`]]
+- [[ME 452 - 7.3 The thermal boundary layer and Pr|7.3 The thermal boundary layer and $\mathrm{Pr}$]]
 - [[ME 452 - 7.4 Local and average coefficients|7.4 Local and average coefficients]]
-- [[ME 452 - 7.5 Laminar, transition, turbulent — and why h jumps at transition|7.5 Laminar, transition, turbulent — and why `h` jumps at transition]]
+- [[ME 452 - 7.5 Laminar, transition, turbulent — and why h jumps at transition|7.5 Laminar, transition, turbulent — and why $h$ jumps at transition]]
 - [[ME 452 - 7.6 The boundary-layer equations, term by term|7.6 The boundary-layer equations, term by term]]
-- [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 Similarity parameters: `Re`, `Pr`, `Cf`, `Nu`]]
+- [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 Similarity parameters: $\mathrm{Re}$, $\mathrm{Pr}$, $\mathrm{Cf}$, $\mathrm{Nu}$]]
 - [[ME 452 - 7.8 Boundary-layer analogies - measuring drag to get heat transfer|7.8 Boundary-layer analogies: measuring drag to get heat transfer]]
 
 ## What this module is about
@@ -93,7 +93,7 @@ surface, and with which fluid you use. $h$ is not a property of a fluid. It is a
 - **Circular "because".** "Thinner because it develops closer to the plate" restates the answer.
   The reason must be less exposure time → less diffusion. (#43)
 - **$\delta$ is a function**, $\delta(x)$ — not the product "$\delta x$".
-- **Thicker layer ≠ lower $h$, across transition.** Gradient through the sublayer is what matters.
+- **Thicker layer $\neq$ lower $h$, across transition.** Gradient through the sublayer is what matters.
 - **Scaling arguments must balance like with like:** inertia $\frac{V^2}{L}$ against $\frac{\nu V}{\delta^2}$ — a common
   slip is to compare $\frac{\nu V}{\delta^2}$ with $\frac{V^2}{\delta}$, which gives a different exponent.
 - **No-slip is a viscous condition.** In an inviscid ([[ME 452 - Module 9 - Convective Mass Transfer|Part 9]] preview / `the flow solver`) problem the wall

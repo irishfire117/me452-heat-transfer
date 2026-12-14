@@ -79,7 +79,7 @@ every correlation you will ever be handed is anchored to that case.
 | $\psi = \sqrt{\nu x u_\infty}\,f(\eta)$ | similarity form | $\mathrm{m^2/s}$ | the amplitude that makes the ODE $x$-free | 7.15 |
 | $f''' + \frac{1}{2}ff'' = 0$, $f(0)=0$, $f'(0)=0$, $f'(\infty)=1$ | Blasius, zero pressure gradient | — | the BL momentum equation as one ODE | 7.17–7.19 |
 | $\delta = 5.0\left(\frac{\nu x}{u_\infty}\right)^{1/2}$, $\delta^* = 1.7209(\ldots)$ | Blasius numerical result | m | $\frac{u}{u_\infty} = 0.99$ at $\eta = 5$ | 7.20–7.22 |
-| $C_{f,x} = 0.664\,\mathrm{Re}_x^{-1/2}$, $\overline{C}_f = 1.328\,\mathrm{Re}_L^{-1/2}$ | laminar flat plate, $\mathrm{Re}_{x,c} \approx 5\times10^{5}$ upper limit | — | wall shear in dynamic-pressure units; 2× from the average | 7.24–7.26 |
+| $C_{f,x} = 0.664\,\mathrm{Re}_x^{-1/2}$, $\overline{C}_f = 1.328\,\mathrm{Re}_L^{-1/2}$ | laminar flat plate, $\mathrm{Re}_{x,c} \approx 5\times10^{5}$ upper limit | — | wall shear in dynamic-pressure units; $2\times$ from the average | 7.24–7.26 |
 | $\mathrm{Nu}_x = 0.332\,\mathrm{Re}_x^{1/2}\mathrm{Pr}^{1/3}$ | laminar, uniform $T_s$, $0.6 \le \mathrm{Pr} \le 10$ | $k_f$ of the fluid | the isothermal-plate heat transfer law | 7.29 |
 | $\overline{\mathrm{Nu}} = 0.664\,\mathrm{Re}_L^{1/2}\mathrm{Pr}^{1/3}$ | same, averaged $0\ldots L$ | — | twice the local trailing-edge value | 7.30 |
 | $\mathrm{Nu}_x = \frac{0.332\,\mathrm{Re}_x^{1/2}\mathrm{Pr}^{1/3}}{\left[1 - \left(\frac{\xi}{x}\right)^{3/4}\right]^{2/3}}$ | unheated starting length $\xi$ | $\mathrm{Re}_x$ from the leading edge | heating starts into an already-thick layer | 7.33 |

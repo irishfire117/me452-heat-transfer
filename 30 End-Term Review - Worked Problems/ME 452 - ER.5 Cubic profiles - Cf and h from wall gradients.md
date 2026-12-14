@@ -187,9 +187,9 @@ So $C_f/2 = \mathrm{St}$ (the Reynolds analogy, [[ME 452 - 7.8 Boundary-layer an
 
 ## Links
 
-[[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1 why `h` is a wall gradient]] · [[ME 452 - 7.6 The boundary-layer equations, term by term|7.6 the boundary-layer equations]] · [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 `Cf`, `Nu`, `St`]] · [[ME 452 - 7.8 Boundary-layer analogies - measuring drag to get heat transfer|7.8 Reynolds / Chilton–Colburn analogies]] · [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5 exact `Nu_x`]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|A.6 derivations]]
+[[ME 452 - 7.1 Convection = conduction at the wall + advection in the fluid|7.1 why $h$ is a wall gradient]] · [[ME 452 - 7.6 The boundary-layer equations, term by term|7.6 the boundary-layer equations]] · [[ME 452 - 7.7 Similarity parameters - Re, Pr, Cf, Nu|7.7 $\mathrm{Cf}$, $\mathrm{Nu}$, $\mathrm{St}$]] · [[ME 452 - 7.8 Boundary-layer analogies - measuring drag to get heat transfer|7.8 Reynolds / Chilton–Colburn analogies]] · [[ME 452 - 8.5 The thermal problem - heat transfer for the Blasius flow|8.5 exact $\mathrm{Nu}_x$]] · [[ME 452 - A.6 The 20 Derivations to Reproduce Cold|A.6 derivations]]
 
-Previous: [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]] · Next: [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6 — `δ/δ_t` for ethylene glycol]]
+Previous: [[ME 452 - ER.4 Naphthalene cylinder - sublimation rate|ER.4]] · Next: [[ME 452 - ER.6 Ethylene glycol - delta over delta_t|ER.6 — $\delta/\delta_t$ for ethylene glycol]]
 
 > [!info]- Slide page
 > ![[ER-page-5.png]]

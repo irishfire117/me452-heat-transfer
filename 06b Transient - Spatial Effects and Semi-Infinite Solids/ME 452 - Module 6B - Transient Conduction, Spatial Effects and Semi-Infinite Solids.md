@@ -66,7 +66,7 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 7. $q''_s = k(T_s - T_i)/\sqrt{\pi\alpha t}$ by differentiating at $x = 0$, and the reason it decays.
 8. Case 2 ($T_s \propto \sqrt{t}$) versus Case 1 ($q''_s \propto t^{-1/2}$) as "what you impose decides what the
    other does".
-9. $\delta_p = 2.3\sqrt{\alpha t}$ ⇒ a wall is semi-infinite for $\mathrm{Fo} < 0.2$ — the boundary between
+9. $\delta_p = 2.3\sqrt{\alpha t}$ $\Rightarrow$ a wall is semi-infinite for $\mathrm{Fo} < 0.2$ — the boundary between
    [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|Part 6]]'s two tools.
 10. Two bodies in contact: $q''_{s,A} = q''_{s,B}$ → effusivity-weighted $T_s$ (5.66).
 11. Periodic heating: amplitude $e^{-x\sqrt{\omega/2\alpha}}$, phase lag, $\delta_p \sim \sqrt{2\alpha/\omega}$.

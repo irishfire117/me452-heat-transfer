@@ -111,7 +111,7 @@ h_m &= h\,\frac{D_{AB}}{k}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3} \\
 \end{aligned}
 $$
 
-Memorise the *pattern*, not the number: **heat coefficient × (diffusivity ratio) × (property-group correction)**. Units fall out correctly: $\mathrm{(W/(m^2\cdot K))(m^2/s)/(W/(m\cdot K))} = \mathrm{m/s}$, the same units as $h_m$ — a fast self-check that you divided, not multiplied, by $k$.
+Memorise the *pattern*, not the number: **heat coefficient $\times$ (diffusivity ratio) $\times$ (property-group correction)**. Units fall out correctly: $\mathrm{(W/(m^2\cdot K))(m^2/s)/(W/(m\cdot K))} = \mathrm{m/s}$, the same units as $h_m$ — a fast self-check that you divided, not multiplied, by $k$.
 
 ## What the Liquid Y and Vapor Y rows are for (they are not for $h_m$)
 

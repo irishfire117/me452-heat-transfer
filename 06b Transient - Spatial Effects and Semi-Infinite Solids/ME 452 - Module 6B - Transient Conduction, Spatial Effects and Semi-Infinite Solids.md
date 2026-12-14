@@ -20,7 +20,7 @@ src: 06_M6b_spatial.md
 > Part 6 — Module 6B: Transient conduction — spatial effects, one-term approximation, semi-infinite solids
 
 > [!summary] What this module is
-> Transient conduction with a profile: non-dimensionalize to $x^*$, $\mathrm{Fo}$, $\mathrm{Bi}$; the one-term approximation for $\mathrm{Fo} > 0.2$; and the semi-infinite solid, which is the heart of Module 6.
+> Transient conduction with a profile: non-dimensionalize to $x^{*}$, $\mathrm{Fo}$, $\mathrm{Bi}$; the one-term approximation for $\mathrm{Fo} > 0.2$; and the semi-infinite solid, which is the heart of Module 6.
 
 > [!warning] Before an exam: [[ME 452 - Appendix B - Traps That Cost Marks|the traps that actually cost you marks]]
 
@@ -50,14 +50,14 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 ## Recap: what you must be able to derive cold
 
 1. Non-dimensionalize $\frac{d\theta}{dt} = \alpha\frac{d^2\theta}{dx^2}$ with the three boundary conditions into
-   $\frac{d\theta^*}{d\mathrm{Fo}} = \frac{d^2\theta^*}{dx^{*2}}$, $\frac{d\theta^*}{dx^*} = \mathrm{Bi}\,\theta^*$, $\theta^*(x^*,0) = 1$ — and state why
+   $\frac{d\theta^{*}}{d\mathrm{Fo}} = \frac{d^2\theta^{*}}{dx^{*2}}$, $\frac{d\theta^{*}}{dx^{*}} = \mathrm{Bi}\,\theta^{*}$, $\theta^{*}(x^{*},0) = 1$ — and state why
    8 variables became 3.
 2. Why lumped fails at $\mathrm{Bi} \gtrsim 0.1$, in the two separate senses (a drop appears; the shape changes),
    and the resistor reading of $\mathrm{Bi}$.
-3. The plane-wall series $\sum C_n e^{-\zeta_n^2\mathrm{Fo}}\cos(\zeta_n x^*)$ with $\zeta\tan\zeta = \mathrm{Bi}$, and the
+3. The plane-wall series $\sum C_n e^{-\zeta_n^2\mathrm{Fo}}\cos(\zeta_n x^{*})$ with $\zeta\tan\zeta = \mathrm{Bi}$, and the
    one-term truncation with its $\mathrm{Fo} > 0.2$ condition — including verifying $\zeta_1$ from the
    eigenvalue equation instead of trusting the table.
-4. $\theta^*_o = C_1 e^{-\zeta_1^2\mathrm{Fo}}$, then $T$ anywhere by the shape function, then $Q/Q_o$ by
+4. $\theta^{*}_o = C_1 e^{-\zeta_1^2\mathrm{Fo}}$, then $T$ anywhere by the shape function, then $Q/Q_o$ by
    integrating that shape function (wall: $\sin\zeta/\zeta$; cylinder: $2J_1/\zeta$; sphere:
    $3(\sin\zeta - \zeta\cos\zeta)/\zeta^3$), and the $\zeta \to 0$ check that returns the lumped formula.
 5. Why $\sqrt{\alpha t}$ is the only length a semi-infinite problem can build, and hence $\eta$.
@@ -92,8 +92,8 @@ Table 5.1 entries quoted were **reproduced from the eigenvalue equations**, not 
 | $T - T_i = \left[\frac{2q''_o\sqrt{\alpha t/\pi}}{k}\right]e^{-x^2/4\alpha t} - \frac{q''_o x}{k}\operatorname{erfc}(\ldots)$ | Case 2, constant flux | $T_s - T_i = \frac{2q''_o\sqrt{\alpha t/\pi}}{k}$ | imposed flux forces $T_s$ to climb like $\sqrt{t}$ | 5.62 |
 | $\frac{T-T_i}{T_\infty-T_i} = \operatorname{erfc}(\eta) - e^{hx/k + h^2\alpha t/k^2}\operatorname{erfc}\!\left(\eta + \frac{h\sqrt{\alpha t}}{k}\right)$ | Case 3, convective surface | verified numerically | real quenching; $T_s$ approaches $T_\infty$ asymptotically | 5.63 |
 | $\delta_p = 2.3(\alpha t)^{1/2}$; semi-infinite if $\mathrm{Fo} < 0.2$ | 90% penetration definition | $\mathrm{m}$ | where [[ME 452 - Module 6B - Transient Conduction, Spatial Effects and Semi-Infinite Solids|Part 6]]'s two tools hand off | 5.7 discussion, PDF p311 |
-| $T_s = [m_A^{1/2}\ldots]$ effusivity-weighted contact temperature, $m = (k\rho c)^{1/2}$ | two semi-infinite bodies, negligible contact resistance | K | the temperature your skin actually touches | 5.66 |
-| $\frac{T - T_m}{T_s - T_m} = e^{-x\sqrt{\omega/2\alpha}}\sin(\omega t - x\sqrt{\omega/2\alpha})$ | periodic surface temperature, semi-infinite | $\omega$ in rad/s | damped, lagged temperature wave | 5.72, PDF p326 |
+| $T_s = [m_A^{1/2}\ldots]$ effusivity-weighted contact temperature, $m = (k\rho c)^{1/2}$ | two semi-infinite bodies, negligible contact resistance | $\mathrm{K}$ | the temperature your skin actually touches | 5.66 |
+| $\frac{T - T_m}{T_s - T_m} = e^{-x\sqrt{\omega/2\alpha}}\sin(\omega t - x\sqrt{\omega/2\alpha})$ | periodic surface temperature, semi-infinite | $\omega$ in $\mathrm{rad/s}$ | damped, lagged temperature wave | 5.72, PDF p326 |
 
 ## Traps in this part
 

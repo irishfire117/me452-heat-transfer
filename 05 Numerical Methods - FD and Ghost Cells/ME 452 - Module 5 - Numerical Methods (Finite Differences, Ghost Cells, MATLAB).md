@@ -20,7 +20,7 @@ src: 04_M5_numerical.md
 > Part 4 — Module 5: Numerical methods — finite differences, ghost cells, MATLAB
 
 > [!summary] What this module is
-> the instructor's finite differences on cell-centred blocks with a ghost cell for every boundary condition, assembled into A T = b; then the textbook's finite-volume version for contrast.
+> the instructor's finite differences on cell-centred blocks with a ghost cell for every boundary condition, assembled into $A\,T = b$; then the textbook's finite-volume version for contrast.
 
 > [!warning] Before an exam: [[ME 452 - Appendix B - Traps That Cost Marks|the traps that actually cost you marks]]
 
@@ -40,7 +40,7 @@ src: 04_M5_numerical.md
 ## What this module is about
 
 Course version first (class notes, the lecture, his .m files), then Bergman 8ed Ch 4.4-4.5
-and 5.10 as the second method. $\Delta x$ = block width (m), $\Delta t$ = time step (s).
+and 5.10 as the second method. $\Delta x$ = block width ($\mathrm{m}$), $\Delta t$ = time step ($\mathrm{s}$).
 
 ---
 
@@ -61,14 +61,14 @@ and 5.10 as the second method. $\Delta x$ = block width (m), $\Delta t$ = time s
 
 | Equation | Applies when | Units | Meaning | Source |
 |---|---|---|---|---|
-| $x_i = (i - 0.5)\Delta x$, $\Delta x = L/N$ | course grid | m | unknowns at centres | Class notes M5 p1 |
+| $x_i = (i - 0.5)\Delta x$, $\Delta x = L/N$ | course grid | $\mathrm{m}$ | unknowns at centres | Class notes M5 p1 |
 | $\frac{k}{\Delta x^2}(T_{i-1} - 2T_i + T_{i+1}) = -\dot{q}_i$ | interior, steady | $\mathrm{W/m^3}$ | block balance | Class notes M5 p1 |
 | $q''_{i+1/2} = -k\frac{T_{i+1} - T_i}{\Delta x}$ | any face | $\mathrm{W/m^2}$ | centred Fourier | derived |
 | $T_0 = 2T_s - T_1$ | given face $T$ | $^\circ\mathrm{C}$ | face = midpoint | Class notes M5 p2 |
 | $T_0 = \frac{2-\mathrm{Bi}}{2+\mathrm{Bi}}T_1 + \frac{2\mathrm{Bi}\,T_\infty}{2+\mathrm{Bi}}$ | convective face | $^\circ\mathrm{C}$ | face stores nothing | Class notes M5 p4 |
 | $T_0 = T_1 + \frac{q''_0\Delta x}{k}$; $T_0 = T_1$ | flux in; adiabatic | $^\circ\mathrm{C}$ | slope at face | Class notes M5 p4 |
 | $A_{1,1} = c(a-2)$, $b_1 = -\dot{q}_1 - c\,b$ | generic row 1 | $\mathrm{W/m^3}$ | only BC lines | the finite-difference solver code |
-| $\text{error} = \frac{\Delta x^2\dot{q}}{8k}$ | parabolic T, Dirichlet | $^\circ\mathrm{C}$ | 2nd-order face error | derived |
+| $\text{error} = \frac{\Delta x^2\dot{q}}{8k}$ | parabolic $T$, Dirichlet | $^\circ\mathrm{C}$ | 2nd-order face error | derived |
 | $\sum$ face outflow $= \sum \dot{q}_i\Delta x$ | steady, any $N$ | $\mathrm{W/m^2}$ | exact conservation | derived |
 | 4 neighbours + $\frac{\dot{q}\Delta x^2}{k} - 4T = 0$ | 2D interior | $^\circ\mathrm{C}$ | 5-point stencil | Bergman PDF p248 (4.35) |
 | $2T_{m-1,n} + T_{m,n+1} + T_{m,n-1} + 2\mathrm{Bi}\,T_\infty - 2(\mathrm{Bi}+2)T = 0$ | plane convective node | $^\circ\mathrm{C}$ | half-cell balance | PDF p250 (4.42) |

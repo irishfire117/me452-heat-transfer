@@ -84,7 +84,7 @@ and Part 7.
 | `the finite-difference solver` | steady **2D** $10\times10$ plate, $k = 1$, all faces held at 0, variable source $q(x,y) = 8[x(1-x) + y(1-y)]$, with the exact solution and an error column | the 5-point stencil in 2D, and what a grid-convergence check looks like |
 | `the flow solver` (+ ``) | steady fully-developed 1D viscous flow between two plates, $\mu = 2\,\mathrm{Pa\cdot s}$, $\frac{dp}{dx} = -500\,\mathrm{Pa/m}$, no-slip both walls | **the same machinery with a different rate law**: $\tau = \mu \frac{du}{dy}$, so the wall shear and the force balance fall out of the ghost rows. Momentum diffusion is the twin of heat diffusion |
 | `the flow solver` (+ ``, ``) | 2D inviscid flow around a square block via the stream function, $u = \frac{\partial \psi}{\partial y}$, $v = -\frac{\partial \psi}{\partial x}$ | continuity built in by construction, Laplace's equation for irrotational flow, and why a body surface is a **streamline** (mass law) rather than a no-slip wall (momentum law) |
-| `the finite-difference solver code` | the generic "a and b" finite-difference solver: all four boundary conditions by editing two lines | verified against the Module 3 hand solutions; halving $\Delta x$ cuts the error by exactly 4.00 |
+| `the finite-difference solver code` | the generic "$a$ and $b$" finite-difference solver: all four boundary conditions by editing two lines | verified against the Module 3 hand solutions; halving $\Delta x$ cuts the error by exactly 4.00 |
 | ``, ``, `` | the same solver in C++ | the same algorithm without MATLAB |
 
 Run them, break them on purpose, and check the conservation statement (heat out of the faces equals

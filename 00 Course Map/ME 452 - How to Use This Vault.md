@@ -44,7 +44,7 @@ the exams actually ask.
 | $D_{AB}$ | binary mass diffusivity | $\mathrm{m^2/s}$ |
 | $\sigma$ | Stefan–Boltzmann constant, $5.670 \times 10^{-8}$ | $\mathrm{W/(m^2\cdot K^4)}$ |
 
-Capital **T** for temperature and lowercase **t** for time is not cosmetic: nearly every equation in
+Capital **$T$** for temperature and lowercase **$t$** for time is not cosmetic: nearly every equation in
 Module 6 contains both, and mixing them is a logged error in this course.
 
 ---

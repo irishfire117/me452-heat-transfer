@@ -31,11 +31,11 @@ $u_\infty = 1\ \mathrm{m/s}$, $L = 0.6\ \mathrm{m}$, water at $300\ \mathrm{K}$ 
 
 ## 3. Turbine blade
 
-Air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ $^\circ\mathrm{C}$, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ $^\circ\mathrm{C}$, measured $q''(x^*) = 95{,}000\ \mathrm{W/m^2}$.
-**Ask (a):** $q''(x^*)$ when $T_s = 700$ $^\circ\mathrm{C}$. **(b):** $q''(x^*)$ for a similar blade, $L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$, $T_s = 800$ $^\circ\mathrm{C}$.
+Air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ $^\circ\mathrm{C}$, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ $^\circ\mathrm{C}$, measured $q''(x^{*}) = 95{,}000\ \mathrm{W/m^2}$.
+**Ask (a):** $q''(x^{*})$ when $T_s = 700$ $^\circ\mathrm{C}$. **(b):** $q''(x^{*})$ for a similar blade, $L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$, $T_s = 800$ $^\circ\mathrm{C}$.
 
 > [!success]- Answer 3
-> (a) $h$ unchanged ($\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ fixed) → $q''_1 = 95{,}000 \times \frac{450}{350} = 122{,}000\ \mathrm{W/m^2}$. (b) $\mathrm{Re}_L$ unchanged → $\mathrm{Nu}$ unchanged → $h_2 = \frac{h L}{L_2}$ → $q''_2 = 47{,}500\ \mathrm{W/m^2}$. Full note: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]]
+> (a) $h$ unchanged ($\mathrm{Nu} = f(x^{*}, \mathrm{Re}_L, \mathrm{Pr})$ fixed) → $q''_1 = 95{,}000 \times \frac{450}{350} = 122{,}000\ \mathrm{W/m^2}$. (b) $\mathrm{Re}_L$ unchanged → $\mathrm{Nu}$ unchanged → $h_2 = \frac{h L}{L_2}$ → $q''_2 = 47{,}500\ \mathrm{W/m^2}$. Full note: [[ME 452 - ER.3 Turbine blade - similarity when Re is unchanged|ER.3]]
 
 ## 4. Naphthalene cylinder
 
@@ -76,7 +76,7 @@ Object, $L = 0.1\ \mathrm{m}$, $\mathrm{Re}_L = 1\times10^4$, gas X: $\nu = 21\t
 $$
 \begin{aligned}
 \text{1.}\quad \bar{h} &= \frac{1}{L}\int h_x\,dx \rightarrow \frac{1}{1-m} \text{ for } h_x \sim x^{-m}\text{; split at } x_c \text{ from } \mathrm{Re}_{x,c} = 5\times10^5 \\
-\text{2.}\quad \mathrm{Nu} &= f(x^*, \mathrm{Re}_L, \mathrm{Pr}) \rightarrow \text{same shape} + \mathrm{Re} + \mathrm{Pr} \Rightarrow \text{same } \mathrm{Nu}\text{; } h = \frac{\mathrm{Nu}\,k}{L} \\
+\text{2.}\quad \mathrm{Nu} &= f(x^{*}, \mathrm{Re}_L, \mathrm{Pr}) \rightarrow \text{same shape} + \mathrm{Re} + \mathrm{Pr} \Rightarrow \text{same } \mathrm{Nu}\text{; } h = \frac{\mathrm{Nu}\,k}{L} \\
 \text{3.}\quad h &= \frac{-k_f\left.\frac{dT}{dy}\right\vert_0}{T_s - T_\infty}\text{; }\ \tau_s = \mu\left.\frac{du}{dy}\right\vert_0\text{; }\ C_f = \frac{\tau_s}{\frac{\rho u_\infty^2}{2}} \\
 \text{4.}\quad \mathrm{Nu} &\leftrightarrow \mathrm{Sh},\ \mathrm{Pr} \leftrightarrow \mathrm{Sc},\ k \leftrightarrow D_{AB} \rightarrow h_m = h\,\frac{D_{AB}}{k}\left(\frac{\mathrm{Sc}}{\mathrm{Pr}}\right)^{1/3}
 \end{aligned}

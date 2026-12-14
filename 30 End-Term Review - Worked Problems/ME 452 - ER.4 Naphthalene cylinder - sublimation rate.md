@@ -16,7 +16,7 @@ next: "[[ME 452 - ER.5 Cubic profiles - Cf and h from wall gradients]]"
 # ME 452 — ER.4 · Naphthalene cylinder: sublimation rate per unit length
 
 > [!summary] Answer
-> $N'_A = 1.57 \times 10^{-8}\,\mathrm{kmol/(s\cdot m)}$ → $n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$ ($\approx$ 7.2 g per hour per metre of cylinder).
+> $N'_A = 1.57 \times 10^{-8}\,\mathrm{kmol/(s\cdot m)}$ → $n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$ ($\approx 7.2\ \mathrm{g}$ per hour per metre of cylinder).
 > One line: **rate = $h_m$ $\times$ (surface area per unit length $\pi D$) $\times$ (concentration difference)**.
 
 ## The problem, as printed on the slide

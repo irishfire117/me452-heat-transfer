@@ -71,7 +71,7 @@ Capital $T$ = temperature, lowercase $t$ = time; read $d/dx$, $d/dt$ as partials
 | $E = \varepsilon\sigma T_s^4$; $q''_{rad} = \varepsilon\sigma(T_s^4 - T_{sur}^4)$ | gray surface, large surroundings, $\mathrm{K}$ | $\mathrm{W/m^2}$ | emitted; emitted minus absorbed | PDF p33-34, Eq 1.5, 1.7 |
 | $h_r = \varepsilon\sigma(T_s + T_{sur})(T_s^2 + T_{sur}^2)$ | same, linearized | $\mathrm{W/(m^2\cdot K)}$ | radiation as a coefficient | PDF p34, Eq 1.9 |
 | $\frac{d}{dx}\left(k\frac{dT}{dx}\right) + \cdots + \dot{q} = \rho c_p\frac{dT}{dt}$ | Cartesian conduction | $\mathrm{W/m^3}$ | net conduction in + gen = storage | PDF p101, Eq 2.19 |
-| $\nabla^2 T + \frac{\dot{q}}{k} = \frac{1}{\alpha}\frac{dT}{dt}$ | constant k; $\alpha = \frac{k}{\rho c_p}$ | $\mathrm{K/m^2}$ | constant-k form | PDF p101, Eq 2.21 |
+| $\nabla^2 T + \frac{\dot{q}}{k} = \frac{1}{\alpha}\frac{dT}{dt}$ | constant $k$; $\alpha = \frac{k}{\rho c_p}$ | $\mathrm{K/m^2}$ | constant-$k$ form | PDF p101, Eq 2.21 |
 | $\frac{1}{r}\frac{d}{dr}\left(kr\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | cylinder, radial | $\mathrm{W/m^3}$ | area $2\pi r L$ | PDF p103, Eq 2.26 |
 | $\frac{1}{r^2}\frac{d}{dr}\left(kr^2\frac{dT}{dr}\right) + \dot{q} = \rho c_p\frac{dT}{dt}$ | sphere, radial | $\mathrm{W/m^3}$ | area $4\pi r^2$ | PDF p103, Eq 2.29 |
 | $q''_\phi = -\frac{k}{r}\frac{dT}{d\phi}$ | angular direction | $\mathrm{W/m^2}$ | gradient per arc length | PDF p102, Eq 2.25 |
@@ -81,12 +81,12 @@ Capital $T$ = temperature, lowercase $t$ = time; read $d/dx$, $d/dt$ as partials
 
 1. **Sign without meaning** : say "cooling", say the direction.
 2. **$dT/dt$ vs $dT/dx$:** storage is the time derivative (#2); capital $T$, lowercase $t$.
-3. **"No t in T(x), so steady"** (#3).
+3. **"No $t$ in $T(x)$, so steady**" (#3).
 4. **Emission on the in side** (#5).
 5. **Wrong face:** convection/radiation act at $T_s = T(L)$, not $T(0)$ (#6).
 6. **Literal question:** "what equation?" means write it (#7, #21).
 7. **Fourier's law is not the heat equation** (#8).
-8. **h in $\mathrm{W/m^3}$:** $h$ $\mathrm{W/(m^2\cdot K)}$, $k$ $\mathrm{W/(m\cdot K)}$, $\dot{q}$ $\mathrm{W/m^3}$ (#9).
+8. **$h$ in $\mathrm{W/m^3}$:** $h$ $\mathrm{W/(m^2\cdot K)}$, $k$ $\mathrm{W/(m\cdot K)}$, $\dot{q}$ $\mathrm{W/m^3}$ (#9).
 9. **Radial area:** cylinder $2\pi r L$, sphere $4\pi r^2$ (#11).
 10. **Isotherm direction:** normal, toward **cold** (#22).
 11. **"Metals conduct because dense"** (#23).

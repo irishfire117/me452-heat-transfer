@@ -64,7 +64,7 @@ $\mathrm{Sh}$, $h$ ↔ $h_m$.
 5. $\mathrm{Sc}$, $\mathrm{Sh}$, $\mathrm{St}_m$, $\mathrm{Le}$ from their definitions, and the statement of when the heat–mass analogy is
    exact ($\mathrm{Pr} = 1$, $\mathrm{Le} = 1$) versus Chilton–Colburn approximate.
 6. $\mathrm{Sh}_x = 0.332\,\mathrm{Re}_x^{1/2}\,\mathrm{Sc}^{1/3}$ by substitution from [[ME 452 - Module 8 - Convection Solution Methods (Blasius and Similarity)|Part 8]] — no separate memorization.
-7. The Stefan factor $\frac{1}{1-x_A}$ from "B cannot cross the interface, so the mixture drifts", and the
+7. The Stefan factor $\frac{1}{1-x_A}$ from "$B$ cannot cross the interface, so the mixture drifts", and the
    integrated logarithmic flux.
 8. The coupled surface balance $h(T_\infty - T_s) + \text{absorbed irradiation} = \text{emitted} + n_A'' h_{fg}$, and why
    the latent term dominates: $h_{fg} \approx 2.45\times10^{6}$ $\mathrm{J/kg}$ versus $c_p \Delta T \approx 1\times10^{4}$ $\mathrm{J/kg}$.
@@ -76,14 +76,14 @@ $\mathrm{Sh}$, $h$ ↔ $h_m$.
 | $C_A = \frac{\rho_A}{M_A}$, $x_A = \frac{C_A}{C} = \frac{p_A}{p}$, $C = \frac{p}{\bar{R}T}$ | ideal-gas mixtures | $\mathrm{kmol/m^3}$, $\mathrm{kg/m^3}$ | interconverting mass and molar concentration | 14.1–14.9 |
 | $j_A'' = -\rho D_{AB} \nabla m_A$, $J_A = -C D_{AB} \nabla x_A$ | ordinary diffusion, binary mixture | $\mathrm{kg/(m^2\cdot s)}$, $\mathrm{kmol/(m^2\cdot s)}$ | flux down the gradient; Fick's law is mass's Fourier's law | 14.12–14.13 |
 | $D_{AB} \sim \frac{T^{3/2}}{p}$ | dilute gases | $\mathrm{m^2/s}$ | bigger mean free path when hot, shorter when compressed | 14.12 discussion |
-| $\delta_c \sim \sqrt{\frac{D_{AB} x}{u_\infty}}$ | laminar BL, species at the wall | m | concentration layer grows by diffusion over $\frac{x}{u_\infty}$ | 6.1.3 scaling |
+| $\delta_c \sim \sqrt{\frac{D_{AB} x}{u_\infty}}$ | laminar BL, species at the wall | $\mathrm{m}$ | concentration layer grows by diffusion over $\frac{x}{u_\infty}$ | 6.1.3 scaling |
 | $n_A'' = h_m (C_{A,s} - C_{A,\infty})$, $h_m = \frac{-D_{AB}\left.\frac{dC_A}{dy}\right\vert_{0}}{C_{A,s} - C_{A,\infty}}$ | convective mass transfer | $h_m$: $\mathrm{m/s}$ | the diffusion flux written with a coefficient | 6.2.2 |
 | $\mathrm{Sc} = \frac{\nu}{D_{AB}}$, $\mathrm{Sh} = \frac{h_m L}{D_{AB}}$, $\mathrm{St}_m = \frac{h_m}{u_\infty}$, $\mathrm{Le} = \frac{\alpha}{D_{AB}} = \frac{\mathrm{Sc}}{\mathrm{Pr}}$ | definitions | all dimensionless ($h_m$ is not) | mass analogues of $\mathrm{Pr}$, $\mathrm{Nu}$, $\mathrm{St}$ | 6.43, 6.53, Ch 14 |
 | $\mathrm{Sh}_x = 0.332\,\mathrm{Re}_x^{1/2}\,\mathrm{Sc}^{1/3}$, $\overline{\mathrm{Sh}} = 0.664\,\mathrm{Re}_L^{1/2}\,\mathrm{Sc}^{1/3}$ | laminar flat plate, $\mathrm{Re}_L < 5\times10^{5}$ | — | the [[ME 452 - Module 8 - Convection Solution Methods (Blasius and Similarity)|Part 8]] law with the symbol swap | 6.7 / Ch 7 |
 | $\overline{\mathrm{Sh}} = (0.037\,\mathrm{Re}_L^{4/5} - 871)\,\mathrm{Sc}^{1/3}$ | mixed/turbulent plate | — | turbulent mass transfer | Ch 7.2 analog |
 | $j_H = \mathrm{St}\,\mathrm{Pr}^{2/3} = \mathrm{St}_m\,\mathrm{Sc}^{2/3} = j_M$ | $0.6 < \mathrm{Pr}, \mathrm{Sc} < 60$(3000) | — | Chilton–Colburn: the analogy that survives real fluids | 6.7.3 |
 | $N_A = \frac{C D_{AB}}{L}(x_{A,1} - x_{A,2})$ | equimolar counterdiffusion, steady, 1D | $\mathrm{kmol/(m^2\cdot s)}$ | linear profile, $R = \frac{L}{C D_{AB} A}$ | 14.4, Table 14.1 |
-| $N_A = \frac{C D_{AB}}{L} \ln\left[\frac{1 - x_{A,2}}{1 - x_{A,1}}\right]$ | unimolar through stagnant B | $\mathrm{kmol/(m^2\cdot s)}$ | mixture drift adds to A's flux | 14.4 (Stefan) |
+| $N_A = \frac{C D_{AB}}{L} \ln\left[\frac{1 - x_{A,2}}{1 - x_{A,1}}\right]$ | unimolar through stagnant $B$ | $\mathrm{kmol/(m^2\cdot s)}$ | mixture drift adds to $A$'s flux | 14.4 (Stefan) |
 | $h(T_\infty - T_s) + \alpha G = \varepsilon\sigma T_s^4 + n_A'' h_{fg}$ | evaporating/condensing surface | $\mathrm{W/m^2}$ | the latent flux is an energy flux | Ch 6.7.2 style balance |
 
 ## Traps in this part

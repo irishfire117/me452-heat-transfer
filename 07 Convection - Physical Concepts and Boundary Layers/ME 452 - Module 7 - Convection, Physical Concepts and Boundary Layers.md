@@ -64,7 +64,7 @@ surface, and with which fluid you use. $h$ is not a property of a fluid. It is a
    transition (inertia vs viscous damping of disturbances).
 7. $C_f$ and $\mathrm{Nu}$ from the dimensionless wall gradients, and the three readings of $\mathrm{Nu}$.
 8. $\mathrm{Nu}$ vs $\mathrm{Bi}$: which $k$, and which question is being answered.
-9. Reynolds analogy $C_f/2 = \mathrm{St}$ from the two conditions ($\frac{dp^*}{dx^*} \approx 0$, $\mathrm{Pr} = 1$) — and
+9. Reynolds analogy $C_f/2 = \mathrm{St}$ from the two conditions ($\frac{dp^{*}}{dx^{*}} \approx 0$, $\mathrm{Pr} = 1$) — and
    Chilton–Colburn $C_f/2 = \mathrm{St}\,\mathrm{Pr}^{2/3}$ as its repair.
 
 ## Equations introduced in this part

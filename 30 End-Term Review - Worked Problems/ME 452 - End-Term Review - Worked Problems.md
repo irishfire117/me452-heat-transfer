@@ -23,7 +23,7 @@ up: "[[ME 452 - Home]]"
 | # | Slide problem | Where it comes from | Answer | Note |
 |---|---|---|---|---|
 | 1 | $h_x = a x^{-0.1}$ on a very rough flat plate; ratio $\bar{h}_x/h_x$ | Ex. 6.1 | **$\frac{\bar{h}_x}{h_x} = \frac{1}{0.9} = 1.11$**, constant in $x$ | $1.11$, **not** 2 — 2 is only for $x^{-1/2}$ |
-| 2 | Water, 1 m/s, $L = 0.6\ \mathrm{m}$, $T = 300\ \mathrm{K}$ and $350\ \mathrm{K}$; average $h$ | Ex. 6.4 | **1620 $\mathrm{W/(m^2\cdot K)}$** ($300\ \mathrm{K}$), **3710 $\mathrm{W/(m^2\cdot K)}$** ($350\ \mathrm{K}$) | slide never states the question; transition at $x_c = 0.43$ / $0.19\ \mathrm{m}$ |
+| 2 | Water, $1\ \mathrm{m/s}$, $L = 0.6\ \mathrm{m}$, $T = 300\ \mathrm{K}$ and $350\ \mathrm{K}$; average $h$ | Ex. 6.4 | **1620 $\mathrm{W/(m^2\cdot K)}$** ($300\ \mathrm{K}$), **3710 $\mathrm{W/(m^2\cdot K)}$** ($350\ \mathrm{K}$) | slide never states the question; transition at $x_c = 0.43$ / $0.19\ \mathrm{m}$ |
 | 3 | Turbine blade, $q'' = 95{,}000\,\mathrm{W/m^2}$, $T_\infty = 1150$ $^\circ\mathrm{C}$ | Ex. 6.5 | **$q''_1 = 122{,}000\,\mathrm{W/m^2}$** ($T_s = 700$ $^\circ\mathrm{C}$), **$q''_2 = 47{,}500\,\mathrm{W/m^2}$** ($L_2 = 80\ \mathrm{mm}$, $V_2 = 80\ \mathrm{m/s}$) | $\mathrm{Nu}$ unchanged $\neq$ $h$ unchanged |
 | 4 | Naphthalene cylinder, $D = 20\ \mathrm{mm}$, $h_m = 0.05\ \mathrm{m/s}$ | Ex. 6.2 | **$n'_A = 2.01 \times 10^{-6}\,\mathrm{kg/(s\cdot m)}$** | area per unit length is $\pi D$, not $D$ |
 | 5 | $u = Ay + By^2 - Cy^3$, $T = D + Ey + Fy^2 - Gy^3$; find $C_f$, $h$ | Prob. 6.2 | **$C_f = \frac{2\mu A}{\rho u_\infty^2}$**, **$h = \frac{-k_f E}{T_s - T_\infty}$** | only the $y = 0$ slopes ($A$, $E$) matter |
@@ -34,7 +34,7 @@ up: "[[ME 452 - Home]]"
 
 1. **Local → average is an integral, never an arithmetic mean.**
    $\bar{h} = \frac{1}{L}\int_0^L h_x\,dx$. If $h_x = a x^{-m}$, then $\bar{h}/h_x = \frac{1}{1-m}$ (Prob 1: $m = 0.1$ → 1.11). If the law *changes partway* (laminar→turbulent), split the integral at $x_c$, and get $x_c$ from $\mathrm{Re}_{x,c} = 5\times10^5$, not from the geometry (Prob 2).
-2. **$\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ is a lock.** Same shape + same $\mathrm{Re}$ + same $\mathrm{Pr}$ $\Rightarrow$ same $\mathrm{Nu}$. Then $h = \frac{\mathrm{Nu}\cdot k}{L}$: $h$ can still change because $L$ or $k$ changed. That single step is the whole of Prob 3, and its mass-transfer twin is the whole of Prob 7.
+2. **$\mathrm{Nu} = f(x^{*}, \mathrm{Re}_L, \mathrm{Pr})$ is a lock.** Same shape + same $\mathrm{Re}$ + same $\mathrm{Pr}$ $\Rightarrow$ same $\mathrm{Nu}$. Then $h = \frac{\mathrm{Nu}\cdot k}{L}$: $h$ can still change because $L$ or $k$ changed. That single step is the whole of Prob 3, and its mass-transfer twin is the whole of Prob 7.
 3. **$h$ and $C_f$ are wall gradients.** $h = \frac{-k_f\left.\frac{dT}{dy}\right\vert_{0}}{T_s-T_\infty}$, $\tau_s = \mu\left.\frac{du}{dy}\right\vert_{0}$, $C_f = \frac{\tau_s}{\rho u_\infty^2/2}$. Everything about the profile away from the wall is decoration; only the slope at $y = 0$ is asked for (Prob 5). And $\frac{\delta}{\delta_t} = \mathrm{Pr}^{1/3}$ is the same idea stated for thicknesses instead of slopes (Prob 6).
 4. **Heat $\leftrightarrow$ mass is a substitution table** ($k\to D_{AB}$, $h\to h_m$, $\mathrm{Pr}\to\mathrm{Sc}$, $\mathrm{Nu}\to\mathrm{Sh}$, same $C$, same $m$), valid for $0.6 < \mathrm{Pr}, \mathrm{Sc} < \sim 60$ with small net mass transfer (Prob 7).
 

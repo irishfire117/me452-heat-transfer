@@ -16,16 +16,16 @@ next: "[[ME 452 - ER.4 Naphthalene cylinder - sublimation rate]]"
 # ME 452 — ER.3 · Turbine blade: similarity when $\mathrm{Re}$ is unchanged
 
 > [!summary] Answer
-> Part 1: $q''_1(x^*) = 122{,}000\ \mathrm{W/m^2}$. Part 2: $q''_2(x^*) = 47{,}500\ \mathrm{W/m^2}$.
+> Part 1: $q''_1(x^{*}) = 122{,}000\ \mathrm{W/m^2}$. Part 2: $q''_2(x^{*}) = 47{,}500\ \mathrm{W/m^2}$.
 > Part 1 works because $h$ does **not** change when only $T_s$ changes. Part 2 works because $\mathrm{Re}_L$ is unchanged, so $\mathrm{Nu}$ is unchanged — and then $h = \frac{\mathrm{Nu}\,k}{L}$ still halves, because $L$ doubled.
 
 ## The problem, as printed on the slide
 
-> Experimental tests using air as the working fluid are conducted on a portion of the turbine blade shown in the sketch. The heat flux to the blade at a particular point ($x^*$) on the surface is measured to be $q'' = 95{,}000\ \mathrm{W/m^2}$. To maintain a steady-state surface temperature of $800\,^\circ\mathrm{C}$, heat transferred to the blade is removed by circulating a coolant inside the blade.
-> 1. Determine the heat flux to the blade at $x^*$ if its temperature is reduced to $T_{s,1} = 700$ $^\circ\mathrm{C}$ by increasing the coolant flow.
-> 2. Determine the heat flux at the same **dimensionless** location $x^*$ for a similar turbine blade having a chord length of $L = 80\ \mathrm{mm}$, when the blade operates in an airflow at $T_\infty = 1150$ $^\circ\mathrm{C}$ and $V = 80\ \mathrm{m/s}$, with $T_s = 800$ $^\circ\mathrm{C}$.
+> Experimental tests using air as the working fluid are conducted on a portion of the turbine blade shown in the sketch. The heat flux to the blade at a particular point ($x^{*}$) on the surface is measured to be $q'' = 95{,}000\ \mathrm{W/m^2}$. To maintain a steady-state surface temperature of $800\,^\circ\mathrm{C}$, heat transferred to the blade is removed by circulating a coolant inside the blade.
+> 1. Determine the heat flux to the blade at $x^{*}$ if its temperature is reduced to $T_{s,1} = 700$ $^\circ\mathrm{C}$ by increasing the coolant flow.
+> 2. Determine the heat flux at the same **dimensionless** location $x^{*}$ for a similar turbine blade having a chord length of $L = 80\ \mathrm{mm}$, when the blade operates in an airflow at $T_\infty = 1150$ $^\circ\mathrm{C}$ and $V = 80\ \mathrm{m/s}$, with $T_s = 800$ $^\circ\mathrm{C}$.
 
-Original conditions (schematic): air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ $^\circ\mathrm{C}$, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ $^\circ\mathrm{C}$, red arrow $q''(x^*) = 95{,}000\ \mathrm{W/m^2}$ onto the suction side, coolant channel drawn inside the blade.
+Original conditions (schematic): air, $V = 160\ \mathrm{m/s}$, $T_\infty = 1150$ $^\circ\mathrm{C}$, blade chord $L = 40\ \mathrm{mm}$, $T_s = 800$ $^\circ\mathrm{C}$, red arrow $q''(x^{*}) = 95{,}000\ \mathrm{W/m^2}$ onto the suction side, coolant channel drawn inside the blade.
 
 The slide draws only the original blade; the $L = 40\ \mathrm{mm}$ dimension **is** on the slide (it is the number the second part needs, and it is easy to miss).
 
@@ -42,7 +42,7 @@ The slide draws only the original blade; the $L = 40\ \mathrm{mm}$ dimension **i
 For a fixed shape, the dimensionless wall gradient — the Nusselt number — is fixed by the dimensionless flow:
 
 $$
-\mathrm{Nu} = \frac{hL}{k} = f\left(x^*,\, \mathrm{Re}_L,\, \mathrm{Pr}\right), \qquad \mathrm{Re}_L = \frac{VL}{\nu} \quad \text{(Incropera Eq. 6.49)}
+\mathrm{Nu} = \frac{hL}{k} = f\left(x^{*},\, \mathrm{Re}_L,\, \mathrm{Pr}\right), \qquad \mathrm{Re}_L = \frac{VL}{\nu} \quad \text{(Incropera Eq. 6.49)}
 $$
 
 That is the whole content of boundary-layer **similarity**: the dimensionless boundary-layer equations contain no length and no velocity separately, only $\mathrm{Re}_L$ (and $\mathrm{Pr}$, and the shape). So:
@@ -55,7 +55,7 @@ and then $h$ follows from $h = \frac{\mathrm{Nu}\cdot k}{L}$. **$\mathrm{Nu}$ un
 
 ## Solution — Part 1 ($T_s$ lowered to $700\,^\circ\mathrm{C}$)
 
-Step 1, get $h$ at $x^*$ from the measurement (Newton's law of cooling):
+Step 1, get $h$ at $x^{*}$ from the measurement (Newton's law of cooling):
 
 $$
 \begin{aligned}
@@ -63,7 +63,7 @@ q'' &= h\,(T_\infty - T_s) \rightarrow h = \frac{95{,}000}{1150-800} = \frac{95{
 \end{aligned}
 $$
 
-Step 2, ask what could change $h$. $h = \frac{\mathrm{Nu}\,k}{L}$, and $\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$:
+Step 2, ask what could change $h$. $h = \frac{\mathrm{Nu}\,k}{L}$, and $\mathrm{Nu} = f(x^{*}, \mathrm{Re}_L, \mathrm{Pr})$:
 
 | quantity | changes with $T_s$? |
 |---|---|
@@ -93,7 +93,7 @@ $$
 \end{aligned}
 $$
 
-So $x^*$ (dimensionless), $\mathrm{Re}_L$ and $\mathrm{Pr}$ are all unchanged $\Rightarrow$ $\mathrm{Nu}_2 = \mathrm{Nu}$.
+So $x^{*}$ (dimensionless), $\mathrm{Re}_L$ and $\mathrm{Pr}$ are all unchanged $\Rightarrow$ $\mathrm{Nu}_2 = \mathrm{Nu}$.
 
 Step 2, convert $\mathrm{Nu}$ back to $h$ — this is where $L$ re-enters:
 
@@ -112,7 +112,7 @@ q''_2 &= h_2\,(T_\infty - T_s) = 135.7 \times 350 = 47{,}500\ \mathrm{W/m^2} \\
 \end{aligned}
 $$
 
-For scale, at the film temperature $T_f = \frac{800+1150}{2} = 975$ $^\circ\mathrm{C}$ $\approx 1248\ \mathrm{K}$ air has $\nu \approx 1.73\times10^{-4}\ \mathrm{m^2/s}$, $k \approx 0.079\ \mathrm{W/(m\cdot K)}$, $\mathrm{Pr} \approx 0.72$, so $\mathrm{Re}_L \approx 3.7\times10^4$ and $\mathrm{Nu} \approx 140$ — a laminar-ish external-flow value for a blade, consistent with $\mathrm{Nu} = f(x^*, \mathrm{Re}_L, \mathrm{Pr})$ being the tool.
+For scale, at the film temperature $T_f = \frac{800+1150}{2} = 975$ $^\circ\mathrm{C}$ $\approx 1248\ \mathrm{K}$ air has $\nu \approx 1.73\times10^{-4}\ \mathrm{m^2/s}$, $k \approx 0.079\ \mathrm{W/(m\cdot K)}$, $\mathrm{Pr} \approx 0.72$, so $\mathrm{Re}_L \approx 3.7\times10^4$ and $\mathrm{Nu} \approx 140$ — a laminar-ish external-flow value for a blade, consistent with $\mathrm{Nu} = f(x^{*}, \mathrm{Re}_L, \mathrm{Pr})$ being the tool.
 
 ## How much does the "constant properties" assumption cost?
 
@@ -132,12 +132,12 @@ $\mathrm{Re}$ differs by 6 %. Propagating that through an assumed $\mathrm{Nu} \
 | 0.5 (laminar-like) | 137.9 | $136.2\ \mathrm{W/(m^2\cdot K)}$ | 47,700 | +0.4 % |
 | 0.85 (turbulent-like) | 134.7 | $133.1\ \mathrm{W/(m^2\cdot K)}$ | 46,600 | $-2\,\%$ |
 
-So the clean answer is right to a few percent, and — as the book's comment says — **if the Reynolds numbers really differed, you could not get $q''_2$ at all** without knowing the actual function $f(x^*, \mathrm{Re}_L, \mathrm{Pr})$. This problem is solvable precisely *because* the author chose $V$ and $L$ to change by reciprocal factors. That is the exam lesson: look for the group that stayed constant before reaching for a correlation.
+So the clean answer is right to a few percent, and — as the book's comment says — **if the Reynolds numbers really differed, you could not get $q''_2$ at all** without knowing the actual function $f(x^{*}, \mathrm{Re}_L, \mathrm{Pr})$. This problem is solvable precisely *because* the author chose $V$ and $L$ to change by reciprocal factors. That is the exam lesson: look for the group that stayed constant before reaching for a correlation.
 
 > [!warning] Traps in this problem
 > - **"Same $\mathrm{Re}$, so same $h$."** Same $\mathrm{Re}$ gives the same $\mathrm{Nu}$. $h$ carries $\frac{1}{L}$. Part 2's entire answer is that factor of 2.
 > - **"Lowering $T_s$ lowers the heat flux."** It raises it. $h$ is set by the flow; $\Delta T$ is what you changed.
-> - **$x^*$ is a dimensionless location.** For the similar blade you must match $x^*/L$, not the distance in mm from the leading edge.
+> - **$x^{*}$ is a dimensionless location.** For the similar blade you must match $x^{*}/L$, not the distance in mm from the leading edge.
 > - **Missing $L = 40\ \mathrm{mm}$ on the slide.** Without it the ratio $L/L_2$ cannot be formed. It is drawn as a dimension line along the chord.
 > - **Heat flux vs heat rate.** The problem gives and asks for $q''$ ($\mathrm{W/m^2}$), not $q$ (W). No area is needed — and none is given.
 > - **Radiation.** At $1150\,^\circ\mathrm{C}$ radiation is physically present, but the problem is a convection-similarity exercise: the measured $q''$ is treated as the convective flux. Do not add $\varepsilon\sigma T^4$ unless the problem asks.
